@@ -1,70 +1,646 @@
 {
-  "generated_at": "2026-12-01T16:24:22.417156Z",
+  "generated_at": "2026-12-02T14:00:16.092319Z",
   "window_hours": 24,
-  "total_items": 30,
-  "total_items_ai_raw": 32,
-  "total_items_raw": 1658,
-  "total_items_all_mode": 1493,
+  "total_items": 36,
+  "total_items_ai_raw": 49,
+  "total_items_raw": 1981,
+  "total_items_all_mode": 1751,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 45341,
+  "archive_total": 43863,
   "site_count": 3,
-  "source_count": 7,
+  "source_count": 9,
   "site_stats": [
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 22,
-      "raw_count": 24
+      "count": 27,
+      "raw_count": 40
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
-      "count": 7,
-      "raw_count": 1534
+      "count": 8,
+      "raw_count": 1846
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 1,
-      "raw_count": 100
+      "raw_count": 95
     }
   ],
   "topic_tag_stats": [
+    {
+      "tag": "车企竞争",
+      "count": 30
+    },
     {
       "tag": "新能源",
       "count": 21
     },
     {
-      "tag": "车企竞争",
-      "count": 20
-    },
-    {
       "tag": "销量市场",
-      "count": 11
+      "count": 19
     },
     {
       "tag": "新车上市",
-      "count": 5
+      "count": 10
     },
     {
       "tag": "补能电池",
+      "count": 4
+    },
+    {
+      "tag": "购车决策",
       "count": 3
     },
     {
-      "tag": "价格战",
+      "tag": "召回安全",
       "count": 2
+    },
+    {
+      "tag": "价格战",
+      "count": 1
     },
     {
       "tag": "供应链",
-      "count": 2
+      "count": 1
     },
     {
-      "tag": "召回安全",
+      "tag": "智能驾驶",
       "count": 1
     }
   ],
   "items": [
     {
+      "id": "681a09ed5cd4ec1a2172129f0b4f1db7a6df27d8",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "url": "https://www.dongchedi.com/article/7713860791044375064",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "title_en": null,
+      "title_zh": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "title_bilingual": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
+      "id": "011500cb236a354b036fe21a98c0eb1dd0e7af93",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "url": "http://vc.yiche.com/vplay/14477094.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "title_en": null,
+      "title_zh": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "title_bilingual": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "121ddbb0ab7236bf7252ea1fad68df1b297865a1",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "url": "http://vc.yiche.com/vplay/14491409.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "title_en": null,
+      "title_zh": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "title_bilingual": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "topic_tags": [
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "b1b912c046ddf8e80364a12fba71c9dc228bc9b1",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "url": "http://vc.yiche.com/vplay/14479278.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "title_en": null,
+      "title_zh": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "title_bilingual": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "30ce826efd7564531b4381240e95283257846b9f",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "填满大五座空缺，吉利银河！【广州车展】",
+      "url": "http://vc.yiche.com/vplay/14482757.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "填满大五座空缺，吉利银河！【广州车展】",
+      "title_en": null,
+      "title_zh": "填满大五座空缺，吉利银河！【广州车展】",
+      "title_bilingual": "填满大五座空缺，吉利银河！【广州车展】",
+      "topic_tags": [
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "83c236cf18ddc5b62a807ae8ecf3d8b3c96b3b2b",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "url": "http://vc.yiche.com/vplay/14514327.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "title_en": null,
+      "title_zh": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "title_bilingual": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "86f3a1bbd670a2eaedc2ffee602ad6a80f0d0570",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "url": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales",
+      "published_at": "2026-12-02T13:19:00Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "title_en": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "title_zh": "特斯拉中国11月批发销量同比下降1.12%至85,729辆，11个月总销量超过2025年全年",
+      "title_bilingual": "特斯拉中国11月批发销量同比下降1.12%至85,729辆，11个月总销量超过2025年全年 / Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "a5daced0f8ec81b011d73a262fd55a6fc8c6f11a",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "url": "https://cnevpost.com/2026/12/02/byd-fang-cheng-bao-brings-shark-pickup-home-to-china",
+      "published_at": "2026-12-02T12:53:28Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "title_en": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "title_zh": "海外推出两年多后，比亚迪方成宝将Shark皮卡带回中国",
+      "title_bilingual": "海外推出两年多后，比亚迪方成宝将Shark皮卡带回中国 / BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "c52abaa9a05a23b77c03a840843351899808c3a4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "url": "https://cnevpost.com/2026/12/02/li-auto-debuts-right-hand-drive-mega-thailand",
+      "published_at": "2026-12-02T11:32:55Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "title_en": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "title_zh": "理想汽车右驾Mega亮相泰国车展 预计2027年一季度开始海外交付",
+      "title_bilingual": "理想汽车右驾Mega亮相泰国车展 预计2027年一季度开始海外交付 / Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "f4bcb0f7b080646cd04f252d7eeacd72ea121e9e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "url": "https://carnewschina.com/2026/12/02/we-tested-xpengs-vla-2-0-driver-assist-on-narrow-guangzhou-streets-and-rode-its-gx-robotaxi",
+      "published_at": "2026-12-02T09:23:30Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "title_en": "We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "title_zh": "我们在狭窄的广州街道上测试了小鹏汽车的 VLA 2.0 驾驶辅助系统，并乘坐了其 GX 机器人出租车",
+      "title_bilingual": "我们在狭窄的广州街道上测试了小鹏汽车的 VLA 2.0 驾驶辅助系统，并乘坐了其 GX 机器人出租车 / We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "topic_tags": [
+        "新能源",
+        "智能驾驶",
+        "召回安全",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "f6528458aebbf64786587cbca8e15aaf0c3418b0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "url": "https://cnevpost.com/2026/12/02/chery-group-sales-nov-2026",
+      "published_at": "2026-12-02T07:46:29Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "title_en": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "title_zh": "奇瑞集团11月销量微增0.85% 新能源汽车销量连续第八个月突破10万辆",
+      "title_bilingual": "奇瑞集团11月销量微增0.85% 新能源汽车销量连续第八个月突破10万辆 / Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1f12442f5a4516a39e4f7fdd520f66638ebb8ec6",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "url": "https://cnevpost.com/2026/12/02/gwm-sales-nov-2026",
+      "published_at": "2026-12-02T06:58:44Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "title_en": "GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "title_zh": "新能源汽车及海外销量再创新高长城汽车11月销量恢复增长",
+      "title_bilingual": "新能源汽车及海外销量再创新高长城汽车11月销量恢复增长 / GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "6134200682d61ae52a19f86bcedbca629fee4948",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "url": "https://cnevpost.com/2026/12/02/byd-mourns-warren-buffett",
+      "published_at": "2026-12-02T05:42:15Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "title_en": "BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "title_zh": "比亚迪哀悼沃伦·巴菲特，称赞早期支持推动了其新能源汽车的发展",
+      "title_bilingual": "比亚迪哀悼沃伦·巴菲特，称赞早期支持推动了其新能源汽车的发展 / BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1c064dcf8069777903be1658a12bcd5671e9a415",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "url": "https://carnewschina.com/2026/12/02/byd-mourns-warren-buffett-recalling-munger-backed-2008-bet-that-shaped-its-rise",
+      "published_at": "2026-12-02T05:20:33Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "title_en": "BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "title_zh": "比亚迪哀悼沃伦·巴菲特，回顾芒格支持的2008年推动其崛起的赌注",
+      "title_bilingual": "比亚迪哀悼沃伦·巴菲特，回顾芒格支持的2008年推动其崛起的赌注 / BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "ed48c0e4574a2d810b413d62945399215692abc7",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-Battery",
+      "title": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "url": "https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026",
+      "published_at": "2026-12-02T04:55:36Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "title_en": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "title_zh": "2026年1-10月全球电动汽车电池市场份额：宁德时代38.4%、比亚迪15.6%",
+      "title_bilingual": "2026年1-10月全球电动汽车电池市场份额：宁德时代38.4%、比亚迪15.6% / Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "5ec68d74ef38af9a9792b9caba8cb1d400dfac05",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "url": "https://carnewschina.com/2026/12/02/sgmws-huajing-joins-catls-ev-battery-swap-ecosystem-first-model-due-in-q2-2027",
+      "published_at": "2026-12-02T04:46:27Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "title_en": "SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "title_zh": "上汽通用五菱华晶加入宁德时代电动汽车电池更换生态系统，首款车型将于 2027 年第二季度推出",
+      "title_bilingual": "上汽通用五菱华晶加入宁德时代电动汽车电池更换生态系统，首款车型将于 2027 年第二季度推出 / SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "ebe735b7104ca131ac6f2915a6fcce8405532979",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "url": "https://carnewschina.com/2026/12/02/xpeng-mona-l05-rhd-reaches-thailand-as-the-first-market-outside-china",
+      "published_at": "2026-12-02T04:02:57Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "title_en": "Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "title_zh": "小鹏梦娜L05 RHD登陆泰国，成为中国以外的第一个市场",
+      "title_bilingual": "小鹏梦娜L05 RHD登陆泰国，成为中国以外的第一个市场 / Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "80bcf04e99dc0462bc97c28270d1e43311fdd903",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "url": "https://cnevpost.com/2026/12/02/nio-plunges-hk-weak-q4-guidance-cost-pressures",
+      "published_at": "2026-12-02T02:45:40Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "title_en": "Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "title_zh": "由于第四季度指引疲弱和成本压力的影响，蔚来在香港股价暴跌 10%",
+      "title_bilingual": "由于第四季度指引疲弱和成本压力的影响，蔚来在香港股价暴跌 10% / Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "f80fbb857ada13b3422dc4f10f4f7f4d28bfe05b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-Battery",
+      "title": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "url": "https://cnevpost.com/2026/12/02/catl-saic-gm-wuling-battery-swap-deal-1-million-vehicle-ecosystem",
+      "published_at": "2026-12-02T02:10:32Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "title_en": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "title_zh": "宁德时代与上汽通用五菱达成换电合作 打造百万辆生态圈",
+      "title_bilingual": "宁德时代与上汽通用五菱达成换电合作 打造百万辆生态圈 / CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "topic_tags": [
+        "补能电池"
+      ]
+    },
+    {
+      "id": "79a51a98fdf7fe79cf937c5f3382b6ccf1a8d3ef",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "url": "https://carnewschina.com/2026/12/02/1106-vehicles-fewer-concepts-guangzhou-auto-show-2026-puts-production-cars-first",
+      "published_at": "2026-12-02T01:55:18Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "title_en": "1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "title_zh": "1,106辆汽车，概念车更少：2026年广州车展以量产车为主",
+      "title_bilingual": "1,106辆汽车，概念车更少：2026年广州车展以量产车为主 / 1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "topic_tags": [
+        "新能源",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "c2a41800aca757041ff9c3d25788f5a8cd2aeb51",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "url": "https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron",
+      "published_at": "2026-12-02T01:34:28Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "title_en": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "title_zh": "小鹏汽车高管表示，中国的腿式机器人出口管制不会影响 Iron，2027 年下半年全球交付完好无损",
+      "title_bilingual": "小鹏汽车高管表示，中国的腿式机器人出口管制不会影响 Iron，2027 年下半年全球交付完好无损 / Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "db2ce86e23ecda9d91298e72b7c596dfc1a54291",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479767C501.shtml",
+      "published_at": "2026-12-01T20:12:57Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "title_en": null,
+      "title_zh": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "title_bilingual": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "e2e34f3d7aee846bad82a9f2cf6c6279c7ba8998",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "吉利汽车11月销量312237辆，创单月新高",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479766C110.shtml",
+      "published_at": "2026-12-01T20:01:08Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "吉利汽车11月销量312237辆，创单月新高",
+      "title_en": null,
+      "title_zh": "吉利汽车11月销量312237辆，创单月新高",
+      "title_bilingual": "吉利汽车11月销量312237辆，创单月新高",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "c65f69abe312aa2e3b00fa8e18295774067a00b3",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479765C501.shtml",
+      "published_at": "2026-12-01T19:56:37Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "title_en": null,
+      "title_zh": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "title_bilingual": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "14c7a694e47fb738312e527c5b1ae921b676d298",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479752C109.shtml",
+      "published_at": "2026-12-01T18:36:26Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "title_en": null,
+      "title_zh": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "title_bilingual": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "83193ebd22b7fde19cd465b3802631105907d0b9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479751C110.shtml",
+      "published_at": "2026-12-01T18:32:27Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "title_en": null,
+      "title_zh": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "title_bilingual": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "ebe78fddea1d536b41af5dd670b96108da12d4ee",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479750C110.shtml",
+      "published_at": "2026-12-01T18:21:08Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "title_en": null,
+      "title_zh": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "title_bilingual": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "eb19961b47d42d24515967345a4d333a86b39965",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "比亚迪德国“黑五”降价",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479748C501.shtml",
+      "published_at": "2026-12-01T17:58:33Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "比亚迪德国“黑五”降价",
+      "title_en": null,
+      "title_zh": "比亚迪德国“黑五”降价",
+      "title_bilingual": "比亚迪德国“黑五”降价",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "b7d8cabbd6410769a4c15e93be0ab8663f1d9ed6",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "北汽自主乘用车11月销量近8万辆",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479749C110.shtml",
+      "published_at": "2026-12-01T17:23:54Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "北汽自主乘用车11月销量近8万辆",
+      "title_en": null,
+      "title_zh": "北汽自主乘用车11月销量近8万辆",
+      "title_bilingual": "北汽自主乘用车11月销量近8万辆",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
       "id": "48ad2e4fccbe41ac3847dcc91f42ca1adbadda5f",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -91,7 +667,7 @@
       "url": "https://www.dongchedi.com/article/7713895889470898712",
       "published_at": null,
       "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
       "title_original": "长城猛龙家族车展上市：牌是硬的，但这张牌已经不稀缺了",
       "title_en": null,
       "title_zh": "长城猛龙家族车展上市：牌是硬的，但这张牌已经不稀缺了",
@@ -110,7 +686,7 @@
       "url": "https://www.dongchedi.com/article/7713787558253888025",
       "published_at": null,
       "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
       "title_original": "2027款零跑B10日常实用性测试报告",
       "title_en": null,
       "title_zh": "2027款零跑B10日常实用性测试报告",
@@ -118,6 +694,27 @@
       "topic_tags": [
         "召回安全",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "0248bfb10b9fcc0caac8288c82b2dedb53cb4687",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479727C110.shtml",
+      "published_at": "2026-12-01T15:01:37Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "title_en": null,
+      "title_zh": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "title_bilingual": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争",
+        "新车上市"
       ]
     },
     {
@@ -129,7 +726,7 @@
       "url": "https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china",
       "published_at": "2026-12-01T14:18:32Z",
       "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
       "title_original": "Roundup: November 2026 deliveries by major automakers in China",
       "title_en": "Roundup: November 2026 deliveries by major automakers in China",
       "title_zh": "综述：2026 年 11 月中国主要汽车制造商的交付量",
@@ -141,506 +738,615 @@
       ]
     },
     {
-      "id": "a118bf10200a9fd9da09412b1ae6861a06447c23",
+      "id": "8b38c01da5cfddb6417d2ffeda51de70f6c02730",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
-      "url": "https://carnewschina.com/2026/12/01/china-ev-sales-in-november-byd-493087-geely-220992-leapmotor-111823-xpeng-60041",
-      "published_at": "2026-12-01T13:48:08Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
-      "title_en": "China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
-      "title_zh": "11月中国电动汽车销量：比亚迪493,087辆、吉利220,992辆、零跑汽车111,823辆、小鹏汽车60,041辆",
-      "title_bilingual": "11月中国电动汽车销量：比亚迪493,087辆、吉利220,992辆、零跑汽车111,823辆、小鹏汽车60,041辆 / China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
+      "source": "盖世汽车-销量",
+      "title": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479726C110.shtml",
+      "published_at": "2026-12-01T14:18:20Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
+      "title_en": null,
+      "title_zh": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
+      "title_bilingual": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
       "topic_tags": [
-        "新能源",
         "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "cf54d867f004be62cbc4b658829c8a4004bf74de",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio Q3 2026 earnings call: Live updates",
-      "url": "https://cnevpost.com/2026/12/01/nio-q3-2026-earnings-call-live",
-      "published_at": "2026-12-01T12:36:40Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Nio Q3 2026 earnings call: Live updates",
-      "title_en": "Nio Q3 2026 earnings call: Live updates",
-      "title_zh": "Nio 2026 年第三季度财报电话会议：实时更新",
-      "title_bilingual": "Nio 2026 年第三季度财报电话会议：实时更新 / Nio Q3 2026 earnings call: Live updates",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "865631e4c0bd2ac7dfcae84759ee94241c33e3fc",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "url": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026",
-      "published_at": "2026-12-01T12:03:44Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "title_en": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "title_zh": "比亚迪新能源11月销量今年首次突破50万辆 纯电动销量创历史新高",
-      "title_bilingual": "比亚迪新能源11月销量今年首次突破50万辆 纯电动销量创历史新高 / BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "ff6c51749372076e4ad345e852df2a53965ba1c7",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "url": "https://carnewschina.com/2026/12/01/changan-reveals-nevo-x-concept-suv-with-retractable-steering-wheel-and-rotatable-seats",
-      "published_at": "2026-12-01T11:08:22Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "title_en": "Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "title_zh": "长安推出Nevo X概念SUV，配备可伸缩方向盘和可旋转座椅",
-      "title_bilingual": "长安推出Nevo X概念SUV，配备可伸缩方向盘和可旋转座椅 / Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "topic_tags": [
-        "新能源",
         "车企竞争",
-        "新车上市"
+        "购车决策"
       ]
     },
     {
-      "id": "cdb1742b1842c23c3f1db8d534364e2cddc9999a",
+      "id": "cec7e36e07300adb7fee5e6e9e632ae7c16f3b6c",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
-      "url": "https://cnevpost.com/2026/12/01/nio-q3-2026-earnings",
-      "published_at": "2026-12-01T10:31:41Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
-      "title_en": "Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
-      "title_zh": "随着 GAAP 净亏损大幅收窄，蔚来第三季度调整后净利润创历史新高",
-      "title_bilingual": "随着 GAAP 净亏损大幅收窄，蔚来第三季度调整后净利润创历史新高 / Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
+      "source": "盖世汽车-车企",
+      "title": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479725C110.shtml",
+      "published_at": "2026-12-01T14:08:05Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
+      "title_en": null,
+      "title_zh": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
+      "title_bilingual": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
       "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "d73800839632b91bb6eda43b603e4a0809e149b4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "url": "https://cnevpost.com/2026/12/01/geely-auto-sales-nov-2026",
-      "published_at": "2026-12-01T09:17:33Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "title_en": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "title_zh": "吉利汽车11月销量创历史新高 年初至今出口量突破100万辆",
-      "title_bilingual": "吉利汽车11月销量创历史新高 年初至今出口量突破100万辆 / Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "topic_tags": [
-        "新能源",
         "销量市场",
         "车企竞争"
       ]
-    },
-    {
-      "id": "ffd0ff5ddb66de7628e66d1ad9865929ce966da7",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "url": "https://cnevpost.com/2026/12/01/huawei-hima-deliveries-nov-2026",
-      "published_at": "2026-12-01T08:37:54Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "title_en": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "title_zh": "华为HIMA 11月出货量环比回升，但同比降幅仍超50%",
-      "title_bilingual": "华为HIMA 11月出货量环比回升，但同比降幅仍超50% / Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "topic_tags": [
-        "新能源",
-        "销量市场"
-      ]
-    },
-    {
-      "id": "9640607761a16fa1b46bfbd3b1eeb18e08de0032",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "url": "https://cnevpost.com/2026/12/01/byd-fang-cheng-bao-to-launch-tai-6-formula-sl-h1-2027",
-      "published_at": "2026-12-01T07:54:06Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "title_en": "BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "title_zh": "比亚迪方成宝计划2027年上半年推出太6和Formula SL",
-      "title_bilingual": "比亚迪方成宝计划2027年上半年推出太6和Formula SL / BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "5434a442ddf67270f51e6b2d9fae6c2aa539e6a5",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "url": "https://carnewschina.com/2026/12/01/china-made-mercedes-benz-c-class-electric-to-feature-a-small-68-kwh-battery",
-      "published_at": "2026-12-01T07:04:07Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "title_en": "China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "title_zh": "中国制造的梅赛德斯-奔驰C级电动车将配备68千瓦时的小型电池",
-      "title_bilingual": "中国制造的梅赛德斯-奔驰C级电动车将配备68千瓦时的小型电池 / China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "topic_tags": [
-        "新能源",
-        "补能电池",
-        "车企竞争",
-        "供应链"
-      ]
-    },
-    {
-      "id": "2fd1b74ac05979f68593b4fdd787d2517d3b2b2b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "url": "https://carnewschina.com/2026/12/01/xiaomi-yu7-gt-price-to-rise-in-2027-amidst-industry-wide-profitability-challenges",
-      "published_at": "2026-12-01T06:35:50Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "title_en": "Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "title_zh": "全行业盈利能力面临挑战 小米YU7 GT 2027年价格上涨",
-      "title_bilingual": "全行业盈利能力面临挑战 小米YU7 GT 2027年价格上涨 / Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "97aac4838b0e8d1535b55e5b66c2112afec79e93",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "url": "https://cnevpost.com/2026/12/01/zeekr-deliveries-nov-2026",
-      "published_at": "2026-12-01T05:45:11Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "title_en": "Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "title_zh": "Zeekr 11月交付汽车32,879辆，累计交付量接近100万辆",
-      "title_bilingual": "Zeekr 11月交付汽车32,879辆，累计交付量接近100万辆 / Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "6f2c77f238fe43cc080f2bd5e7d2363e33b37bf5",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "url": "https://cnevpost.com/2026/12/01/nio-deliveries-nov-2026",
-      "published_at": "2026-12-01T04:26:05Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "title_en": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "title_zh": "蔚来汽车 11 月交付量达 34,323 辆，Firefly 首次突破 10,000 辆",
-      "title_bilingual": "蔚来汽车 11 月交付量达 34,323 辆，Firefly 首次突破 10,000 辆 / Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "3a22cb9f7b3edd970170b0d91ddb6aaf239892b0",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "url": "https://cnevpost.com/2026/12/01/li-auto-deliveries-nov-2026",
-      "published_at": "2026-12-01T04:14:04Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "title_en": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "title_zh": "理想汽车11月交付45,250辆，创近两年新高",
-      "title_bilingual": "理想汽车11月交付45,250辆，创近两年新高 / Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "3a04b5cd44e22a210759a9d480fae83230b36c37",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "url": "https://cnevpost.com/2026/12/01/leapmotor-deliveries-nov-2026",
-      "published_at": "2026-12-01T03:32:43Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "title_en": "Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "title_zh": "零跑汽车11月销量创历史新高111,823辆，接近年度100万辆目标",
-      "title_bilingual": "零跑汽车11月销量创历史新高111,823辆，接近年度100万辆目标 / Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "1a1189e85e93c15d30df978b69187755b6de45b1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "url": "https://cnevpost.com/2026/12/01/xiaomi-to-raise-yu7-gt-price-jan-1-2027",
-      "published_at": "2026-12-01T02:33:39Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "title_en": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "title_zh": "小米1月1日罕见上调YU7 GT售价",
-      "title_bilingual": "小米1月1日罕见上调YU7 GT售价 / Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "topic_tags": [
-        "新能源",
-        "价格战",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "b36999fc58f072cff05a40fc453b210ec3c5ac3d",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "url": "https://cnevpost.com/2026/12/01/xiaomi-auto-deliveries-nov-2026",
-      "published_at": "2026-12-01T01:21:19Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "title_en": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "title_zh": "增程式电动汽车助力增长 小米汽车11月销量保持在5万辆以上",
-      "title_bilingual": "增程式电动汽车助力增长 小米汽车11月销量保持在5万辆以上 / Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "19532de35af65a708095e5a7c47be2d5e71cc75e",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "url": "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026",
-      "published_at": "2026-12-01T00:51:29Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "title_en": "Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "title_zh": "小鹏汽车11月交付量首次突破6万辆 连续第二个月刷新纪录",
-      "title_bilingual": "小鹏汽车11月交付量首次突破6万辆 连续第二个月刷新纪录 / Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "84edddf58ff37610023df945b8730259cfee6b5c",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "url": "http://vc.yiche.com/vplay/14479152.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "title_en": null,
-      "title_zh": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "title_bilingual": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "topic_tags": [
-        "新车上市"
-      ]
-    },
-    {
-      "id": "bb7e5d30b1746b0be9b09270de2330aa8d2e87ff",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "13.28万起，家越07纯电版上市",
-      "url": "http://vc.yiche.com/vplay/14514782.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "13.28万起，家越07纯电版上市",
-      "title_en": null,
-      "title_zh": "13.28万起，家越07纯电版上市",
-      "title_bilingual": "13.28万起，家越07纯电版上市",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "71d69b3c956b7d3d0c90244aae01bf79186aa2bf",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "url": "http://vc.yiche.com/vplay/14475190.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "title_en": null,
-      "title_zh": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "title_bilingual": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "17a88838b0125426b5e40cb9de1b8d9176790a39",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "11.99万元起！日产NX7正式上市【广州车展】",
-      "url": "http://vc.yiche.com/vplay/14489022.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "11.99万元起！日产NX7正式上市【广州车展】",
-      "title_en": null,
-      "title_zh": "11.99万元起！日产NX7正式上市【广州车展】",
-      "title_bilingual": "11.99万元起！日产NX7正式上市【广州车展】",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "1f489e6bade1c69596e5060ef337cc5d544bc367",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "url": "http://vc.yiche.com/vplay/14454904.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "title_en": null,
-      "title_zh": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "title_bilingual": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "topic_tags": [
-        "补能电池"
-      ]
-    },
-    {
-      "id": "64ea3d423ac98abb8460a6ec5bb7f3f5c9abf9cc",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "url": "https://auto.gasgoo.com/news/202611/30I70479654C108.shtml",
-      "published_at": "2026-11-30T23:55:32Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "title_en": null,
-      "title_zh": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "title_bilingual": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "28cb974bc66f4b62c58f4a609388f656d0844cb6",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "当升科技，3亿押注固态电解质",
-      "url": "https://auto.gasgoo.com/news/202612/1I70479759C501.shtml",
-      "published_at": "2026-11-30T21:05:23Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "当升科技，3亿押注固态电解质",
-      "title_en": null,
-      "title_zh": "当升科技，3亿押注固态电解质",
-      "title_bilingual": "当升科技，3亿押注固态电解质",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "a7787f57b530f3fd04a475141b78e8601111e2d8",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "固态电池，不必着急“上车”",
-      "url": "https://auto.gasgoo.com/news/202611/30I70479643C501.shtml",
-      "published_at": "2026-11-30T19:31:43Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "固态电池，不必着急“上车”",
-      "title_en": null,
-      "title_zh": "固态电池，不必着急“上车”",
-      "title_bilingual": "固态电池，不必着急“上车”",
-      "topic_tags": [
-        "补能电池"
-      ]
-    },
-    {
-      "id": "4d18d345f232e5e133c10ac564e76b51593a118c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "终端需求走弱，11月库存预警指数升至68.2%",
-      "url": "https://auto.gasgoo.com/news/202611/30I70479638C108.shtml",
-      "published_at": "2026-11-30T17:49:04Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "终端需求走弱，11月库存预警指数升至68.2%",
-      "title_en": null,
-      "title_zh": "终端需求走弱，11月库存预警指数升至68.2%",
-      "title_bilingual": "终端需求走弱，11月库存预警指数升至68.2%",
-      "topic_tags": []
     }
   ],
   "items_ai": [
     {
+      "id": "681a09ed5cd4ec1a2172129f0b4f1db7a6df27d8",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "url": "https://www.dongchedi.com/article/7713860791044375064",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "title_en": null,
+      "title_zh": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "title_bilingual": "车市倒数榜单，多款熟面孔销量近乎归零",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
+      "id": "011500cb236a354b036fe21a98c0eb1dd0e7af93",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "url": "http://vc.yiche.com/vplay/14477094.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "title_en": null,
+      "title_zh": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "title_bilingual": "比亚迪海鲸正式亮相，纯电续航超900km，明年一季度上市",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "121ddbb0ab7236bf7252ea1fad68df1b297865a1",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "url": "http://vc.yiche.com/vplay/14491409.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "title_en": null,
+      "title_zh": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "title_bilingual": "全新奇瑞瑞虎8 PLUS首发 自带5度电",
+      "topic_tags": [
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "b1b912c046ddf8e80364a12fba71c9dc228bc9b1",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "url": "http://vc.yiche.com/vplay/14479278.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "title_en": null,
+      "title_zh": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "title_bilingual": "中期改款本田雅阁，这设计是丑还是帅？HEV油电混动",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "30ce826efd7564531b4381240e95283257846b9f",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "填满大五座空缺，吉利银河！【广州车展】",
+      "url": "http://vc.yiche.com/vplay/14482757.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "填满大五座空缺，吉利银河！【广州车展】",
+      "title_en": null,
+      "title_zh": "填满大五座空缺，吉利银河！【广州车展】",
+      "title_bilingual": "填满大五座空缺，吉利银河！【广州车展】",
+      "topic_tags": [
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "83c236cf18ddc5b62a807ae8ecf3d8b3c96b3b2b",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "url": "http://vc.yiche.com/vplay/14514327.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "title_en": null,
+      "title_zh": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "title_bilingual": "抢先实拍比亚迪海鲸，30万级家用旗舰MPV实力如何？",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "86f3a1bbd670a2eaedc2ffee602ad6a80f0d0570",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "url": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales",
+      "published_at": "2026-12-02T13:19:00Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "title_en": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "title_zh": "特斯拉中国11月批发销量同比下降1.12%至85,729辆，11个月总销量超过2025年全年",
+      "title_bilingual": "特斯拉中国11月批发销量同比下降1.12%至85,729辆，11个月总销量超过2025年全年 / Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "a5daced0f8ec81b011d73a262fd55a6fc8c6f11a",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "url": "https://cnevpost.com/2026/12/02/byd-fang-cheng-bao-brings-shark-pickup-home-to-china",
+      "published_at": "2026-12-02T12:53:28Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "title_en": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "title_zh": "海外推出两年多后，比亚迪方成宝将Shark皮卡带回中国",
+      "title_bilingual": "海外推出两年多后，比亚迪方成宝将Shark皮卡带回中国 / BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "c52abaa9a05a23b77c03a840843351899808c3a4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "url": "https://cnevpost.com/2026/12/02/li-auto-debuts-right-hand-drive-mega-thailand",
+      "published_at": "2026-12-02T11:32:55Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "title_en": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "title_zh": "理想汽车右驾Mega亮相泰国车展 预计2027年一季度开始海外交付",
+      "title_bilingual": "理想汽车右驾Mega亮相泰国车展 预计2027年一季度开始海外交付 / Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "f4bcb0f7b080646cd04f252d7eeacd72ea121e9e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "url": "https://carnewschina.com/2026/12/02/we-tested-xpengs-vla-2-0-driver-assist-on-narrow-guangzhou-streets-and-rode-its-gx-robotaxi",
+      "published_at": "2026-12-02T09:23:30Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "title_en": "We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "title_zh": "我们在狭窄的广州街道上测试了小鹏汽车的 VLA 2.0 驾驶辅助系统，并乘坐了其 GX 机器人出租车",
+      "title_bilingual": "我们在狭窄的广州街道上测试了小鹏汽车的 VLA 2.0 驾驶辅助系统，并乘坐了其 GX 机器人出租车 / We tested Xpeng’s VLA 2.0 driver assist on narrow Guangzhou streets and rode its GX robotaxi",
+      "topic_tags": [
+        "新能源",
+        "智能驾驶",
+        "召回安全",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "f6528458aebbf64786587cbca8e15aaf0c3418b0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "url": "https://cnevpost.com/2026/12/02/chery-group-sales-nov-2026",
+      "published_at": "2026-12-02T07:46:29Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "title_en": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "title_zh": "奇瑞集团11月销量微增0.85% 新能源汽车销量连续第八个月突破10万辆",
+      "title_bilingual": "奇瑞集团11月销量微增0.85% 新能源汽车销量连续第八个月突破10万辆 / Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1f12442f5a4516a39e4f7fdd520f66638ebb8ec6",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "url": "https://cnevpost.com/2026/12/02/gwm-sales-nov-2026",
+      "published_at": "2026-12-02T06:58:44Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "title_en": "GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "title_zh": "新能源汽车及海外销量再创新高长城汽车11月销量恢复增长",
+      "title_bilingual": "新能源汽车及海外销量再创新高长城汽车11月销量恢复增长 / GWM returns to sales growth in November as NEV and overseas sales hit new records",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "6134200682d61ae52a19f86bcedbca629fee4948",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "url": "https://cnevpost.com/2026/12/02/byd-mourns-warren-buffett",
+      "published_at": "2026-12-02T05:42:15Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "title_en": "BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "title_zh": "比亚迪哀悼沃伦·巴菲特，称赞早期支持推动了其新能源汽车的发展",
+      "title_bilingual": "比亚迪哀悼沃伦·巴菲特，称赞早期支持推动了其新能源汽车的发展 / BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1c064dcf8069777903be1658a12bcd5671e9a415",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "url": "https://carnewschina.com/2026/12/02/byd-mourns-warren-buffett-recalling-munger-backed-2008-bet-that-shaped-its-rise",
+      "published_at": "2026-12-02T05:20:33Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "title_en": "BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "title_zh": "比亚迪哀悼沃伦·巴菲特，回顾芒格支持的2008年推动其崛起的赌注",
+      "title_bilingual": "比亚迪哀悼沃伦·巴菲特，回顾芒格支持的2008年推动其崛起的赌注 / BYD mourns Warren Buffett, recalling Munger-backed 2008 bet that shaped its rise",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "ed48c0e4574a2d810b413d62945399215692abc7",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-Battery",
+      "title": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "url": "https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026",
+      "published_at": "2026-12-02T04:55:36Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "title_en": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "title_zh": "2026年1-10月全球电动汽车电池市场份额：宁德时代38.4%、比亚迪15.6%",
+      "title_bilingual": "2026年1-10月全球电动汽车电池市场份额：宁德时代38.4%、比亚迪15.6% / Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "5ec68d74ef38af9a9792b9caba8cb1d400dfac05",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "url": "https://carnewschina.com/2026/12/02/sgmws-huajing-joins-catls-ev-battery-swap-ecosystem-first-model-due-in-q2-2027",
+      "published_at": "2026-12-02T04:46:27Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "title_en": "SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "title_zh": "上汽通用五菱华晶加入宁德时代电动汽车电池更换生态系统，首款车型将于 2027 年第二季度推出",
+      "title_bilingual": "上汽通用五菱华晶加入宁德时代电动汽车电池更换生态系统，首款车型将于 2027 年第二季度推出 / SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "ebe735b7104ca131ac6f2915a6fcce8405532979",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "url": "https://carnewschina.com/2026/12/02/xpeng-mona-l05-rhd-reaches-thailand-as-the-first-market-outside-china",
+      "published_at": "2026-12-02T04:02:57Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "title_en": "Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "title_zh": "小鹏梦娜L05 RHD登陆泰国，成为中国以外的第一个市场",
+      "title_bilingual": "小鹏梦娜L05 RHD登陆泰国，成为中国以外的第一个市场 / Xpeng Mona L05 RHD reaches Thailand as the first market outside China",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "80bcf04e99dc0462bc97c28270d1e43311fdd903",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "url": "https://cnevpost.com/2026/12/02/nio-plunges-hk-weak-q4-guidance-cost-pressures",
+      "published_at": "2026-12-02T02:45:40Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "title_en": "Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "title_zh": "由于第四季度指引疲弱和成本压力的影响，蔚来在香港股价暴跌 10%",
+      "title_bilingual": "由于第四季度指引疲弱和成本压力的影响，蔚来在香港股价暴跌 10% / Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "f80fbb857ada13b3422dc4f10f4f7f4d28bfe05b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-Battery",
+      "title": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "url": "https://cnevpost.com/2026/12/02/catl-saic-gm-wuling-battery-swap-deal-1-million-vehicle-ecosystem",
+      "published_at": "2026-12-02T02:10:32Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "title_en": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "title_zh": "宁德时代与上汽通用五菱达成换电合作 打造百万辆生态圈",
+      "title_bilingual": "宁德时代与上汽通用五菱达成换电合作 打造百万辆生态圈 / CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+      "topic_tags": [
+        "补能电池"
+      ]
+    },
+    {
+      "id": "79a51a98fdf7fe79cf937c5f3382b6ccf1a8d3ef",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "url": "https://carnewschina.com/2026/12/02/1106-vehicles-fewer-concepts-guangzhou-auto-show-2026-puts-production-cars-first",
+      "published_at": "2026-12-02T01:55:18Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "title_en": "1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "title_zh": "1,106辆汽车，概念车更少：2026年广州车展以量产车为主",
+      "title_bilingual": "1,106辆汽车，概念车更少：2026年广州车展以量产车为主 / 1,106 vehicles, fewer concepts: Guangzhou Auto Show 2026 puts production cars first",
+      "topic_tags": [
+        "新能源",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "c2a41800aca757041ff9c3d25788f5a8cd2aeb51",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "url": "https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron",
+      "published_at": "2026-12-02T01:34:28Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "title_en": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "title_zh": "小鹏汽车高管表示，中国的腿式机器人出口管制不会影响 Iron，2027 年下半年全球交付完好无损",
+      "title_bilingual": "小鹏汽车高管表示，中国的腿式机器人出口管制不会影响 Iron，2027 年下半年全球交付完好无损 / Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "db2ce86e23ecda9d91298e72b7c596dfc1a54291",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479767C501.shtml",
+      "published_at": "2026-12-01T20:12:57Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "title_en": null,
+      "title_zh": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "title_bilingual": "比亚迪11月销售500170辆创年内新高，海外销量同比增长31%",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "e2e34f3d7aee846bad82a9f2cf6c6279c7ba8998",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "吉利汽车11月销量312237辆，创单月新高",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479766C110.shtml",
+      "published_at": "2026-12-01T20:01:08Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "吉利汽车11月销量312237辆，创单月新高",
+      "title_en": null,
+      "title_zh": "吉利汽车11月销量312237辆，创单月新高",
+      "title_bilingual": "吉利汽车11月销量312237辆，创单月新高",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "c65f69abe312aa2e3b00fa8e18295774067a00b3",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479765C501.shtml",
+      "published_at": "2026-12-01T19:56:37Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "title_en": null,
+      "title_zh": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "title_bilingual": "岚图汽车11月交付13047辆，2027款泰山将于12月8日上市",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "14c7a694e47fb738312e527c5b1ae921b676d298",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479752C109.shtml",
+      "published_at": "2026-12-01T18:36:26Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "title_en": null,
+      "title_zh": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "title_bilingual": "蔚来Q3营收增55.8%，GAAP口径净亏损同比大幅收窄",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "83193ebd22b7fde19cd465b3802631105907d0b9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479751C110.shtml",
+      "published_at": "2026-12-01T18:32:27Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "title_en": null,
+      "title_zh": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "title_bilingual": "太猛了！零跑狂卖11万，小鹏破6万，新能源的“生死线”又被拉高了？",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "ebe78fddea1d536b41af5dd670b96108da12d4ee",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479750C110.shtml",
+      "published_at": "2026-12-01T18:21:08Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "title_en": null,
+      "title_zh": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "title_bilingual": "吉利2026年11月销量31.22万辆，出口同比激增155%",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "eb19961b47d42d24515967345a4d333a86b39965",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "比亚迪德国“黑五”降价",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479748C501.shtml",
+      "published_at": "2026-12-01T17:58:33Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "比亚迪德国“黑五”降价",
+      "title_en": null,
+      "title_zh": "比亚迪德国“黑五”降价",
+      "title_bilingual": "比亚迪德国“黑五”降价",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "b7d8cabbd6410769a4c15e93be0ab8663f1d9ed6",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "北汽自主乘用车11月销量近8万辆",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479749C110.shtml",
+      "published_at": "2026-12-01T17:23:54Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "北汽自主乘用车11月销量近8万辆",
+      "title_en": null,
+      "title_zh": "北汽自主乘用车11月销量近8万辆",
+      "title_bilingual": "北汽自主乘用车11月销量近8万辆",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
       "id": "48ad2e4fccbe41ac3847dcc91f42ca1adbadda5f",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -667,7 +1373,7 @@
       "url": "https://www.dongchedi.com/article/7713895889470898712",
       "published_at": null,
       "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
       "title_original": "长城猛龙家族车展上市：牌是硬的，但这张牌已经不稀缺了",
       "title_en": null,
       "title_zh": "长城猛龙家族车展上市：牌是硬的，但这张牌已经不稀缺了",
@@ -686,7 +1392,7 @@
       "url": "https://www.dongchedi.com/article/7713787558253888025",
       "published_at": null,
       "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
       "title_original": "2027款零跑B10日常实用性测试报告",
       "title_en": null,
       "title_zh": "2027款零跑B10日常实用性测试报告",
@@ -694,6 +1400,27 @@
       "topic_tags": [
         "召回安全",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "0248bfb10b9fcc0caac8288c82b2dedb53cb4687",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479727C110.shtml",
+      "published_at": "2026-12-01T15:01:37Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "title_en": null,
+      "title_zh": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "title_bilingual": "2026年10月燃油车型/新能源车型销量榜：银河星愿、比亚迪元竞争新能源榜首，瑞虎7/7Plus领跑燃油车丨盖世汽车研究院",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争",
+        "新车上市"
       ]
     },
     {
@@ -705,7 +1432,7 @@
       "url": "https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china",
       "published_at": "2026-12-01T14:18:32Z",
       "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
       "title_original": "Roundup: November 2026 deliveries by major automakers in China",
       "title_en": "Roundup: November 2026 deliveries by major automakers in China",
       "title_zh": "综述：2026 年 11 月中国主要汽车制造商的交付量",
@@ -717,502 +1444,43 @@
       ]
     },
     {
-      "id": "a118bf10200a9fd9da09412b1ae6861a06447c23",
+      "id": "8b38c01da5cfddb6417d2ffeda51de70f6c02730",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
-      "url": "https://carnewschina.com/2026/12/01/china-ev-sales-in-november-byd-493087-geely-220992-leapmotor-111823-xpeng-60041",
-      "published_at": "2026-12-01T13:48:08Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
-      "title_en": "China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
-      "title_zh": "11月中国电动汽车销量：比亚迪493,087辆、吉利220,992辆、零跑汽车111,823辆、小鹏汽车60,041辆",
-      "title_bilingual": "11月中国电动汽车销量：比亚迪493,087辆、吉利220,992辆、零跑汽车111,823辆、小鹏汽车60,041辆 / China EV sales in November: BYD 493,087, Geely 220,992, Leapmotor 111,823, Xpeng 60,041",
+      "source": "盖世汽车-销量",
+      "title": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479726C110.shtml",
+      "published_at": "2026-12-01T14:18:20Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
+      "title_en": null,
+      "title_zh": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
+      "title_bilingual": "2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院",
       "topic_tags": [
-        "新能源",
         "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "cf54d867f004be62cbc4b658829c8a4004bf74de",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio Q3 2026 earnings call: Live updates",
-      "url": "https://cnevpost.com/2026/12/01/nio-q3-2026-earnings-call-live",
-      "published_at": "2026-12-01T12:36:40Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Nio Q3 2026 earnings call: Live updates",
-      "title_en": "Nio Q3 2026 earnings call: Live updates",
-      "title_zh": "Nio 2026 年第三季度财报电话会议：实时更新",
-      "title_bilingual": "Nio 2026 年第三季度财报电话会议：实时更新 / Nio Q3 2026 earnings call: Live updates",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "865631e4c0bd2ac7dfcae84759ee94241c33e3fc",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "url": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026",
-      "published_at": "2026-12-01T12:03:44Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "title_en": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "title_zh": "比亚迪新能源11月销量今年首次突破50万辆 纯电动销量创历史新高",
-      "title_bilingual": "比亚迪新能源11月销量今年首次突破50万辆 纯电动销量创历史新高 / BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "ff6c51749372076e4ad345e852df2a53965ba1c7",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "url": "https://carnewschina.com/2026/12/01/changan-reveals-nevo-x-concept-suv-with-retractable-steering-wheel-and-rotatable-seats",
-      "published_at": "2026-12-01T11:08:22Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "title_en": "Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "title_zh": "长安推出Nevo X概念SUV，配备可伸缩方向盘和可旋转座椅",
-      "title_bilingual": "长安推出Nevo X概念SUV，配备可伸缩方向盘和可旋转座椅 / Changan reveals Nevo X concept SUV with retractable steering wheel and rotatable seats",
-      "topic_tags": [
-        "新能源",
         "车企竞争",
-        "新车上市"
+        "购车决策"
       ]
     },
     {
-      "id": "cdb1742b1842c23c3f1db8d534364e2cddc9999a",
+      "id": "cec7e36e07300adb7fee5e6e9e632ae7c16f3b6c",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
-      "url": "https://cnevpost.com/2026/12/01/nio-q3-2026-earnings",
-      "published_at": "2026-12-01T10:31:41Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
-      "title_en": "Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
-      "title_zh": "随着 GAAP 净亏损大幅收窄，蔚来第三季度调整后净利润创历史新高",
-      "title_bilingual": "随着 GAAP 净亏损大幅收窄，蔚来第三季度调整后净利润创历史新高 / Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply",
+      "source": "盖世汽车-车企",
+      "title": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
+      "url": "https://auto.gasgoo.com/news/202612/1I70479725C110.shtml",
+      "published_at": "2026-12-01T14:08:05Z",
+      "first_seen_at": "2026-12-02T14:00:16.092319Z",
+      "last_seen_at": "2026-12-02T14:00:16.092319Z",
+      "title_original": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
+      "title_en": null,
+      "title_zh": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
+      "title_bilingual": "小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案",
       "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "d73800839632b91bb6eda43b603e4a0809e149b4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "url": "https://cnevpost.com/2026/12/01/geely-auto-sales-nov-2026",
-      "published_at": "2026-12-01T09:17:33Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "title_en": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "title_zh": "吉利汽车11月销量创历史新高 年初至今出口量突破100万辆",
-      "title_bilingual": "吉利汽车11月销量创历史新高 年初至今出口量突破100万辆 / Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-      "topic_tags": [
-        "新能源",
         "销量市场",
         "车企竞争"
       ]
-    },
-    {
-      "id": "ffd0ff5ddb66de7628e66d1ad9865929ce966da7",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "url": "https://cnevpost.com/2026/12/01/huawei-hima-deliveries-nov-2026",
-      "published_at": "2026-12-01T08:37:54Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "title_en": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "title_zh": "华为HIMA 11月出货量环比回升，但同比降幅仍超50%",
-      "title_bilingual": "华为HIMA 11月出货量环比回升，但同比降幅仍超50% / Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-      "topic_tags": [
-        "新能源",
-        "销量市场"
-      ]
-    },
-    {
-      "id": "9640607761a16fa1b46bfbd3b1eeb18e08de0032",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "url": "https://cnevpost.com/2026/12/01/byd-fang-cheng-bao-to-launch-tai-6-formula-sl-h1-2027",
-      "published_at": "2026-12-01T07:54:06Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "title_en": "BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "title_zh": "比亚迪方成宝计划2027年上半年推出太6和Formula SL",
-      "title_bilingual": "比亚迪方成宝计划2027年上半年推出太6和Formula SL / BYD Fang Cheng Bao plans to launch Tai 6 and Formula SL in H1 2027",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "5434a442ddf67270f51e6b2d9fae6c2aa539e6a5",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "url": "https://carnewschina.com/2026/12/01/china-made-mercedes-benz-c-class-electric-to-feature-a-small-68-kwh-battery",
-      "published_at": "2026-12-01T07:04:07Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "title_en": "China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "title_zh": "中国制造的梅赛德斯-奔驰C级电动车将配备68千瓦时的小型电池",
-      "title_bilingual": "中国制造的梅赛德斯-奔驰C级电动车将配备68千瓦时的小型电池 / China-made Mercedes-Benz C-Class Electric to feature a small 68 kWh battery",
-      "topic_tags": [
-        "新能源",
-        "补能电池",
-        "车企竞争",
-        "供应链"
-      ]
-    },
-    {
-      "id": "2fd1b74ac05979f68593b4fdd787d2517d3b2b2b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "url": "https://carnewschina.com/2026/12/01/xiaomi-yu7-gt-price-to-rise-in-2027-amidst-industry-wide-profitability-challenges",
-      "published_at": "2026-12-01T06:35:50Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "title_en": "Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "title_zh": "全行业盈利能力面临挑战 小米YU7 GT 2027年价格上涨",
-      "title_bilingual": "全行业盈利能力面临挑战 小米YU7 GT 2027年价格上涨 / Xiaomi YU7 GT price to rise in 2027 amidst industry-wide profitability challenges",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "97aac4838b0e8d1535b55e5b66c2112afec79e93",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "url": "https://cnevpost.com/2026/12/01/zeekr-deliveries-nov-2026",
-      "published_at": "2026-12-01T05:45:11Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "title_en": "Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "title_zh": "Zeekr 11月交付汽车32,879辆，累计交付量接近100万辆",
-      "title_bilingual": "Zeekr 11月交付汽车32,879辆，累计交付量接近100万辆 / Zeekr delivers 32,879 cars in November, nears 1 million cumulative deliveries",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "6f2c77f238fe43cc080f2bd5e7d2363e33b37bf5",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "url": "https://cnevpost.com/2026/12/01/nio-deliveries-nov-2026",
-      "published_at": "2026-12-01T04:26:05Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "title_en": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "title_zh": "蔚来汽车 11 月交付量达 34,323 辆，Firefly 首次突破 10,000 辆",
-      "title_bilingual": "蔚来汽车 11 月交付量达 34,323 辆，Firefly 首次突破 10,000 辆 / Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "3a22cb9f7b3edd970170b0d91ddb6aaf239892b0",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "url": "https://cnevpost.com/2026/12/01/li-auto-deliveries-nov-2026",
-      "published_at": "2026-12-01T04:14:04Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "title_en": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "title_zh": "理想汽车11月交付45,250辆，创近两年新高",
-      "title_bilingual": "理想汽车11月交付45,250辆，创近两年新高 / Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "3a04b5cd44e22a210759a9d480fae83230b36c37",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "url": "https://cnevpost.com/2026/12/01/leapmotor-deliveries-nov-2026",
-      "published_at": "2026-12-01T03:32:43Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "title_en": "Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "title_zh": "零跑汽车11月销量创历史新高111,823辆，接近年度100万辆目标",
-      "title_bilingual": "零跑汽车11月销量创历史新高111,823辆，接近年度100万辆目标 / Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "1a1189e85e93c15d30df978b69187755b6de45b1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "url": "https://cnevpost.com/2026/12/01/xiaomi-to-raise-yu7-gt-price-jan-1-2027",
-      "published_at": "2026-12-01T02:33:39Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "title_en": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "title_zh": "小米1月1日罕见上调YU7 GT售价",
-      "title_bilingual": "小米1月1日罕见上调YU7 GT售价 / Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-      "topic_tags": [
-        "新能源",
-        "价格战",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "b36999fc58f072cff05a40fc453b210ec3c5ac3d",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "url": "https://cnevpost.com/2026/12/01/xiaomi-auto-deliveries-nov-2026",
-      "published_at": "2026-12-01T01:21:19Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "title_en": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "title_zh": "增程式电动汽车助力增长 小米汽车11月销量保持在5万辆以上",
-      "title_bilingual": "增程式电动汽车助力增长 小米汽车11月销量保持在5万辆以上 / Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "19532de35af65a708095e5a7c47be2d5e71cc75e",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "url": "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026",
-      "published_at": "2026-12-01T00:51:29Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "title_en": "Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "title_zh": "小鹏汽车11月交付量首次突破6万辆 连续第二个月刷新纪录",
-      "title_bilingual": "小鹏汽车11月交付量首次突破6万辆 连续第二个月刷新纪录 / Xpeng deliveries top 60,000 for first time in November, setting record for second straight month",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "84edddf58ff37610023df945b8730259cfee6b5c",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "url": "http://vc.yiche.com/vplay/14479152.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "title_en": null,
-      "title_zh": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "title_bilingual": "水晶立标设计，马力超千匹，阿维塔T09车展首发",
-      "topic_tags": [
-        "新车上市"
-      ]
-    },
-    {
-      "id": "bb7e5d30b1746b0be9b09270de2330aa8d2e87ff",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "13.28万起，家越07纯电版上市",
-      "url": "http://vc.yiche.com/vplay/14514782.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "13.28万起，家越07纯电版上市",
-      "title_en": null,
-      "title_zh": "13.28万起，家越07纯电版上市",
-      "title_bilingual": "13.28万起，家越07纯电版上市",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "71d69b3c956b7d3d0c90244aae01bf79186aa2bf",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "url": "http://vc.yiche.com/vplay/14475190.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "title_en": null,
-      "title_zh": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "title_bilingual": "实拍郑州日产NV200 PHEV：四驱插混动力强是亮点！",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "17a88838b0125426b5e40cb9de1b8d9176790a39",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "11.99万元起！日产NX7正式上市【广州车展】",
-      "url": "http://vc.yiche.com/vplay/14489022.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "11.99万元起！日产NX7正式上市【广州车展】",
-      "title_en": null,
-      "title_zh": "11.99万元起！日产NX7正式上市【广州车展】",
-      "title_bilingual": "11.99万元起！日产NX7正式上市【广州车展】",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "1f489e6bade1c69596e5060ef337cc5d544bc367",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "url": "http://vc.yiche.com/vplay/14454904.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-01T00:12:45.905368Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "title_en": null,
-      "title_zh": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "title_bilingual": "实测北汽星钽5X 一箱电闯火星真实续航到底打几折?",
-      "topic_tags": [
-        "补能电池"
-      ]
-    },
-    {
-      "id": "64ea3d423ac98abb8460a6ec5bb7f3f5c9abf9cc",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "url": "https://auto.gasgoo.com/news/202611/30I70479654C108.shtml",
-      "published_at": "2026-11-30T23:55:32Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "title_en": null,
-      "title_zh": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "title_bilingual": "又一家中国车企加码巴西，当地汽车业呼吁设限",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "28cb974bc66f4b62c58f4a609388f656d0844cb6",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "当升科技，3亿押注固态电解质",
-      "url": "https://auto.gasgoo.com/news/202612/1I70479759C501.shtml",
-      "published_at": "2026-11-30T21:05:23Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "当升科技，3亿押注固态电解质",
-      "title_en": null,
-      "title_zh": "当升科技，3亿押注固态电解质",
-      "title_bilingual": "当升科技，3亿押注固态电解质",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "a7787f57b530f3fd04a475141b78e8601111e2d8",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "固态电池，不必着急“上车”",
-      "url": "https://auto.gasgoo.com/news/202611/30I70479643C501.shtml",
-      "published_at": "2026-11-30T19:31:43Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "固态电池，不必着急“上车”",
-      "title_en": null,
-      "title_zh": "固态电池，不必着急“上车”",
-      "title_bilingual": "固态电池，不必着急“上车”",
-      "topic_tags": [
-        "补能电池"
-      ]
-    },
-    {
-      "id": "4d18d345f232e5e133c10ac564e76b51593a118c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "终端需求走弱，11月库存预警指数升至68.2%",
-      "url": "https://auto.gasgoo.com/news/202611/30I70479638C108.shtml",
-      "published_at": "2026-11-30T17:49:04Z",
-      "first_seen_at": "2026-12-01T16:24:22.417156Z",
-      "last_seen_at": "2026-12-01T16:24:22.417156Z",
-      "title_original": "终端需求走弱，11月库存预警指数升至68.2%",
-      "title_en": null,
-      "title_zh": "终端需求走弱，11月库存预警指数升至68.2%",
-      "title_bilingual": "终端需求走弱，11月库存预警指数升至68.2%",
-      "topic_tags": []
     }
   ],
   "all_mode_data_url": "data/latest-24h-all.json"
