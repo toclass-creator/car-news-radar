@@ -1,73 +1,147 @@
 {
-  "generated_at": "2026-12-05T00:37:06.181938Z",
+  "generated_at": "2026-12-05T08:45:57.605316Z",
   "window_hours": 24,
-  "total_items": 27,
-  "total_items_ai_raw": 30,
-  "total_items_raw": 2366,
-  "total_items_all_mode": 2066,
+  "total_items": 40,
+  "total_items_ai_raw": 45,
+  "total_items_raw": 3053,
+  "total_items_all_mode": 2674,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 41921,
+  "archive_total": 41996,
   "site_count": 3,
-  "source_count": 9,
+  "source_count": 11,
   "site_stats": [
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 15,
-      "raw_count": 18
+      "count": 24,
+      "raw_count": 29
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
-      "count": 12,
-      "raw_count": 2220
+      "count": 15,
+      "raw_count": 2881
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "count": 0,
-      "raw_count": 128
+      "count": 1,
+      "raw_count": 143
     }
   ],
   "topic_tag_stats": [
     {
-      "tag": "新能源",
-      "count": 16
+      "tag": "车企竞争",
+      "count": 19
     },
     {
-      "tag": "车企竞争",
-      "count": 14
+      "tag": "新能源",
+      "count": 15
     },
     {
       "tag": "新车上市",
-      "count": 8
-    },
-    {
-      "tag": "补能电池",
-      "count": 4
-    },
-    {
-      "tag": "购车决策",
-      "count": 4
-    },
-    {
-      "tag": "供应链",
-      "count": 3
-    },
-    {
-      "tag": "智能驾驶",
-      "count": 2
+      "count": 10
     },
     {
       "tag": "销量市场",
-      "count": 2
+      "count": 8
+    },
+    {
+      "tag": "购车决策",
+      "count": 7
+    },
+    {
+      "tag": "智能驾驶",
+      "count": 5
+    },
+    {
+      "tag": "补能电池",
+      "count": 5
+    },
+    {
+      "tag": "供应链",
+      "count": 4
     },
     {
       "tag": "召回安全",
-      "count": 1
+      "count": 3
     }
   ],
   "items": [
+    {
+      "id": "b65bd79651d4c873d5f073f93e6414d8a93d1ee4",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "汽车之家 · 论坛精选日报",
+      "title": "总体没让我失望 零跑D99提车分享",
+      "url": "https://club.autohome.com.cn/bbs/thread/be2f88d443128544/116267156-1.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "总体没让我失望 零跑D99提车分享",
+      "title_en": null,
+      "title_zh": "总体没让我失望 零跑D99提车分享",
+      "title_bilingual": "总体没让我失望 零跑D99提车分享",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "d8fc2e3a9b5d894d768a82313d7b9ad7fe02af58",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "url": "https://www.dongchedi.com/article/7715367570946408984",
+      "published_at": null,
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "title_en": null,
+      "title_zh": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "title_bilingual": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "538b36ee8fcc956756dc227aa1321bfef37ff238",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "车企高管IP，不得不降温！",
+      "url": "https://www.dongchedi.com/article/7715405247703777817",
+      "published_at": null,
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "车企高管IP，不得不降温！",
+      "title_en": null,
+      "title_zh": "车企高管IP，不得不降温！",
+      "title_bilingual": "车企高管IP，不得不降温！",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "8cf2eeb81be8dd242c3f356c2e46eccd335832fc",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "juejin",
+      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "url": "https://juejin.cn/post/7715083820814778402",
+      "published_at": "2026-12-05T08:23:43.420000Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "title_en": null,
+      "title_zh": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "title_bilingual": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
     {
       "id": "bf3e89a88e58fb555471ce8c2259b387cd3075a1",
       "site_id": "tophub",
@@ -77,7 +151,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/6d5728cc18fcb2e4/116709576-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "续航表现扎实 QQ3 EV提车作业分享",
       "title_en": null,
       "title_zh": "续航表现扎实 QQ3 EV提车作业分享",
@@ -97,7 +171,7 @@
       "url": "http://vc.yiche.com/vplay/14656287.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "大战10回合，谁才是香港白领们的纯电首选？",
       "title_en": null,
       "title_zh": "大战10回合，谁才是香港白领们的纯电首选？",
@@ -115,7 +189,7 @@
       "url": "http://vc.yiche.com/vplay/14568997.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "混动+激光雷达+加长，解析全新本田冠道，所有短板都补齐了？",
       "title_en": null,
       "title_zh": "混动+激光雷达+加长，解析全新本田冠道，所有短板都补齐了？",
@@ -134,7 +208,7 @@
       "url": "http://vc.yiche.com/vplay/14585090.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "长城H10最新消息（产能和新颜色）",
       "title_en": null,
       "title_zh": "长城H10最新消息（产能和新颜色）",
@@ -153,13 +227,196 @@
       "url": "https://club.autohome.com.cn/bbs/thread/d8854f98eaf2474e/116622684-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "可能在车展首发 蔚来ES8新款要来了",
       "title_en": null,
       "title_zh": "可能在车展首发 蔚来ES8新款要来了",
       "title_bilingual": "可能在车展首发 蔚来ES8新款要来了",
       "topic_tags": [
         "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "cbd39aa16371252db074e3cdd372e9dd8dd4e78d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480153C108.shtml",
+      "published_at": "2026-12-04T16:31:26Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "title_en": null,
+      "title_zh": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "title_bilingual": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "topic_tags": [
+        "召回安全"
+      ]
+    },
+    {
+      "id": "eb145ae0b05bc4a6a4d3f2280229efae0d05aad9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480150C409.shtml",
+      "published_at": "2026-12-04T16:01:34Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "title_en": null,
+      "title_zh": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "title_bilingual": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "topic_tags": [
+        "供应链"
+      ]
+    },
+    {
+      "id": "b5c5c7642f8702df7d90105095d582ecee13d270",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480149C409.shtml",
+      "published_at": "2026-12-04T15:44:28Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "title_en": null,
+      "title_zh": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "title_bilingual": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "topic_tags": []
+    },
+    {
+      "id": "4592f1469f7a5fff026d58af672d1a42cf609bb5",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480147C110.shtml",
+      "published_at": "2026-12-04T15:42:17Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "title_en": null,
+      "title_zh": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "title_bilingual": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "394dc255ba2b5efa78f362452fcbfea79dc7fed1",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480146C409.shtml",
+      "published_at": "2026-12-04T15:41:10Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "title_en": null,
+      "title_zh": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "title_bilingual": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "topic_tags": [
+        "补能电池"
+      ]
+    },
+    {
+      "id": "286d428187a2c98bb30b5e7086d4347d2e5b1ddb",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480145C409.shtml",
+      "published_at": "2026-12-04T15:28:05Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "title_en": null,
+      "title_zh": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "title_bilingual": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "topic_tags": [
+        "智能驾驶"
+      ]
+    },
+    {
+      "id": "bde36b4cb1f5fee7f05e8c9662e474355d5a6e9f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480143C409.shtml",
+      "published_at": "2026-12-04T15:25:06Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "title_en": null,
+      "title_zh": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "title_bilingual": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "topic_tags": [
+        "智能驾驶"
+      ]
+    },
+    {
+      "id": "fe8db9b48a9ac743d33730dad8877efa56eba6c8",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480142C409.shtml",
+      "published_at": "2026-12-04T15:23:35Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "title_en": null,
+      "title_zh": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "title_bilingual": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "topic_tags": [
+        "补能电池",
+        "召回安全"
+      ]
+    },
+    {
+      "id": "98a9760c9fb7e53d8f9b267eefb4616d51eedf12",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480140C109.shtml",
+      "published_at": "2026-12-04T15:20:31Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "title_en": null,
+      "title_zh": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "title_bilingual": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "e57348b8e885523c7345c659063c3a3baaccb8ec",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480138C601.shtml",
+      "published_at": "2026-12-04T15:04:58Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "title_en": null,
+      "title_zh": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "title_bilingual": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "topic_tags": [
+        "智能驾驶",
         "新车上市"
       ]
     },
@@ -172,7 +429,7 @@
       "url": "https://carnewschina.com/2026/12/04/geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp",
       "published_at": "2026-12-04T13:42:34Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Geely Galaxy M8 will launch in China on December 9 with 859 hp",
       "title_en": "Geely Galaxy M8 will launch in China on December 9 with 859 hp",
       "title_zh": "吉利 Galaxy M8 将于 12 月 9 日在中国上市，功率 859 马力",
@@ -184,6 +441,59 @@
       ]
     },
     {
+      "id": "f343be4d37ce28ca7383d8871fc51d22b3853e1d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480125C601.shtml",
+      "published_at": "2026-12-04T13:07:09Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "title_en": null,
+      "title_zh": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "title_bilingual": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "topic_tags": []
+    },
+    {
+      "id": "b25d790c83feb212777e162bac78c4b57fd33949",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "停产燃油车的MG，还留了一手",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480114C109.shtml",
+      "published_at": "2026-12-04T12:28:22Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "停产燃油车的MG，还留了一手",
+      "title_en": null,
+      "title_zh": "停产燃油车的MG，还留了一手",
+      "title_bilingual": "停产燃油车的MG，还留了一手",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "778cdaec098d780593050a20e808c25613e65b7a",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480116C601.shtml",
+      "published_at": "2026-12-04T12:04:07Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "title_en": null,
+      "title_zh": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "title_bilingual": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "topic_tags": [
+        "智能驾驶",
+        "召回安全"
+      ]
+    },
+    {
       "id": "bf00848f36441ed8bc24c2b321ba993e27cfdbde",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -192,7 +502,7 @@
       "url": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return",
       "published_at": "2026-12-04T12:00:21Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
       "title_en": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
       "title_zh": "CATL签署10GWh储能协议，拓展快速增长的欧洲市场",
@@ -200,6 +510,65 @@
       "topic_tags": [
         "新能源",
         "销量市场"
+      ]
+    },
+    {
+      "id": "1e628d12dbd55bdb9128bc87ec8395f5a3f45f84",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480117C108.shtml",
+      "published_at": "2026-12-04T12:00:02Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "title_en": null,
+      "title_zh": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "title_bilingual": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "2cc8f1935fb3760b787ad8df467a0c35fb130de0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480115C108.shtml",
+      "published_at": "2026-12-04T11:53:09Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "title_en": null,
+      "title_zh": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "title_bilingual": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "521a3a45e7881f63b3c36bbd3420fd1729375ded",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480109C109.shtml",
+      "published_at": "2026-12-04T11:08:41Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "title_en": null,
+      "title_zh": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "title_bilingual": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "新车上市"
       ]
     },
     {
@@ -211,7 +580,7 @@
       "url": "https://cnevpost.com/2026/12/04/byd-brazil-plant-10000-employees-cumulative-production-160000",
       "published_at": "2026-12-04T10:58:11Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units",
       "title_en": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units",
       "title_zh": "比亚迪巴西工厂员工超万人，新能源汽车累计产量达16万辆",
@@ -231,7 +600,7 @@
       "url": "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website",
       "published_at": "2026-12-04T10:42:26Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Tesla starts pushing its FSD-based driver assistance to owners in China, pulls EAP from its website",
       "title_en": "Tesla starts pushing its FSD-based driver assistance to owners in China, pulls EAP from its website",
       "title_zh": "特斯拉开始向中国车主推送基于 FSD 的驾驶辅助系统，并从其网站上撤下 EAP",
@@ -243,6 +612,26 @@
       ]
     },
     {
+      "id": "72b83adbad572659bb0a04e17b9e61173ed79969",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480106C109.shtml",
+      "published_at": "2026-12-04T10:25:08Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "title_en": null,
+      "title_zh": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "title_bilingual": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策",
+        "新车上市"
+      ]
+    },
+    {
       "id": "6d304b383bf1f6f0311cf009a2966dc32f7d361b",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -251,7 +640,7 @@
       "url": "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out",
       "published_at": "2026-12-04T10:19:19Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
       "title_en": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
       "title_zh": "特斯拉在中国网站上更新了驾驶员辅助选项，预示着 FSD 即将推出",
@@ -262,6 +651,22 @@
       ]
     },
     {
+      "id": "d2ed3642185f268e588901fb52053b6aa513d864",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480102C501.shtml",
+      "published_at": "2026-12-04T09:44:11Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "title_en": null,
+      "title_zh": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "title_bilingual": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "topic_tags": []
+    },
+    {
       "id": "20a9be2c84ed1a9c29f365421aed4887e52071ca",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -270,7 +675,7 @@
       "url": "https://carnewschina.com/2026/12/04/geely-ex2-broke-decade-long-monthly-sales-record-in-china-in-november-2026",
       "published_at": "2026-12-04T09:07:03Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Geely EX2 broke decade-long monthly sales record in China in November 2026",
       "title_en": "Geely EX2 broke decade-long monthly sales record in China in November 2026",
       "title_zh": "2026年11月吉利EX2打破十年来中国月度销量纪录",
@@ -290,7 +695,7 @@
       "url": "https://www.dongchedi.com/article/7714966113789133337",
       "published_at": null,
       "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "从“快”到“急”到“慢”！三大车展，照出 2026 车市的转向！",
       "title_en": null,
       "title_zh": "从“快”到“急”到“慢”！三大车展，照出 2026 车市的转向！",
@@ -308,7 +713,7 @@
       "url": "http://vc.yiche.com/vplay/14571552.html",
       "published_at": null,
       "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "油电混动1度电是工具，5度电是生活，全新瑞虎8 PLUS全球首秀",
       "title_en": null,
       "title_zh": "油电混动1度电是工具，5度电是生活，全新瑞虎8 PLUS全球首秀",
@@ -326,7 +731,7 @@
       "url": "http://vc.yiche.com/vplay/14612642.html",
       "published_at": null,
       "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "一台更像SUV的MPV，比亚迪海鲸到底特别在哪里？",
       "title_en": null,
       "title_zh": "一台更像SUV的MPV，比亚迪海鲸到底特别在哪里？",
@@ -413,175 +818,86 @@
       "title_zh": "气质这块拿捏了 比亚迪展台的小姐姐",
       "title_bilingual": "气质这块拿捏了 比亚迪展台的小姐姐",
       "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "9a58f490c51b0823daa00bc40e28d49c1c958b14",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-Battery",
-      "title": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "url": "https://cnevpost.com/2026/12/04/byd-sodium-ion-energy-storage-fire-test",
-      "published_at": "2026-12-04T08:35:12Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "title_en": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "title_zh": "比亚迪钠离子储能系统通过防火测试，中国加速采用",
-      "title_bilingual": "比亚迪钠离子储能系统通过防火测试，中国加速采用 / BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "topic_tags": [
-        "补能电池",
-        "召回安全",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "777abe3c408f7688b0821d0f0051800de539fb1b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "“怪”配置正在释放不一样的“信号”",
-      "url": "https://auto.gasgoo.com/news/202612/4I70479813C108.shtml",
-      "published_at": "2026-12-04T08:26:47Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "“怪”配置正在释放不一样的“信号”",
-      "title_en": null,
-      "title_zh": "“怪”配置正在释放不一样的“信号”",
-      "title_bilingual": "“怪”配置正在释放不一样的“信号”",
-      "topic_tags": []
-    },
-    {
-      "id": "d639adab16063666d5c08a3bec203dc9f463bf3b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "url": "https://auto.gasgoo.com/news/202612/4I70480096C601.shtml",
-      "published_at": "2026-12-04T08:14:45Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "title_en": null,
-      "title_zh": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "title_bilingual": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "topic_tags": []
-    },
-    {
-      "id": "6afe5cf64ecb6eb33fb79593b72cb6debf42a25a",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "url": "https://auto.gasgoo.com/news/202612/4I70479989C103.shtml",
-      "published_at": "2026-12-04T07:46:37Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "title_en": null,
-      "title_zh": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "title_bilingual": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "topic_tags": [
-        "供应链"
-      ]
-    },
-    {
-      "id": "f95c23cccf77823857d872ae3f9301435f06621d",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "url": "https://auto.gasgoo.com/news/202612/4I70479986C601.shtml",
-      "published_at": "2026-12-04T07:00:16Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "title_en": null,
-      "title_zh": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "title_bilingual": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "topic_tags": [
-        "智能驾驶"
-      ]
-    },
-    {
-      "id": "673f7fcd5d90cd45f10e9c87d5f8f563cedb3b22",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "url": "https://carnewschina.com/2026/12/04/xpengs-flying-car-targets-indonesias-17000-islands-eyes-2028-commercial-launch-report-says",
-      "published_at": "2026-12-04T06:31:01Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "title_en": "Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "title_zh": "报道称，小鹏飞行汽车瞄准印度尼西亚 17,000 个岛屿，计划于 2028 年商业启动",
-      "title_bilingual": "报道称，小鹏飞行汽车瞄准印度尼西亚 17,000 个岛屿，计划于 2028 年商业启动 / Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "0f965c9b7ffb5c067db089af0af3482bd3978f86",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "url": "https://cnevpost.com/2026/12/04/lynk-co-launch-900l-dec-12",
-      "published_at": "2026-12-04T06:16:13Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "title_en": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "title_zh": "领克900L 7座SUV将于12月12日正式上市",
-      "title_bilingual": "领克900L 7座SUV将于12月12日正式上市 / Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "2dbd57036f0ffa694d39359929eecfde7c3d66d7",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "url": "https://carnewschina.com/2026/12/04/wuling-binguo-s-electric-hatch-goes-global-as-chevrolet-joy-ev",
-      "published_at": "2026-12-04T05:25:22Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "title_en": "Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "title_zh": "五菱缤果S电动掀背车以雪佛兰Joy EV的身份走向全球",
-      "title_bilingual": "五菱缤果S电动掀背车以雪佛兰Joy EV的身份走向全球 / Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "c5d9f7b61882811d487543f49c59d0c24f7f75b9",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "url": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec",
-      "published_at": "2026-12-04T02:35:52Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "title_en": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "title_zh": "埃隆·马斯克表示，特斯拉 FSD 可能会在本月获得中国和欧盟范围内的批准",
-      "title_bilingual": "埃隆·马斯克表示，特斯拉 FSD 可能会在本月获得中国和欧盟范围内的批准 / Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "topic_tags": [
-        "新能源",
         "车企竞争"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "b65bd79651d4c873d5f073f93e6414d8a93d1ee4",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "汽车之家 · 论坛精选日报",
+      "title": "总体没让我失望 零跑D99提车分享",
+      "url": "https://club.autohome.com.cn/bbs/thread/be2f88d443128544/116267156-1.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "总体没让我失望 零跑D99提车分享",
+      "title_en": null,
+      "title_zh": "总体没让我失望 零跑D99提车分享",
+      "title_bilingual": "总体没让我失望 零跑D99提车分享",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "d8fc2e3a9b5d894d768a82313d7b9ad7fe02af58",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "url": "https://www.dongchedi.com/article/7715367570946408984",
+      "published_at": null,
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "title_en": null,
+      "title_zh": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "title_bilingual": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "538b36ee8fcc956756dc227aa1321bfef37ff238",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "车企高管IP，不得不降温！",
+      "url": "https://www.dongchedi.com/article/7715405247703777817",
+      "published_at": null,
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "车企高管IP，不得不降温！",
+      "title_en": null,
+      "title_zh": "车企高管IP，不得不降温！",
+      "title_bilingual": "车企高管IP，不得不降温！",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "8cf2eeb81be8dd242c3f356c2e46eccd335832fc",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "juejin",
+      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "url": "https://juejin.cn/post/7715083820814778402",
+      "published_at": "2026-12-05T08:23:43.420000Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "title_en": null,
+      "title_zh": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "title_bilingual": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
       "id": "bf3e89a88e58fb555471ce8c2259b387cd3075a1",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -590,7 +906,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/6d5728cc18fcb2e4/116709576-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "续航表现扎实 QQ3 EV提车作业分享",
       "title_en": null,
       "title_zh": "续航表现扎实 QQ3 EV提车作业分享",
@@ -610,7 +926,7 @@
       "url": "http://vc.yiche.com/vplay/14656287.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "大战10回合，谁才是香港白领们的纯电首选？",
       "title_en": null,
       "title_zh": "大战10回合，谁才是香港白领们的纯电首选？",
@@ -628,7 +944,7 @@
       "url": "http://vc.yiche.com/vplay/14568997.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "混动+激光雷达+加长，解析全新本田冠道，所有短板都补齐了？",
       "title_en": null,
       "title_zh": "混动+激光雷达+加长，解析全新本田冠道，所有短板都补齐了？",
@@ -647,7 +963,7 @@
       "url": "http://vc.yiche.com/vplay/14585090.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "长城H10最新消息（产能和新颜色）",
       "title_en": null,
       "title_zh": "长城H10最新消息（产能和新颜色）",
@@ -666,13 +982,196 @@
       "url": "https://club.autohome.com.cn/bbs/thread/d8854f98eaf2474e/116622684-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "可能在车展首发 蔚来ES8新款要来了",
       "title_en": null,
       "title_zh": "可能在车展首发 蔚来ES8新款要来了",
       "title_bilingual": "可能在车展首发 蔚来ES8新款要来了",
       "topic_tags": [
         "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "cbd39aa16371252db074e3cdd372e9dd8dd4e78d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480153C108.shtml",
+      "published_at": "2026-12-04T16:31:26Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "title_en": null,
+      "title_zh": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "title_bilingual": "盖世汽车CEO周晓莺于2026中国汽车工业质量大会发表主题演讲",
+      "topic_tags": [
+        "召回安全"
+      ]
+    },
+    {
+      "id": "eb145ae0b05bc4a6a4d3f2280229efae0d05aad9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480150C409.shtml",
+      "published_at": "2026-12-04T16:01:34Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "title_en": null,
+      "title_zh": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "title_bilingual": "慕尼黑工业大学发明新型自主式AI芯片 性能提升数倍",
+      "topic_tags": [
+        "供应链"
+      ]
+    },
+    {
+      "id": "b5c5c7642f8702df7d90105095d582ecee13d270",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480149C409.shtml",
+      "published_at": "2026-12-04T15:44:28Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "title_en": null,
+      "title_zh": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "title_bilingual": "中国科研人员开发出创新聚合物 受冲击时硬度提升48倍",
+      "topic_tags": []
+    },
+    {
+      "id": "4592f1469f7a5fff026d58af672d1a42cf609bb5",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480147C110.shtml",
+      "published_at": "2026-12-04T15:42:17Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "title_en": null,
+      "title_zh": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "title_bilingual": "2026年10月乘用车分价格区间销量榜：各价格区间销量分化，新能源品牌加速向上丨盖世汽车研究院",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "394dc255ba2b5efa78f362452fcbfea79dc7fed1",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480146C409.shtml",
+      "published_at": "2026-12-04T15:41:10Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "title_en": null,
+      "title_zh": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "title_bilingual": "浦项科技大学研究团队发明新电池原理 实现低镍电池材料",
+      "topic_tags": [
+        "补能电池"
+      ]
+    },
+    {
+      "id": "286d428187a2c98bb30b5e7086d4347d2e5b1ddb",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480145C409.shtml",
+      "published_at": "2026-12-04T15:28:05Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "title_en": null,
+      "title_zh": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "title_bilingual": "提雅智行推出由智能体AI驱动的自动驾驶开发模式",
+      "topic_tags": [
+        "智能驾驶"
+      ]
+    },
+    {
+      "id": "bde36b4cb1f5fee7f05e8c9662e474355d5a6e9f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480143C409.shtml",
+      "published_at": "2026-12-04T15:25:06Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "title_en": null,
+      "title_zh": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "title_bilingual": "Waymo与AMD合作 助力实现大规模自动驾驶计算",
+      "topic_tags": [
+        "智能驾驶"
+      ]
+    },
+    {
+      "id": "fe8db9b48a9ac743d33730dad8877efa56eba6c8",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480142C409.shtml",
+      "published_at": "2026-12-04T15:23:35Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "title_en": null,
+      "title_zh": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "title_bilingual": "Emerald Battery Labs启动试点计划 对新一代12V钠离子电池进行车队实地测试",
+      "topic_tags": [
+        "补能电池",
+        "召回安全"
+      ]
+    },
+    {
+      "id": "98a9760c9fb7e53d8f9b267eefb4616d51eedf12",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480140C109.shtml",
+      "published_at": "2026-12-04T15:20:31Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "title_en": null,
+      "title_zh": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "title_bilingual": "人事变动｜赵长江告别智界，出任奇瑞市场与营销副主任兼iCAR执行副总",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "e57348b8e885523c7345c659063c3a3baaccb8ec",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480138C601.shtml",
+      "published_at": "2026-12-04T15:04:58Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "title_en": null,
+      "title_zh": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "title_bilingual": "曹操出行第二代Robotaxi加速落地苏杭，第三代原生车型将率先投放",
+      "topic_tags": [
+        "智能驾驶",
         "新车上市"
       ]
     },
@@ -685,7 +1184,7 @@
       "url": "https://carnewschina.com/2026/12/04/geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp",
       "published_at": "2026-12-04T13:42:34Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Geely Galaxy M8 will launch in China on December 9 with 859 hp",
       "title_en": "Geely Galaxy M8 will launch in China on December 9 with 859 hp",
       "title_zh": "吉利 Galaxy M8 将于 12 月 9 日在中国上市，功率 859 马力",
@@ -697,6 +1196,59 @@
       ]
     },
     {
+      "id": "f343be4d37ce28ca7383d8871fc51d22b3853e1d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480125C601.shtml",
+      "published_at": "2026-12-04T13:07:09Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "title_en": null,
+      "title_zh": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "title_bilingual": "车卖到130多国后，研发提速与“慢验证”怎么解？",
+      "topic_tags": []
+    },
+    {
+      "id": "b25d790c83feb212777e162bac78c4b57fd33949",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "停产燃油车的MG，还留了一手",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480114C109.shtml",
+      "published_at": "2026-12-04T12:28:22Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "停产燃油车的MG，还留了一手",
+      "title_en": null,
+      "title_zh": "停产燃油车的MG，还留了一手",
+      "title_bilingual": "停产燃油车的MG，还留了一手",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "778cdaec098d780593050a20e808c25613e65b7a",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480116C601.shtml",
+      "published_at": "2026-12-04T12:04:07Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "title_en": null,
+      "title_zh": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "title_bilingual": "Momenta长沙拿牌，Robotaxi测试业务城市扩至七座",
+      "topic_tags": [
+        "智能驾驶",
+        "召回安全"
+      ]
+    },
+    {
       "id": "bf00848f36441ed8bc24c2b321ba993e27cfdbde",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -705,7 +1257,7 @@
       "url": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return",
       "published_at": "2026-12-04T12:00:21Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
       "title_en": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
       "title_zh": "CATL签署10GWh储能协议，拓展快速增长的欧洲市场",
@@ -713,6 +1265,65 @@
       "topic_tags": [
         "新能源",
         "销量市场"
+      ]
+    },
+    {
+      "id": "1e628d12dbd55bdb9128bc87ec8395f5a3f45f84",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480117C108.shtml",
+      "published_at": "2026-12-04T12:00:02Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "title_en": null,
+      "title_zh": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "title_bilingual": "【国际快讯】美国拟下周表决对华车禁令法案或禁至2042年；比亚迪拟在匈牙利建欧洲最大电动车工厂；特斯拉11月中国产电动车销量同比下降1.1%",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "2cc8f1935fb3760b787ad8df467a0c35fb130de0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480115C108.shtml",
+      "published_at": "2026-12-04T11:53:09Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "title_en": null,
+      "title_zh": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "title_bilingual": "新能源车满意度80分持平，抱怨率却涨了5个点",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "521a3a45e7881f63b3c36bbd3420fd1729375ded",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480109C109.shtml",
+      "published_at": "2026-12-04T11:08:41Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "title_en": null,
+      "title_zh": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "title_bilingual": "蔚来全新ET5T定档19日发布，明年4月交付",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "新车上市"
       ]
     },
     {
@@ -724,7 +1335,7 @@
       "url": "https://cnevpost.com/2026/12/04/byd-brazil-plant-10000-employees-cumulative-production-160000",
       "published_at": "2026-12-04T10:58:11Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units",
       "title_en": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units",
       "title_zh": "比亚迪巴西工厂员工超万人，新能源汽车累计产量达16万辆",
@@ -744,7 +1355,7 @@
       "url": "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website",
       "published_at": "2026-12-04T10:42:26Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Tesla starts pushing its FSD-based driver assistance to owners in China, pulls EAP from its website",
       "title_en": "Tesla starts pushing its FSD-based driver assistance to owners in China, pulls EAP from its website",
       "title_zh": "特斯拉开始向中国车主推送基于 FSD 的驾驶辅助系统，并从其网站上撤下 EAP",
@@ -756,6 +1367,26 @@
       ]
     },
     {
+      "id": "72b83adbad572659bb0a04e17b9e61173ed79969",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480106C109.shtml",
+      "published_at": "2026-12-04T10:25:08Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "title_en": null,
+      "title_zh": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "title_bilingual": "小鹏发布残障者驾驶体验报告 启动无障碍出行专项计划",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策",
+        "新车上市"
+      ]
+    },
+    {
       "id": "6d304b383bf1f6f0311cf009a2966dc32f7d361b",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -764,7 +1395,7 @@
       "url": "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out",
       "published_at": "2026-12-04T10:19:19Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
       "title_en": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
       "title_zh": "特斯拉在中国网站上更新了驾驶员辅助选项，预示着 FSD 即将推出",
@@ -775,6 +1406,22 @@
       ]
     },
     {
+      "id": "d2ed3642185f268e588901fb52053b6aa513d864",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "url": "https://auto.gasgoo.com/news/202612/4I70480102C501.shtml",
+      "published_at": "2026-12-04T09:44:11Z",
+      "first_seen_at": "2026-12-05T08:45:57.605316Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
+      "title_original": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "title_en": null,
+      "title_zh": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "title_bilingual": "马斯克：未来有望每10秒下线一辆Cybercab",
+      "topic_tags": []
+    },
+    {
       "id": "20a9be2c84ed1a9c29f365421aed4887e52071ca",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -783,7 +1430,7 @@
       "url": "https://carnewschina.com/2026/12/04/geely-ex2-broke-decade-long-monthly-sales-record-in-china-in-november-2026",
       "published_at": "2026-12-04T09:07:03Z",
       "first_seen_at": "2026-12-04T17:50:20.593223Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "Geely EX2 broke decade-long monthly sales record in China in November 2026",
       "title_en": "Geely EX2 broke decade-long monthly sales record in China in November 2026",
       "title_zh": "2026年11月吉利EX2打破十年来中国月度销量纪录",
@@ -803,7 +1450,7 @@
       "url": "https://www.dongchedi.com/article/7714966113789133337",
       "published_at": null,
       "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "从“快”到“急”到“慢”！三大车展，照出 2026 车市的转向！",
       "title_en": null,
       "title_zh": "从“快”到“急”到“慢”！三大车展，照出 2026 车市的转向！",
@@ -821,7 +1468,7 @@
       "url": "http://vc.yiche.com/vplay/14571552.html",
       "published_at": null,
       "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "油电混动1度电是工具，5度电是生活，全新瑞虎8 PLUS全球首秀",
       "title_en": null,
       "title_zh": "油电混动1度电是工具，5度电是生活，全新瑞虎8 PLUS全球首秀",
@@ -839,7 +1486,7 @@
       "url": "http://vc.yiche.com/vplay/14612642.html",
       "published_at": null,
       "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
+      "last_seen_at": "2026-12-05T08:45:57.605316Z",
       "title_original": "一台更像SUV的MPV，比亚迪海鲸到底特别在哪里？",
       "title_en": null,
       "title_zh": "一台更像SUV的MPV，比亚迪海鲸到底特别在哪里？",
@@ -926,169 +1573,6 @@
       "title_zh": "气质这块拿捏了 比亚迪展台的小姐姐",
       "title_bilingual": "气质这块拿捏了 比亚迪展台的小姐姐",
       "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "9a58f490c51b0823daa00bc40e28d49c1c958b14",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-Battery",
-      "title": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "url": "https://cnevpost.com/2026/12/04/byd-sodium-ion-energy-storage-fire-test",
-      "published_at": "2026-12-04T08:35:12Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "title_en": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "title_zh": "比亚迪钠离子储能系统通过防火测试，中国加速采用",
-      "title_bilingual": "比亚迪钠离子储能系统通过防火测试，中国加速采用 / BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
-      "topic_tags": [
-        "补能电池",
-        "召回安全",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "777abe3c408f7688b0821d0f0051800de539fb1b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "“怪”配置正在释放不一样的“信号”",
-      "url": "https://auto.gasgoo.com/news/202612/4I70479813C108.shtml",
-      "published_at": "2026-12-04T08:26:47Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "“怪”配置正在释放不一样的“信号”",
-      "title_en": null,
-      "title_zh": "“怪”配置正在释放不一样的“信号”",
-      "title_bilingual": "“怪”配置正在释放不一样的“信号”",
-      "topic_tags": []
-    },
-    {
-      "id": "d639adab16063666d5c08a3bec203dc9f463bf3b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "url": "https://auto.gasgoo.com/news/202612/4I70480096C601.shtml",
-      "published_at": "2026-12-04T08:14:45Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "title_en": null,
-      "title_zh": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "title_bilingual": "QNX携手芯驰科技，推出全新AI智能座舱解决方案",
-      "topic_tags": []
-    },
-    {
-      "id": "6afe5cf64ecb6eb33fb79593b72cb6debf42a25a",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "url": "https://auto.gasgoo.com/news/202612/4I70479989C103.shtml",
-      "published_at": "2026-12-04T07:46:37Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "title_en": null,
-      "title_zh": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "title_bilingual": "中国汽车再制造，偏偏遇上最便宜的新品",
-      "topic_tags": [
-        "供应链"
-      ]
-    },
-    {
-      "id": "f95c23cccf77823857d872ae3f9301435f06621d",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "url": "https://auto.gasgoo.com/news/202612/4I70479986C601.shtml",
-      "published_at": "2026-12-04T07:00:16Z",
-      "first_seen_at": "2026-12-05T00:37:06.181938Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "title_en": null,
-      "title_zh": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "title_bilingual": "单年下线首破百万台，图达通驶入激光雷达下一程",
-      "topic_tags": [
-        "智能驾驶"
-      ]
-    },
-    {
-      "id": "673f7fcd5d90cd45f10e9c87d5f8f563cedb3b22",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "url": "https://carnewschina.com/2026/12/04/xpengs-flying-car-targets-indonesias-17000-islands-eyes-2028-commercial-launch-report-says",
-      "published_at": "2026-12-04T06:31:01Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "title_en": "Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "title_zh": "报道称，小鹏飞行汽车瞄准印度尼西亚 17,000 个岛屿，计划于 2028 年商业启动",
-      "title_bilingual": "报道称，小鹏飞行汽车瞄准印度尼西亚 17,000 个岛屿，计划于 2028 年商业启动 / Xpeng’s flying car targets Indonesia’s 17,000 islands, eyes 2028 commercial launch, report says",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "0f965c9b7ffb5c067db089af0af3482bd3978f86",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "url": "https://cnevpost.com/2026/12/04/lynk-co-launch-900l-dec-12",
-      "published_at": "2026-12-04T06:16:13Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "title_en": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "title_zh": "领克900L 7座SUV将于12月12日正式上市",
-      "title_bilingual": "领克900L 7座SUV将于12月12日正式上市 / Lynk & Co to officially launch 900L 7-seat SUV on December 12",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "2dbd57036f0ffa694d39359929eecfde7c3d66d7",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "url": "https://carnewschina.com/2026/12/04/wuling-binguo-s-electric-hatch-goes-global-as-chevrolet-joy-ev",
-      "published_at": "2026-12-04T05:25:22Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "title_en": "Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "title_zh": "五菱缤果S电动掀背车以雪佛兰Joy EV的身份走向全球",
-      "title_bilingual": "五菱缤果S电动掀背车以雪佛兰Joy EV的身份走向全球 / Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "c5d9f7b61882811d487543f49c59d0c24f7f75b9",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "url": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec",
-      "published_at": "2026-12-04T02:35:52Z",
-      "first_seen_at": "2026-12-04T08:58:33.895276Z",
-      "last_seen_at": "2026-12-05T00:37:06.181938Z",
-      "title_original": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "title_en": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "title_zh": "埃隆·马斯克表示，特斯拉 FSD 可能会在本月获得中国和欧盟范围内的批准",
-      "title_bilingual": "埃隆·马斯克表示，特斯拉 FSD 可能会在本月获得中国和欧盟范围内的批准 / Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-      "topic_tags": [
-        "新能源",
         "车企竞争"
       ]
     }
