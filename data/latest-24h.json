@@ -1,15 +1,21 @@
 {
-  "generated_at": "2026-12-06T15:13:42.184641Z",
+  "generated_at": "2026-12-06T22:26:23.845971Z",
   "window_hours": 24,
-  "total_items": 9,
-  "total_items_ai_raw": 10,
-  "total_items_raw": 2841,
-  "total_items_all_mode": 2452,
+  "total_items": 13,
+  "total_items_ai_raw": 14,
+  "total_items_raw": 2432,
+  "total_items_all_mode": 2142,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 42474,
+  "archive_total": 42252,
   "site_count": 3,
   "source_count": 4,
   "site_stats": [
+    {
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "count": 8,
+      "raw_count": 2344
+    },
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -17,37 +23,35 @@
       "raw_count": 5
     },
     {
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "count": 4,
-      "raw_count": 2719
-    },
-    {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 1,
-      "raw_count": 117
+      "raw_count": 83
     }
   ],
   "topic_tag_stats": [
     {
       "tag": "新能源",
-      "count": 5
+      "count": 7
     },
     {
       "tag": "车企竞争",
-      "count": 5
+      "count": 7
     },
     {
       "tag": "新车上市",
-      "count": 3
+      "count": 5
     },
     {
       "tag": "补能电池",
-      "count": 2
+      "count": 3
     },
     {
       "tag": "销量市场",
+      "count": 3
+    },
+    {
+      "tag": "购车决策",
       "count": 2
     },
     {
@@ -57,13 +61,86 @@
     {
       "tag": "召回安全",
       "count": 1
-    },
-    {
-      "tag": "购车决策",
-      "count": 1
     }
   ],
   "items": [
+    {
+      "id": "d86215fce57370befb89427518f2b5c585851572",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "url": "http://vc.yiche.com/vplay/14618886.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "title_en": null,
+      "title_zh": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "title_bilingual": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "topic_tags": [
+        "新能源",
+        "补能电池"
+      ]
+    },
+    {
+      "id": "49ae5550b865b5946cafe76b5fe97676e43c3223",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "家用SUV标杆 本田CR-V",
+      "url": "http://vc.yiche.com/vplay/14670357.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "家用SUV标杆 本田CR-V",
+      "title_en": null,
+      "title_zh": "家用SUV标杆 本田CR-V",
+      "title_bilingual": "家用SUV标杆 本田CR-V",
+      "topic_tags": [
+        "购车决策",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "902999421b8eafc350ea8f464ab9081a0203801e",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "比亚迪海鲸，MPV市场的搅局者",
+      "url": "http://vc.yiche.com/vplay/14619670.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "比亚迪海鲸，MPV市场的搅局者",
+      "title_en": null,
+      "title_zh": "比亚迪海鲸，MPV市场的搅局者",
+      "title_bilingual": "比亚迪海鲸，MPV市场的搅局者",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "ab8123f35c30c5ad1d95584f8680a91897ce7273",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "url": "http://vc.yiche.com/vplay/14623128.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "title_en": null,
+      "title_zh": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "title_bilingual": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
     {
       "id": "9a83a5733ef6c087d237675d07632d20ff5c7236",
       "site_id": "official_auto",
@@ -73,7 +150,7 @@
       "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe",
       "published_at": "2026-12-06T13:55:31Z",
       "first_seen_at": "2026-12-06T15:13:42.184641Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
       "title_en": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
       "title_zh": "比亚迪开通中国最北闪充站 极寒充电仅需多3分钟",
@@ -93,7 +170,7 @@
       "url": "https://carnewschina.com/2026/12/06/byd-seal-06-complaints-surge-115-in-china-after-owners-report-ota-updates-cut-motor-power",
       "published_at": "2026-12-06T09:34:18Z",
       "first_seen_at": "2026-12-06T15:13:42.184641Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
       "title_en": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
       "title_zh": "车主报告 OTA 更新降低了电机功率后，比亚迪 Seal 06 在中国的投诉激增 115%",
@@ -133,7 +210,7 @@
       "url": "https://carnewschina.com/2026/12/06/byd-teams-up-with-formula-1s-governing-body-fia-in-shanghai-as-f1-entry-talks-continue",
       "published_at": "2026-12-06T05:14:49Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_en": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_zh": "比亚迪与一级方程式管理机构国际汽联在上海合作，F1参赛谈判仍在继续",
@@ -152,7 +229,7 @@
       "url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026",
       "published_at": "2026-12-06T03:48:29Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_en": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_zh": "宁德时代、比亚迪领跑中国以外电动汽车电池市场，1-10月中国供应商份额跃升至57.1%",
@@ -240,6 +317,83 @@
   ],
   "items_ai": [
     {
+      "id": "d86215fce57370befb89427518f2b5c585851572",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "url": "http://vc.yiche.com/vplay/14618886.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "title_en": null,
+      "title_zh": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "title_bilingual": "我们都低估了丰田的野心！神车“掀桌子”，汉兰达9X配增程+华为+宁德电池",
+      "topic_tags": [
+        "新能源",
+        "补能电池"
+      ]
+    },
+    {
+      "id": "49ae5550b865b5946cafe76b5fe97676e43c3223",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "家用SUV标杆 本田CR-V",
+      "url": "http://vc.yiche.com/vplay/14670357.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "家用SUV标杆 本田CR-V",
+      "title_en": null,
+      "title_zh": "家用SUV标杆 本田CR-V",
+      "title_bilingual": "家用SUV标杆 本田CR-V",
+      "topic_tags": [
+        "购车决策",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "902999421b8eafc350ea8f464ab9081a0203801e",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "比亚迪海鲸，MPV市场的搅局者",
+      "url": "http://vc.yiche.com/vplay/14619670.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "比亚迪海鲸，MPV市场的搅局者",
+      "title_en": null,
+      "title_zh": "比亚迪海鲸，MPV市场的搅局者",
+      "title_bilingual": "比亚迪海鲸，MPV市场的搅局者",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "ab8123f35c30c5ad1d95584f8680a91897ce7273",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "易车网 · 热门视频排行",
+      "title": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "url": "http://vc.yiche.com/vplay/14623128.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-06T22:26:23.845971Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
+      "title_original": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "title_en": null,
+      "title_zh": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "title_bilingual": "来看看长安CS75 PLUS蓝鲸超擎混动，到底强在哪？",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
       "id": "9a83a5733ef6c087d237675d07632d20ff5c7236",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -248,7 +402,7 @@
       "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe",
       "published_at": "2026-12-06T13:55:31Z",
       "first_seen_at": "2026-12-06T15:13:42.184641Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
       "title_en": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
       "title_zh": "比亚迪开通中国最北闪充站 极寒充电仅需多3分钟",
@@ -268,7 +422,7 @@
       "url": "https://carnewschina.com/2026/12/06/byd-seal-06-complaints-surge-115-in-china-after-owners-report-ota-updates-cut-motor-power",
       "published_at": "2026-12-06T09:34:18Z",
       "first_seen_at": "2026-12-06T15:13:42.184641Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
       "title_en": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
       "title_zh": "车主报告 OTA 更新降低了电机功率后，比亚迪 Seal 06 在中国的投诉激增 115%",
@@ -308,7 +462,7 @@
       "url": "https://carnewschina.com/2026/12/06/byd-teams-up-with-formula-1s-governing-body-fia-in-shanghai-as-f1-entry-talks-continue",
       "published_at": "2026-12-06T05:14:49Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_en": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_zh": "比亚迪与一级方程式管理机构国际汽联在上海合作，F1参赛谈判仍在继续",
@@ -327,7 +481,7 @@
       "url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026",
       "published_at": "2026-12-06T03:48:29Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T22:26:23.845971Z",
       "title_original": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_en": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_zh": "宁德时代、比亚迪领跑中国以外电动汽车电池市场，1-10月中国供应商份额跃升至57.1%",
