@@ -1,57 +1,61 @@
 {
-  "generated_at": "2026-12-06T05:46:08.757716Z",
+  "generated_at": "2026-12-06T15:13:42.184641Z",
   "window_hours": 24,
-  "total_items": 12,
-  "total_items_ai_raw": 13,
-  "total_items_raw": 2842,
-  "total_items_all_mode": 2464,
+  "total_items": 9,
+  "total_items_ai_raw": 10,
+  "total_items_raw": 2841,
+  "total_items_all_mode": 2452,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 42280,
+  "archive_total": 42474,
   "site_count": 3,
-  "source_count": 7,
+  "source_count": 4,
   "site_stats": [
-    {
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "count": 7,
-      "raw_count": 2712
-    },
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 3,
-      "raw_count": 4
+      "count": 4,
+      "raw_count": 5
+    },
+    {
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "count": 4,
+      "raw_count": 2719
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "count": 2,
-      "raw_count": 126
+      "count": 1,
+      "raw_count": 117
     }
   ],
   "topic_tag_stats": [
     {
+      "tag": "新能源",
+      "count": 5
+    },
+    {
       "tag": "车企竞争",
-      "count": 6
+      "count": 5
     },
     {
       "tag": "新车上市",
-      "count": 4
+      "count": 3
+    },
+    {
+      "tag": "补能电池",
+      "count": 2
     },
     {
       "tag": "销量市场",
-      "count": 4
-    },
-    {
-      "tag": "新能源",
-      "count": 3
+      "count": 2
     },
     {
       "tag": "供应链",
       "count": 1
     },
     {
-      "tag": "补能电池",
+      "tag": "召回安全",
       "count": 1
     },
     {
@@ -61,6 +65,48 @@
   ],
   "items": [
     {
+      "id": "9a83a5733ef6c087d237675d07632d20ff5c7236",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe",
+      "published_at": "2026-12-06T13:55:31Z",
+      "first_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "title_original": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "title_en": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "title_zh": "比亚迪开通中国最北闪充站 极寒充电仅需多3分钟",
+      "title_bilingual": "比亚迪开通中国最北闪充站 极寒充电仅需多3分钟 / BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "6cf6db459b591145753c71f76ab2d15fbfe4b992",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "url": "https://carnewschina.com/2026/12/06/byd-seal-06-complaints-surge-115-in-china-after-owners-report-ota-updates-cut-motor-power",
+      "published_at": "2026-12-06T09:34:18Z",
+      "first_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "title_original": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "title_en": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "title_zh": "车主报告 OTA 更新降低了电机功率后，比亚迪 Seal 06 在中国的投诉激增 115%",
+      "title_bilingual": "车主报告 OTA 更新降低了电机功率后，比亚迪 Seal 06 在中国的投诉激增 115% / BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "topic_tags": [
+        "新能源",
+        "召回安全",
+        "车企竞争",
+        "供应链",
+        "购车决策"
+      ]
+    },
+    {
       "id": "1a21cc43110ed12179d8069e08dbf2ee128b9e96",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -87,7 +133,7 @@
       "url": "https://carnewschina.com/2026/12/06/byd-teams-up-with-formula-1s-governing-body-fia-in-shanghai-as-f1-entry-talks-continue",
       "published_at": "2026-12-06T05:14:49Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_en": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_zh": "比亚迪与一级方程式管理机构国际汽联在上海合作，F1参赛谈判仍在继续",
@@ -106,7 +152,7 @@
       "url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026",
       "published_at": "2026-12-06T03:48:29Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_en": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_zh": "宁德时代、比亚迪领跑中国以外电动汽车电池市场，1-10月中国供应商份额跃升至57.1%",
@@ -127,7 +173,7 @@
       "url": "http://vc.yiche.com/vplay/14629645.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "全新瑞虎8PLUS，带5度电的HEV，是燃油车的未来？｜广州车展",
       "title_en": null,
       "title_zh": "全新瑞虎8PLUS，带5度电的HEV，是燃油车的未来？｜广州车展",
@@ -145,7 +191,7 @@
       "url": "http://vc.yiche.com/vplay/14596241.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "10 万级 SUV CS75 PLUS 开始谈 CDC，合资车最后一块阵地松了？",
       "title_en": null,
       "title_zh": "10 万级 SUV CS75 PLUS 开始谈 CDC，合资车最后一块阵地松了？",
@@ -163,7 +209,7 @@
       "url": "http://vc.yiche.com/vplay/14611907.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "27.99万起买5米3大型方盒子SUV 方程豹钛9优缺点",
       "title_en": null,
       "title_zh": "27.99万起买5米3大型方盒子SUV 方程豹钛9优缺点",
@@ -181,7 +227,7 @@
       "url": "http://vc.yiche.com/vplay/14624227.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "奇瑞艾瑞泽9：最新家族设计，1.6T、2.0T燃油和1.5T混动",
       "title_en": null,
       "title_zh": "奇瑞艾瑞泽9：最新家族设计，1.6T、2.0T燃油和1.5T混动",
@@ -189,104 +235,53 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
-      ]
-    },
-    {
-      "id": "8cd2a58635a0a01b51139af5fcf1aa8398753a47",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "url": "https://auto.gasgoo.com/news/202612/5I70480217C103.shtml",
-      "published_at": "2026-12-05T10:30:27Z",
-      "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "title_en": null,
-      "title_zh": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "title_bilingual": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "topic_tags": [
-        "供应链",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "d8fc2e3a9b5d894d768a82313d7b9ad7fe02af58",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "url": "https://www.dongchedi.com/article/7715367570946408984",
-      "published_at": null,
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "title_en": null,
-      "title_zh": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "title_bilingual": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "topic_tags": [
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "538b36ee8fcc956756dc227aa1321bfef37ff238",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "车企高管IP，不得不降温！",
-      "url": "https://www.dongchedi.com/article/7715405247703777817",
-      "published_at": null,
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "车企高管IP，不得不降温！",
-      "title_en": null,
-      "title_zh": "车企高管IP，不得不降温！",
-      "title_bilingual": "车企高管IP，不得不降温！",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "b65bd79651d4c873d5f073f93e6414d8a93d1ee4",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "汽车之家 · 论坛精选日报",
-      "title": "总体没让我失望 零跑D99提车分享",
-      "url": "https://club.autohome.com.cn/bbs/thread/be2f88d443128544/116267156-1.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "总体没让我失望 零跑D99提车分享",
-      "title_en": null,
-      "title_zh": "总体没让我失望 零跑D99提车分享",
-      "title_bilingual": "总体没让我失望 零跑D99提车分享",
-      "topic_tags": [
-        "车企竞争",
-        "购车决策"
-      ]
-    },
-    {
-      "id": "8cf2eeb81be8dd242c3f356c2e46eccd335832fc",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "url": "https://juejin.cn/post/7715083820814778402",
-      "published_at": "2026-12-05T08:23:43.420000Z",
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "title_en": null,
-      "title_zh": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "title_bilingual": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "topic_tags": [
-        "销量市场"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "9a83a5733ef6c087d237675d07632d20ff5c7236",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe",
+      "published_at": "2026-12-06T13:55:31Z",
+      "first_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "title_original": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "title_en": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "title_zh": "比亚迪开通中国最北闪充站 极寒充电仅需多3分钟",
+      "title_bilingual": "比亚迪开通中国最北闪充站 极寒充电仅需多3分钟 / BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "6cf6db459b591145753c71f76ab2d15fbfe4b992",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "url": "https://carnewschina.com/2026/12/06/byd-seal-06-complaints-surge-115-in-china-after-owners-report-ota-updates-cut-motor-power",
+      "published_at": "2026-12-06T09:34:18Z",
+      "first_seen_at": "2026-12-06T15:13:42.184641Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
+      "title_original": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "title_en": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "title_zh": "车主报告 OTA 更新降低了电机功率后，比亚迪 Seal 06 在中国的投诉激增 115%",
+      "title_bilingual": "车主报告 OTA 更新降低了电机功率后，比亚迪 Seal 06 在中国的投诉激增 115% / BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
+      "topic_tags": [
+        "新能源",
+        "召回安全",
+        "车企竞争",
+        "供应链",
+        "购车决策"
+      ]
+    },
+    {
       "id": "1a21cc43110ed12179d8069e08dbf2ee128b9e96",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -313,7 +308,7 @@
       "url": "https://carnewschina.com/2026/12/06/byd-teams-up-with-formula-1s-governing-body-fia-in-shanghai-as-f1-entry-talks-continue",
       "published_at": "2026-12-06T05:14:49Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_en": "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
       "title_zh": "比亚迪与一级方程式管理机构国际汽联在上海合作，F1参赛谈判仍在继续",
@@ -332,7 +327,7 @@
       "url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026",
       "published_at": "2026-12-06T03:48:29Z",
       "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_en": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
       "title_zh": "宁德时代、比亚迪领跑中国以外电动汽车电池市场，1-10月中国供应商份额跃升至57.1%",
@@ -353,7 +348,7 @@
       "url": "http://vc.yiche.com/vplay/14629645.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "全新瑞虎8PLUS，带5度电的HEV，是燃油车的未来？｜广州车展",
       "title_en": null,
       "title_zh": "全新瑞虎8PLUS，带5度电的HEV，是燃油车的未来？｜广州车展",
@@ -371,7 +366,7 @@
       "url": "http://vc.yiche.com/vplay/14596241.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "10 万级 SUV CS75 PLUS 开始谈 CDC，合资车最后一块阵地松了？",
       "title_en": null,
       "title_zh": "10 万级 SUV CS75 PLUS 开始谈 CDC，合资车最后一块阵地松了？",
@@ -389,7 +384,7 @@
       "url": "http://vc.yiche.com/vplay/14611907.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "27.99万起买5米3大型方盒子SUV 方程豹钛9优缺点",
       "title_en": null,
       "title_zh": "27.99万起买5米3大型方盒子SUV 方程豹钛9优缺点",
@@ -407,7 +402,7 @@
       "url": "http://vc.yiche.com/vplay/14624227.html",
       "published_at": null,
       "first_seen_at": "2026-12-05T23:49:20.342088Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
+      "last_seen_at": "2026-12-06T15:13:42.184641Z",
       "title_original": "奇瑞艾瑞泽9：最新家族设计，1.6T、2.0T燃油和1.5T混动",
       "title_en": null,
       "title_zh": "奇瑞艾瑞泽9：最新家族设计，1.6T、2.0T燃油和1.5T混动",
@@ -415,99 +410,6 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
-      ]
-    },
-    {
-      "id": "8cd2a58635a0a01b51139af5fcf1aa8398753a47",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "url": "https://auto.gasgoo.com/news/202612/5I70480217C103.shtml",
-      "published_at": "2026-12-05T10:30:27Z",
-      "first_seen_at": "2026-12-06T05:46:08.757716Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "title_en": null,
-      "title_zh": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "title_bilingual": "欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产",
-      "topic_tags": [
-        "供应链",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "d8fc2e3a9b5d894d768a82313d7b9ad7fe02af58",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "url": "https://www.dongchedi.com/article/7715367570946408984",
-      "published_at": null,
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "title_en": null,
-      "title_zh": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "title_bilingual": "2026车企销量目标年终大考：有人提前交卷，有人还差60万辆",
-      "topic_tags": [
-        "销量市场",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "538b36ee8fcc956756dc227aa1321bfef37ff238",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "车企高管IP，不得不降温！",
-      "url": "https://www.dongchedi.com/article/7715405247703777817",
-      "published_at": null,
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "车企高管IP，不得不降温！",
-      "title_en": null,
-      "title_zh": "车企高管IP，不得不降温！",
-      "title_bilingual": "车企高管IP，不得不降温！",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "b65bd79651d4c873d5f073f93e6414d8a93d1ee4",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "汽车之家 · 论坛精选日报",
-      "title": "总体没让我失望 零跑D99提车分享",
-      "url": "https://club.autohome.com.cn/bbs/thread/be2f88d443128544/116267156-1.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "总体没让我失望 零跑D99提车分享",
-      "title_en": null,
-      "title_zh": "总体没让我失望 零跑D99提车分享",
-      "title_bilingual": "总体没让我失望 零跑D99提车分享",
-      "topic_tags": [
-        "车企竞争",
-        "购车决策"
-      ]
-    },
-    {
-      "id": "8cf2eeb81be8dd242c3f356c2e46eccd335832fc",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "url": "https://juejin.cn/post/7715083820814778402",
-      "published_at": "2026-12-05T08:23:43.420000Z",
-      "first_seen_at": "2026-12-05T08:45:57.605316Z",
-      "last_seen_at": "2026-12-06T05:46:08.757716Z",
-      "title_original": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "title_en": null,
-      "title_zh": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "title_bilingual": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "topic_tags": [
-        "销量市场"
       ]
     }
   ],
