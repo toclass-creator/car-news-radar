@@ -1,49 +1,53 @@
 {
-  "generated_at": "2026-12-12T19:15:55.174537Z",
+  "generated_at": "2026-12-13T08:04:23.040307Z",
   "window_hours": 24,
-  "total_items": 17,
-  "total_items_ai_raw": 17,
-  "total_items_raw": 2001,
-  "total_items_all_mode": 1838,
+  "total_items": 18,
+  "total_items_ai_raw": 19,
+  "total_items_raw": 1766,
+  "total_items_all_mode": 1618,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 40998,
+  "archive_total": 40316,
   "site_count": 3,
-  "source_count": 5,
+  "source_count": 8,
   "site_stats": [
-    {
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "count": 12,
-      "raw_count": 1891
-    },
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 5,
-      "raw_count": 5
+      "count": 10,
+      "raw_count": 11
+    },
+    {
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "count": 8,
+      "raw_count": 1674
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 105
+      "raw_count": 81
     }
   ],
   "topic_tag_stats": [
     {
       "tag": "新能源",
-      "count": 11
+      "count": 9
     },
     {
       "tag": "车企竞争",
-      "count": 7
+      "count": 8
     },
     {
       "tag": "新车上市",
-      "count": 6
+      "count": 4
     },
     {
       "tag": "补能电池",
+      "count": 4
+    },
+    {
+      "tag": "供应链",
       "count": 3
     },
     {
@@ -51,19 +55,49 @@
       "count": 3
     },
     {
-      "tag": "供应链",
-      "count": 2
-    },
-    {
-      "tag": "召回安全",
-      "count": 1
-    },
-    {
       "tag": "销量市场",
-      "count": 1
+      "count": 2
     }
   ],
   "items": [
+    {
+      "id": "0826ba01c615a579de25ef5a396a38d1f1eb7684",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "url": "https://carnewschina.com/2026/12/12/byd-delivers-its-150000th-car-in-the-uk-adding-50000-in-six-months",
+      "published_at": "2026-12-12T20:13:16Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "title_en": "BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "title_zh": "比亚迪在英国交付第15万辆汽车，六个月内增加5万辆",
+      "title_bilingual": "比亚迪在英国交付第15万辆汽车，六个月内增加5万辆 / BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1c68e36e1688488170e77cde25fc5e7f58ec805c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "China summons GM over proposed US ban on Chinese cars",
+      "url": "https://carnewschina.com/2026/12/12/china-summons-gm-over-proposed-us-ban-on-chinese-cars",
+      "published_at": "2026-12-12T19:35:40Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "China summons GM over proposed US ban on Chinese cars",
+      "title_en": "China summons GM over proposed US ban on Chinese cars",
+      "title_zh": "中国就美国对中国汽车的禁令传唤通用汽车",
+      "title_bilingual": "中国就美国对中国汽车的禁令传唤通用汽车 / China summons GM over proposed US ban on Chinese cars",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
     {
       "id": "43a8dea95b1e2468eaaefaebfe37e109477defa8",
       "site_id": "tophub",
@@ -73,7 +107,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/e18d62bee3e279f4/116909986-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "踩多少有多少 小鹏MONA L05提车分享",
       "title_en": null,
       "title_zh": "踩多少有多少 小鹏MONA L05提车分享",
@@ -92,7 +126,7 @@
       "url": "https://www.dongchedi.com/article/7717580417361363480",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "魏牌V9X EV：双腔空簧舒适、双电机锋芒内敛，半固态电池好处长远",
       "title_en": null,
       "title_zh": "魏牌V9X EV：双腔空簧舒适、双电机锋芒内敛，半固态电池好处长远",
@@ -112,7 +146,7 @@
       "url": "https://www.dongchedi.com/article/7717873355752292888",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "适合长期持有 四款合资燃油紧凑型SUV推荐",
       "title_en": null,
       "title_zh": "适合长期持有 四款合资燃油紧凑型SUV推荐",
@@ -131,7 +165,7 @@
       "url": "http://vc.yiche.com/vplay/14736318.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "15万内插混大五座SUV，这车行不行？",
       "title_en": null,
       "title_zh": "15万内插混大五座SUV，这车行不行？",
@@ -150,7 +184,7 @@
       "url": "http://vc.yiche.com/vplay/14730921.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "欣哲评车丨既要舒适智能也得开着顺手 问界新M7",
       "title_en": null,
       "title_zh": "欣哲评车丨既要舒适智能也得开着顺手 问界新M7",
@@ -168,7 +202,7 @@
       "url": "http://vc.yiche.com/vplay/14740448.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "电池更大 空间更大 驾辅更强 全新瑞虎8 PLUS代际超越",
       "title_en": null,
       "title_zh": "电池更大 空间更大 驾辅更强 全新瑞虎8 PLUS代际超越",
@@ -186,7 +220,7 @@
       "url": "http://vc.yiche.com/vplay/14761721.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "一车顶三车捷途环游者EV",
       "title_en": null,
       "title_zh": "一车顶三车捷途环游者EV",
@@ -204,7 +238,7 @@
       "url": "http://vc.yiche.com/vplay/14750234.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "比亚迪第三代元PLUS“青春版-唐”这个价格和配置你满意吗？",
       "title_en": null,
       "title_zh": "比亚迪第三代元PLUS“青春版-唐”这个价格和配置你满意吗？",
@@ -222,7 +256,7 @@
       "url": "https://carnewschina.com/2026/12/12/byds-next-gen-dolphin-ev-spotted-in-china-with-a-european-look-and-potential-flash-charging-video",
       "published_at": "2026-12-12T15:53:19Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "BYD’s next-gen Dolphin EV spotted in China with a European look and potential Flash Charging [VIDEO]",
       "title_en": "BYD’s next-gen Dolphin EV spotted in China with a European look and potential Flash Charging [VIDEO]",
       "title_zh": "比亚迪的下一代海豚电动汽车在中国亮相，具有欧洲外观和潜在的闪存充电功能 [视频]",
@@ -235,6 +269,24 @@
       ]
     },
     {
+      "id": "82e9714a0f82a7c32f5f634372ade5a15084c331",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "年底，谁在冲量？",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480829C110.shtml",
+      "published_at": "2026-12-12T15:28:21Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "年底，谁在冲量？",
+      "title_en": null,
+      "title_zh": "年底，谁在冲量？",
+      "title_bilingual": "年底，谁在冲量？",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
       "id": "6d9090f85bd0e3cf05c588b8f6adcf385d63f02f",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -243,7 +295,7 @@
       "url": "https://cnevpost.com/2026/12/12/lynk-co-launches-900l-hybrid-suv",
       "published_at": "2026-12-12T13:11:13Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200",
       "title_en": "Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200",
       "title_zh": "Lynk & Co 在中国推出旗舰 900L 7 座插电式混合动力 SUV，起价 43,200 美元",
@@ -262,7 +314,7 @@
       "url": "https://cnevpost.com/2026/12/12/nio-firefly-launches-glow-rod-edition-sells-out-instantly",
       "published_at": "2026-12-12T12:21:53Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly",
       "title_en": "Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly",
       "title_zh": "Nio Firefly 推出发光棒珍藏版，限量 3 台，立即售空",
@@ -270,6 +322,24 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "25e2486d3bd2bb4f09a13b3f8a46e2b3bfb71431",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-供应链",
+      "title": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480895C103.shtml",
+      "published_at": "2026-12-12T11:56:27Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "title_en": null,
+      "title_zh": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "title_bilingual": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "topic_tags": [
+        "供应链"
       ]
     },
     {
@@ -281,7 +351,7 @@
       "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers",
       "published_at": "2026-12-12T11:13:21Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
       "title_en": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
       "title_zh": "中国传唤通用汽车和其他美国汽车制造商，批评那些从关系中受益却发表有害言论的公司",
@@ -292,104 +362,84 @@
       ]
     },
     {
-      "id": "51bd290a4355c2573a154e1c6af26b0068425dfb",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
-      "url": "http://vc.yiche.com/vplay/14778038.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
-      "title_original": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
+      "id": "ac162f7e181f129e4dab9feddd533f7851c0ef59",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480891C501.shtml",
+      "published_at": "2026-12-12T10:21:19Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
       "title_en": null,
-      "title_zh": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
-      "title_bilingual": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
+      "title_zh": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
+      "title_bilingual": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
       "topic_tags": [
-        "新能源",
-        "召回安全",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "18327607c8df7fb1e991566586973967233b843b",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "9系SUV上车纯电，跟插混比有什么区别？",
-      "url": "http://vc.yiche.com/vplay/14703579.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T03:35:26.807928Z",
-      "title_original": "9系SUV上车纯电，跟插混比有什么区别？",
-      "title_en": null,
-      "title_zh": "9系SUV上车纯电，跟插混比有什么区别？",
-      "title_bilingual": "9系SUV上车纯电，跟插混比有什么区别？",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "c3d0f7f8aa1c32ac15a02f7db9ab5d668bccba27",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "url": "http://vc.yiche.com/vplay/14758914.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T03:35:26.807928Z",
-      "title_original": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "title_en": null,
-      "title_zh": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "title_bilingual": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "743600e130880869477ee4f3d7943094a7711096",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "url": "http://vc.yiche.com/vplay/14716760.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T03:35:26.807928Z",
-      "title_original": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "title_en": null,
-      "title_zh": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "title_bilingual": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "topic_tags": [
+        "补能电池",
         "车企竞争",
         "购车决策"
       ]
     },
     {
-      "id": "eae047cadb93049c8053b9131bf403fa5a8c62ed",
+      "id": "741ccf23b189c2bc18a2d7f0f9705c17749dc278",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
-      "url": "https://carnewschina.com/2026/12/12/geelys-smart-2-hits-2359-sales-in-china-first-month-as-delivery-delays-frustrate-buyers",
-      "published_at": "2026-12-12T02:57:58Z",
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
-      "title_original": "Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
-      "title_en": "Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
-      "title_zh": "吉利 Smart #2 在中国首月销量达 2,359 辆，交货延迟令买家沮丧",
-      "title_bilingual": "吉利 Smart #2 在中国首月销量达 2,359 辆，交货延迟令买家沮丧 / Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
+      "source": "盖世汽车-车企",
+      "title": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480890C109.shtml",
+      "published_at": "2026-12-12T10:09:55Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
+      "title_en": null,
+      "title_zh": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
+      "title_bilingual": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
       "topic_tags": [
-        "新能源",
-        "销量市场",
         "车企竞争"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "0826ba01c615a579de25ef5a396a38d1f1eb7684",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "url": "https://carnewschina.com/2026/12/12/byd-delivers-its-150000th-car-in-the-uk-adding-50000-in-six-months",
+      "published_at": "2026-12-12T20:13:16Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "title_en": "BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "title_zh": "比亚迪在英国交付第15万辆汽车，六个月内增加5万辆",
+      "title_bilingual": "比亚迪在英国交付第15万辆汽车，六个月内增加5万辆 / BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1c68e36e1688488170e77cde25fc5e7f58ec805c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "China summons GM over proposed US ban on Chinese cars",
+      "url": "https://carnewschina.com/2026/12/12/china-summons-gm-over-proposed-us-ban-on-chinese-cars",
+      "published_at": "2026-12-12T19:35:40Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "China summons GM over proposed US ban on Chinese cars",
+      "title_en": "China summons GM over proposed US ban on Chinese cars",
+      "title_zh": "中国就美国对中国汽车的禁令传唤通用汽车",
+      "title_bilingual": "中国就美国对中国汽车的禁令传唤通用汽车 / China summons GM over proposed US ban on Chinese cars",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
       "id": "43a8dea95b1e2468eaaefaebfe37e109477defa8",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -398,7 +448,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/e18d62bee3e279f4/116909986-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "踩多少有多少 小鹏MONA L05提车分享",
       "title_en": null,
       "title_zh": "踩多少有多少 小鹏MONA L05提车分享",
@@ -417,7 +467,7 @@
       "url": "https://www.dongchedi.com/article/7717580417361363480",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "魏牌V9X EV：双腔空簧舒适、双电机锋芒内敛，半固态电池好处长远",
       "title_en": null,
       "title_zh": "魏牌V9X EV：双腔空簧舒适、双电机锋芒内敛，半固态电池好处长远",
@@ -437,7 +487,7 @@
       "url": "https://www.dongchedi.com/article/7717873355752292888",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "适合长期持有 四款合资燃油紧凑型SUV推荐",
       "title_en": null,
       "title_zh": "适合长期持有 四款合资燃油紧凑型SUV推荐",
@@ -456,7 +506,7 @@
       "url": "http://vc.yiche.com/vplay/14736318.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "15万内插混大五座SUV，这车行不行？",
       "title_en": null,
       "title_zh": "15万内插混大五座SUV，这车行不行？",
@@ -475,7 +525,7 @@
       "url": "http://vc.yiche.com/vplay/14730921.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "欣哲评车丨既要舒适智能也得开着顺手 问界新M7",
       "title_en": null,
       "title_zh": "欣哲评车丨既要舒适智能也得开着顺手 问界新M7",
@@ -493,7 +543,7 @@
       "url": "http://vc.yiche.com/vplay/14740448.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "电池更大 空间更大 驾辅更强 全新瑞虎8 PLUS代际超越",
       "title_en": null,
       "title_zh": "电池更大 空间更大 驾辅更强 全新瑞虎8 PLUS代际超越",
@@ -511,7 +561,7 @@
       "url": "http://vc.yiche.com/vplay/14761721.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "一车顶三车捷途环游者EV",
       "title_en": null,
       "title_zh": "一车顶三车捷途环游者EV",
@@ -529,7 +579,7 @@
       "url": "http://vc.yiche.com/vplay/14750234.html",
       "published_at": null,
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "比亚迪第三代元PLUS“青春版-唐”这个价格和配置你满意吗？",
       "title_en": null,
       "title_zh": "比亚迪第三代元PLUS“青春版-唐”这个价格和配置你满意吗？",
@@ -547,7 +597,7 @@
       "url": "https://carnewschina.com/2026/12/12/byds-next-gen-dolphin-ev-spotted-in-china-with-a-european-look-and-potential-flash-charging-video",
       "published_at": "2026-12-12T15:53:19Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "BYD’s next-gen Dolphin EV spotted in China with a European look and potential Flash Charging [VIDEO]",
       "title_en": "BYD’s next-gen Dolphin EV spotted in China with a European look and potential Flash Charging [VIDEO]",
       "title_zh": "比亚迪的下一代海豚电动汽车在中国亮相，具有欧洲外观和潜在的闪存充电功能 [视频]",
@@ -560,6 +610,24 @@
       ]
     },
     {
+      "id": "82e9714a0f82a7c32f5f634372ade5a15084c331",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-销量",
+      "title": "年底，谁在冲量？",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480829C110.shtml",
+      "published_at": "2026-12-12T15:28:21Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "年底，谁在冲量？",
+      "title_en": null,
+      "title_zh": "年底，谁在冲量？",
+      "title_bilingual": "年底，谁在冲量？",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
       "id": "6d9090f85bd0e3cf05c588b8f6adcf385d63f02f",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -568,7 +636,7 @@
       "url": "https://cnevpost.com/2026/12/12/lynk-co-launches-900l-hybrid-suv",
       "published_at": "2026-12-12T13:11:13Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200",
       "title_en": "Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200",
       "title_zh": "Lynk & Co 在中国推出旗舰 900L 7 座插电式混合动力 SUV，起价 43,200 美元",
@@ -587,7 +655,7 @@
       "url": "https://cnevpost.com/2026/12/12/nio-firefly-launches-glow-rod-edition-sells-out-instantly",
       "published_at": "2026-12-12T12:21:53Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly",
       "title_en": "Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly",
       "title_zh": "Nio Firefly 推出发光棒珍藏版，限量 3 台，立即售空",
@@ -595,6 +663,24 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "25e2486d3bd2bb4f09a13b3f8a46e2b3bfb71431",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-供应链",
+      "title": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480895C103.shtml",
+      "published_at": "2026-12-12T11:56:27Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "title_en": null,
+      "title_zh": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "title_bilingual": "亚太股份摩洛哥工厂进入投产准备阶段",
+      "topic_tags": [
+        "供应链"
       ]
     },
     {
@@ -606,7 +692,7 @@
       "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers",
       "published_at": "2026-12-12T11:13:21Z",
       "first_seen_at": "2026-12-12T19:15:55.174537Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
       "title_original": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
       "title_en": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
       "title_zh": "中国传唤通用汽车和其他美国汽车制造商，批评那些从关系中受益却发表有害言论的公司",
@@ -617,98 +703,40 @@
       ]
     },
     {
-      "id": "51bd290a4355c2573a154e1c6af26b0068425dfb",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
-      "url": "http://vc.yiche.com/vplay/14778038.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
-      "title_original": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
+      "id": "ac162f7e181f129e4dab9feddd533f7851c0ef59",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480891C501.shtml",
+      "published_at": "2026-12-12T10:21:19Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
       "title_en": null,
-      "title_zh": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
-      "title_bilingual": "买豪华MPV也要跟风换新能源？谁安全谁舒适还得看完再说",
+      "title_zh": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
+      "title_bilingual": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
       "topic_tags": [
-        "新能源",
-        "召回安全",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "18327607c8df7fb1e991566586973967233b843b",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "9系SUV上车纯电，跟插混比有什么区别？",
-      "url": "http://vc.yiche.com/vplay/14703579.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T03:35:26.807928Z",
-      "title_original": "9系SUV上车纯电，跟插混比有什么区别？",
-      "title_en": null,
-      "title_zh": "9系SUV上车纯电，跟插混比有什么区别？",
-      "title_bilingual": "9系SUV上车纯电，跟插混比有什么区别？",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "c3d0f7f8aa1c32ac15a02f7db9ab5d668bccba27",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "url": "http://vc.yiche.com/vplay/14758914.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T03:35:26.807928Z",
-      "title_original": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "title_en": null,
-      "title_zh": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "title_bilingual": "颜值、空间、越野一把抓！环游者EV场地挑战",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "743600e130880869477ee4f3d7943094a7711096",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "易车网 · 热门视频排行",
-      "title": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "url": "http://vc.yiche.com/vplay/14716760.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T03:35:26.807928Z",
-      "title_original": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "title_en": null,
-      "title_zh": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "title_bilingual": "有纯燃油也有油混，都能10万预算入手！吉利博越L如何选？",
-      "topic_tags": [
+        "补能电池",
         "车企竞争",
         "购车决策"
       ]
     },
     {
-      "id": "eae047cadb93049c8053b9131bf403fa5a8c62ed",
+      "id": "741ccf23b189c2bc18a2d7f0f9705c17749dc278",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
-      "url": "https://carnewschina.com/2026/12/12/geelys-smart-2-hits-2359-sales-in-china-first-month-as-delivery-delays-frustrate-buyers",
-      "published_at": "2026-12-12T02:57:58Z",
-      "first_seen_at": "2026-12-12T03:35:26.807928Z",
-      "last_seen_at": "2026-12-12T19:15:55.174537Z",
-      "title_original": "Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
-      "title_en": "Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
-      "title_zh": "吉利 Smart #2 在中国首月销量达 2,359 辆，交货延迟令买家沮丧",
-      "title_bilingual": "吉利 Smart #2 在中国首月销量达 2,359 辆，交货延迟令买家沮丧 / Geely’s Smart #2 hits 2,359 sales in China first month as delivery delays frustrate buyers",
+      "source": "盖世汽车-车企",
+      "title": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
+      "url": "https://auto.gasgoo.com/news/202612/12I70480890C109.shtml",
+      "published_at": "2026-12-12T10:09:55Z",
+      "first_seen_at": "2026-12-13T08:04:23.040307Z",
+      "last_seen_at": "2026-12-13T08:04:23.040307Z",
+      "title_original": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
+      "title_en": null,
+      "title_zh": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
+      "title_bilingual": "人事变动 | 岚图汽车换帅，CEO蒋焘接任董事长",
       "topic_tags": [
-        "新能源",
-        "销量市场",
         "车企竞争"
       ]
     }
