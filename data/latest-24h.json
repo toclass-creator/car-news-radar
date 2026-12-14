@@ -1,62 +1,323 @@
 {
-  "generated_at": "2026-12-13T23:59:21.517561Z",
+  "generated_at": "2026-12-14T13:48:23.513197Z",
   "window_hours": 24,
-  "total_items": 7,
-  "total_items_ai_raw": 7,
-  "total_items_raw": 1699,
-  "total_items_all_mode": 1556,
+  "total_items": 22,
+  "total_items_ai_raw": 23,
+  "total_items_raw": 2003,
+  "total_items_all_mode": 1818,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 40307,
+  "archive_total": 39863,
   "site_count": 3,
-  "source_count": 1,
+  "source_count": 6,
   "site_stats": [
+    {
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "count": 12,
+      "raw_count": 13
+    },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
-      "count": 7,
-      "raw_count": 1617
+      "count": 10,
+      "raw_count": 1877
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 82
-    },
-    {
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "count": 0,
-      "raw_count": 0
+      "raw_count": 113
     }
   ],
   "topic_tag_stats": [
     {
+      "tag": "车企竞争",
+      "count": 13
+    },
+    {
+      "tag": "新能源",
+      "count": 12
+    },
+    {
       "tag": "新车上市",
-      "count": 3
+      "count": 6
+    },
+    {
+      "tag": "供应链",
+      "count": 4
     },
     {
       "tag": "智能驾驶",
-      "count": 3
+      "count": 4
+    },
+    {
+      "tag": "补能电池",
+      "count": 2
     },
     {
       "tag": "购车决策",
       "count": 2
     },
     {
-      "tag": "车企竞争",
+      "tag": "销量市场",
       "count": 2
     },
     {
-      "tag": "新能源",
-      "count": 1
-    },
-    {
-      "tag": "补能电池",
+      "tag": "价格战",
       "count": 1
     }
   ],
   "items": [
     {
+      "id": "40c5f0aee178120c5e80f264a39ae14e87412569",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "url": "https://www.dongchedi.com/article/7717923498023617086",
+      "published_at": null,
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "title_en": null,
+      "title_zh": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "title_bilingual": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "topic_tags": [
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "e88f1eec138710dc672613ab52cfd883a631a92b",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "url": "https://www.dongchedi.com/article/7718374480335028761",
+      "published_at": null,
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "title_en": null,
+      "title_zh": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "title_bilingual": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "topic_tags": [
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "9558575dc7981c47d76f43eb8da26889acaeab75",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "url": "https://www.dongchedi.com/article/7717630345894380094",
+      "published_at": null,
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "title_en": null,
+      "title_zh": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "title_bilingual": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "topic_tags": [
+        "智能驾驶",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1acf2d1297a39cebb2711e62004752d45b6a6b56",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "url": "https://cnevpost.com/2026/12/14/cpca-cui-china-consumption-tax-reform-local-govt-boosting-consumption",
+      "published_at": "2026-12-14T11:26:52Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "title_en": "CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "title_zh": "CPCA的崔表示，中国的消费税改革有助于地方政府推动消费",
+      "title_bilingual": "CPCA的崔表示，中国的消费税改革有助于地方政府推动消费 / CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "be8da0888eb8f2eb87d7845d788bd8225855a6b9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "url": "https://cnevpost.com/2026/12/14/evergrande-auto-officially-delists-from-hkex",
+      "published_at": "2026-12-14T10:12:25Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "title_en": "Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "title_zh": "恒大汽车市值蒸发99%以上从港交所退市",
+      "title_bilingual": "恒大汽车市值蒸发99%以上从港交所退市 / Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "7dc2d07234dd5d5aa694fb4fd46a7238359f0927",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "China reforms car consumption tax collection, poised to boost consumption",
+      "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection",
+      "published_at": "2026-12-14T08:33:27Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "China reforms car consumption tax collection, poised to boost consumption",
+      "title_en": "China reforms car consumption tax collection, poised to boost consumption",
+      "title_zh": "中国改革汽车消费税征收措施有望刺激消费",
+      "title_bilingual": "中国改革汽车消费税征收措施有望刺激消费 / China reforms car consumption tax collection, poised to boost consumption",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "d31b6172d1f4dafd72429e89122d5c9a4528943f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "url": "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions",
+      "published_at": "2026-12-14T06:44:02Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "title_en": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "title_zh": "特斯拉将中国加入 FSD 订阅区域，但当地网站仍仅提供 9,540 美元买断",
+      "title_bilingual": "特斯拉将中国加入 FSD 订阅区域，但当地网站仍仅提供 9,540 美元买断 / Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "891a3893ee40a14ebdc8cdf20f2b04c04bfb728e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "url": "https://carnewschina.com/2026/12/14/nio-releases-first-official-images-of-all-new-et5t-ahead-of-debut",
+      "published_at": "2026-12-14T05:22:28Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "title_en": "Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "title_zh": "蔚来在首发前发布了全新ET5 Touring（ET5T）的首张官方图片",
+      "title_bilingual": "蔚来在首发前发布了全新ET5 Touring（ET5T）的首张官方图片 / Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "5707abad832d41b5e325ed389f3a12f24efed9c0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "url": "https://cnevpost.com/2026/12/14/buick-to-take-electra-e7-global",
+      "published_at": "2026-12-14T05:20:08Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "title_en": "Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "title_zh": "别克Electra E7在华销量突破4万辆",
+      "title_bilingual": "别克Electra E7在华销量突破4万辆 / Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "topic_tags": [
+        "新能源",
+        "销量市场"
+      ]
+    },
+    {
+      "id": "fbb6a11e0f74914c78340e84ad8290c0c33ae867",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "url": "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring",
+      "published_at": "2026-12-14T04:24:41Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "title_en": "Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "title_zh": "蔚来发布全新ET5 Touring官图，揭示更多外观及牵引细节",
+      "title_bilingual": "蔚来发布全新ET5 Touring官图，揭示更多外观及牵引细节 / Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "3fddc92b2a11164119b1921085dcb3d4ba8fde4c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "url": "https://carnewschina.com/2026/12/14/geelys-lynk-co-to-launch-the-xiaomi-yu7-rival-amid-sales-decline",
+      "published_at": "2026-12-14T03:55:48Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "title_en": "Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "title_zh": "销量下滑 吉利领克将推出小米YU7竞争对手",
+      "title_bilingual": "销量下滑 吉利领克将推出小米YU7竞争对手 / Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "3ef05f97bad124283b5e9ed0f5cd8f6f9898c690",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "url": "https://cnevpost.com/2026/12/14/nio-releases-preview-video-all-new-et5-touring",
+      "published_at": "2026-12-14T03:38:59Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "title_en": "Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "title_zh": "蔚来在 12 月 19 日蔚来日首次亮相之前发布了全新 ET5 Touring 的预览视频",
+      "title_bilingual": "蔚来在 12 月 19 日蔚来日首次亮相之前发布了全新 ET5 Touring 的预览视频 / Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "ac5450ab0607dc55e8c3e5efffb7f0687bf7dab8",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "url": "https://cnevpost.com/2026/12/14/gwm-hk-shares-surge-receiving-overseas-tax-subsidy",
+      "published_at": "2026-12-14T02:04:42Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "title_en": "GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "title_zh": "获得6.22亿美元海外税收补贴 长城汽车香港股价飙升逾14%",
+      "title_bilingual": "获得6.22亿美元海外税收补贴 长城汽车香港股价飙升逾14% / GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "车企竞争"
+      ]
+    },
+    {
       "id": "a9aec0773bae63ef40a9fa048b9606544bc0cf7a",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -65,7 +326,7 @@
       "url": "http://vc.yiche.com/vplay/14736430.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "11万多配宁德电池，综合续航1600多公里，日产NX7优缺点体验",
       "title_en": null,
       "title_zh": "11万多配宁德电池，综合续航1600多公里，日产NX7优缺点体验",
@@ -84,7 +345,7 @@
       "url": "http://vc.yiche.com/vplay/14757164.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "比亚迪海洋首款MPV，海鲸消息新透露",
       "title_en": null,
       "title_zh": "比亚迪海洋首款MPV，海鲸消息新透露",
@@ -103,7 +364,7 @@
       "url": "http://vc.yiche.com/vplay/14772921.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "“吉利王”星越L PLUS 智驾虽非第一梯队但表现不俗，这价位能给激光雷达和后轮转向",
       "title_en": null,
       "title_zh": "“吉利王”星越L PLUS 智驾虽非第一梯队但表现不俗，这价位能给激光雷达和后轮转向",
@@ -122,7 +383,7 @@
       "url": "http://vc.yiche.com/vplay/14773460.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "同级最狠中型插混SUV？探店日产NX7，真香捡漏车",
       "title_en": null,
       "title_zh": "同级最狠中型插混SUV？探店日产NX7，真香捡漏车",
@@ -141,7 +402,7 @@
       "url": "http://vc.yiche.com/vplay/14800088.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "东风日产 NX7 超详细体验！广州老城区辅助驾驶实测，产品力超预期！",
       "title_en": null,
       "title_zh": "东风日产 NX7 超详细体验！广州老城区辅助驾驶实测，产品力超预期！",
@@ -160,7 +421,7 @@
       "url": "http://vc.yiche.com/vplay/14753335.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "四激光雷达加持的27款岚图泰山，综合路况智驾表现如何？",
       "title_en": null,
       "title_zh": "四激光雷达加持的27款岚图泰山，综合路况智驾表现如何？",
@@ -178,18 +439,307 @@
       "url": "http://vc.yiche.com/vplay/14740756.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "捷达VS8，十万级宝藏SUV！",
       "title_en": null,
       "title_zh": "捷达VS8，十万级宝藏SUV！",
       "title_bilingual": "捷达VS8，十万级宝藏SUV！",
       "topic_tags": [
         "新车上市"
+      ]
+    },
+    {
+      "id": "b91320e191f5121406017ae25209f8b178cf6317",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "url": "https://auto.gasgoo.com/news/202612/13I70480949C601.shtml",
+      "published_at": "2026-12-13T19:44:28Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "title_en": null,
+      "title_zh": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "title_bilingual": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "topic_tags": [
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "a5f879bd33eb33ebf3945ec85079b0dd1400cca4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "url": "https://auto.gasgoo.com/news/202612/13I70480852C501.shtml",
+      "published_at": "2026-12-13T17:18:24Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "title_en": null,
+      "title_zh": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "title_bilingual": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争",
+        "供应链"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "40c5f0aee178120c5e80f264a39ae14e87412569",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "url": "https://www.dongchedi.com/article/7717923498023617086",
+      "published_at": null,
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "title_en": null,
+      "title_zh": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "title_bilingual": "小鹏MONA L05拆车：不是扭力梁，不是扭力梁，底盘结构咔咔升级！",
+      "topic_tags": [
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "e88f1eec138710dc672613ab52cfd883a631a92b",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "url": "https://www.dongchedi.com/article/7718374480335028761",
+      "published_at": null,
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "title_en": null,
+      "title_zh": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "title_bilingual": "最难进的丰田供应链，怎么就给比亚迪开了门？",
+      "topic_tags": [
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "9558575dc7981c47d76f43eb8da26889acaeab75",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "懂车帝 · 文章排行榜",
+      "title": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "url": "https://www.dongchedi.com/article/7717630345894380094",
+      "published_at": null,
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "title_en": null,
+      "title_zh": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "title_bilingual": "谈智驾收费：车企为什么宁愿食言也得要钱？",
+      "topic_tags": [
+        "智能驾驶",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1acf2d1297a39cebb2711e62004752d45b6a6b56",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "url": "https://cnevpost.com/2026/12/14/cpca-cui-china-consumption-tax-reform-local-govt-boosting-consumption",
+      "published_at": "2026-12-14T11:26:52Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "title_en": "CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "title_zh": "CPCA的崔表示，中国的消费税改革有助于地方政府推动消费",
+      "title_bilingual": "CPCA的崔表示，中国的消费税改革有助于地方政府推动消费 / CPCA's Cui says China's consumption tax reform helps pivot local governments toward boosting consumption",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "be8da0888eb8f2eb87d7845d788bd8225855a6b9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "url": "https://cnevpost.com/2026/12/14/evergrande-auto-officially-delists-from-hkex",
+      "published_at": "2026-12-14T10:12:25Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "title_en": "Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "title_zh": "恒大汽车市值蒸发99%以上从港交所退市",
+      "title_bilingual": "恒大汽车市值蒸发99%以上从港交所退市 / Evergrande Auto delisted from Hong Kong stock exchange after over 99% of market value wiped out",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "7dc2d07234dd5d5aa694fb4fd46a7238359f0927",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "China reforms car consumption tax collection, poised to boost consumption",
+      "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection",
+      "published_at": "2026-12-14T08:33:27Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "China reforms car consumption tax collection, poised to boost consumption",
+      "title_en": "China reforms car consumption tax collection, poised to boost consumption",
+      "title_zh": "中国改革汽车消费税征收措施有望刺激消费",
+      "title_bilingual": "中国改革汽车消费税征收措施有望刺激消费 / China reforms car consumption tax collection, poised to boost consumption",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "d31b6172d1f4dafd72429e89122d5c9a4528943f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "url": "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions",
+      "published_at": "2026-12-14T06:44:02Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "title_en": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "title_zh": "特斯拉将中国加入 FSD 订阅区域，但当地网站仍仅提供 9,540 美元买断",
+      "title_bilingual": "特斯拉将中国加入 FSD 订阅区域，但当地网站仍仅提供 9,540 美元买断 / Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "891a3893ee40a14ebdc8cdf20f2b04c04bfb728e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "url": "https://carnewschina.com/2026/12/14/nio-releases-first-official-images-of-all-new-et5t-ahead-of-debut",
+      "published_at": "2026-12-14T05:22:28Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "title_en": "Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "title_zh": "蔚来在首发前发布了全新ET5 Touring（ET5T）的首张官方图片",
+      "title_bilingual": "蔚来在首发前发布了全新ET5 Touring（ET5T）的首张官方图片 / Nio releases first official images of all-new ET5 Touring (ET5T) ahead of debut",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "5707abad832d41b5e325ed389f3a12f24efed9c0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "url": "https://cnevpost.com/2026/12/14/buick-to-take-electra-e7-global",
+      "published_at": "2026-12-14T05:20:08Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "title_en": "Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "title_zh": "别克Electra E7在华销量突破4万辆",
+      "title_bilingual": "别克Electra E7在华销量突破4万辆 / Buick to take Electra E7 global as China deliveries exceed 40,000",
+      "topic_tags": [
+        "新能源",
+        "销量市场"
+      ]
+    },
+    {
+      "id": "fbb6a11e0f74914c78340e84ad8290c0c33ae867",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "url": "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring",
+      "published_at": "2026-12-14T04:24:41Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "title_en": "Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "title_zh": "蔚来发布全新ET5 Touring官图，揭示更多外观及牵引细节",
+      "title_bilingual": "蔚来发布全新ET5 Touring官图，揭示更多外观及牵引细节 / Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "3fddc92b2a11164119b1921085dcb3d4ba8fde4c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "url": "https://carnewschina.com/2026/12/14/geelys-lynk-co-to-launch-the-xiaomi-yu7-rival-amid-sales-decline",
+      "published_at": "2026-12-14T03:55:48Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "title_en": "Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "title_zh": "销量下滑 吉利领克将推出小米YU7竞争对手",
+      "title_bilingual": "销量下滑 吉利领克将推出小米YU7竞争对手 / Geely’s Lynk & Co to launch the Xiaomi YU7 rival amid sales decline",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "3ef05f97bad124283b5e9ed0f5cd8f6f9898c690",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "url": "https://cnevpost.com/2026/12/14/nio-releases-preview-video-all-new-et5-touring",
+      "published_at": "2026-12-14T03:38:59Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "title_en": "Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "title_zh": "蔚来在 12 月 19 日蔚来日首次亮相之前发布了全新 ET5 Touring 的预览视频",
+      "title_bilingual": "蔚来在 12 月 19 日蔚来日首次亮相之前发布了全新 ET5 Touring 的预览视频 / Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "ac5450ab0607dc55e8c3e5efffb7f0687bf7dab8",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "url": "https://cnevpost.com/2026/12/14/gwm-hk-shares-surge-receiving-overseas-tax-subsidy",
+      "published_at": "2026-12-14T02:04:42Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "title_en": "GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "title_zh": "获得6.22亿美元海外税收补贴 长城汽车香港股价飙升逾14%",
+      "title_bilingual": "获得6.22亿美元海外税收补贴 长城汽车香港股价飙升逾14% / GWM Hong Kong shares surge over 14% after receiving $622 million overseas tax subsidy",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "车企竞争"
+      ]
+    },
+    {
       "id": "a9aec0773bae63ef40a9fa048b9606544bc0cf7a",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -198,7 +748,7 @@
       "url": "http://vc.yiche.com/vplay/14736430.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "11万多配宁德电池，综合续航1600多公里，日产NX7优缺点体验",
       "title_en": null,
       "title_zh": "11万多配宁德电池，综合续航1600多公里，日产NX7优缺点体验",
@@ -217,7 +767,7 @@
       "url": "http://vc.yiche.com/vplay/14757164.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "比亚迪海洋首款MPV，海鲸消息新透露",
       "title_en": null,
       "title_zh": "比亚迪海洋首款MPV，海鲸消息新透露",
@@ -236,7 +786,7 @@
       "url": "http://vc.yiche.com/vplay/14772921.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "“吉利王”星越L PLUS 智驾虽非第一梯队但表现不俗，这价位能给激光雷达和后轮转向",
       "title_en": null,
       "title_zh": "“吉利王”星越L PLUS 智驾虽非第一梯队但表现不俗，这价位能给激光雷达和后轮转向",
@@ -255,7 +805,7 @@
       "url": "http://vc.yiche.com/vplay/14773460.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "同级最狠中型插混SUV？探店日产NX7，真香捡漏车",
       "title_en": null,
       "title_zh": "同级最狠中型插混SUV？探店日产NX7，真香捡漏车",
@@ -274,7 +824,7 @@
       "url": "http://vc.yiche.com/vplay/14800088.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "东风日产 NX7 超详细体验！广州老城区辅助驾驶实测，产品力超预期！",
       "title_en": null,
       "title_zh": "东风日产 NX7 超详细体验！广州老城区辅助驾驶实测，产品力超预期！",
@@ -293,7 +843,7 @@
       "url": "http://vc.yiche.com/vplay/14753335.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "四激光雷达加持的27款岚图泰山，综合路况智驾表现如何？",
       "title_en": null,
       "title_zh": "四激光雷达加持的27款岚图泰山，综合路况智驾表现如何？",
@@ -311,13 +861,53 @@
       "url": "http://vc.yiche.com/vplay/14740756.html",
       "published_at": null,
       "first_seen_at": "2026-12-13T23:59:21.517561Z",
-      "last_seen_at": "2026-12-13T23:59:21.517561Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
       "title_original": "捷达VS8，十万级宝藏SUV！",
       "title_en": null,
       "title_zh": "捷达VS8，十万级宝藏SUV！",
       "title_bilingual": "捷达VS8，十万级宝藏SUV！",
       "topic_tags": [
         "新车上市"
+      ]
+    },
+    {
+      "id": "b91320e191f5121406017ae25209f8b178cf6317",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "url": "https://auto.gasgoo.com/news/202612/13I70480949C601.shtml",
+      "published_at": "2026-12-13T19:44:28Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "title_en": null,
+      "title_zh": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "title_bilingual": "大众集团官宣启动定制芯片项目，力争降本15%",
+      "topic_tags": [
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "a5f879bd33eb33ebf3945ec85079b0dd1400cca4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "url": "https://auto.gasgoo.com/news/202612/13I70480852C501.shtml",
+      "published_at": "2026-12-13T17:18:24Z",
+      "first_seen_at": "2026-12-14T13:48:23.513197Z",
+      "last_seen_at": "2026-12-14T13:48:23.513197Z",
+      "title_original": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "title_en": null,
+      "title_zh": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "title_bilingual": "E周看点｜宁德时代回应产能利用率；吉利借雷诺渠道出海",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争",
+        "供应链"
       ]
     }
   ],
