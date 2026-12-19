@@ -1,37 +1,39 @@
 {
-  "generated_at": "2026-12-18T21:34:28.492706Z",
+  "generated_at": "2026-12-19T01:00:24.295395Z",
   "sites": [
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
       "ok": true,
       "item_count": 819,
-      "duration_ms": 7490,
+      "duration_ms": 7838,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3002,
-      "duration_ms": 1379,
+      "item_count": 2999,
+      "duration_ms": 1923,
       "error": null
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "ok": true,
-      "item_count": 123,
-      "duration_ms": 1017,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 12987,
+      "error": "HTTPSConnectionPool(host='newsnow.busiyi.world', port=443): Max retries exceeded with url: /api/s?id=36kr (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "successful_sites": 3,
-  "failed_sites": [],
+  "successful_sites": 2,
+  "failed_sites": [
+    "newsnow"
+  ],
   "zero_item_sites": [],
-  "fetched_raw_items": 3944,
-  "items_before_topic_filter": 2877,
-  "items_in_24h": 25,
+  "fetched_raw_items": 3818,
+  "items_before_topic_filter": 2924,
+  "items_in_24h": 26,
   "rss_opml": {
     "enabled": false,
     "path": null,
