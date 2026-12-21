@@ -1,42 +1,46 @@
 {
-  "generated_at": "2026-12-21T01:48:14.150427Z",
+  "generated_at": "2026-12-21T08:22:27.582968Z",
   "window_hours": 24,
-  "total_items": 8,
-  "total_items_ai_raw": 8,
-  "total_items_raw": 2815,
-  "total_items_all_mode": 2547,
+  "total_items": 17,
+  "total_items_ai_raw": 17,
+  "total_items_raw": 3229,
+  "total_items_all_mode": 2917,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 42806,
+  "archive_total": 43655,
   "site_count": 3,
   "source_count": 4,
   "site_stats": [
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 5,
-      "raw_count": 5
+      "count": 14,
+      "raw_count": 14
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "count": 3,
-      "raw_count": 2709
+      "raw_count": 3097
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 101
+      "raw_count": 118
     }
   ],
   "topic_tag_stats": [
     {
-      "tag": "车企竞争",
-      "count": 8
+      "tag": "新能源",
+      "count": 14
     },
     {
-      "tag": "新能源",
-      "count": 5
+      "tag": "车企竞争",
+      "count": 14
+    },
+    {
+      "tag": "召回安全",
+      "count": 3
     },
     {
       "tag": "价格战",
@@ -44,10 +48,18 @@
     },
     {
       "tag": "供应链",
+      "count": 2
+    },
+    {
+      "tag": "新车上市",
+      "count": 2
+    },
+    {
+      "tag": "智能驾驶",
       "count": 1
     },
     {
-      "tag": "召回安全",
+      "tag": "补能电池",
       "count": 1
     },
     {
@@ -57,6 +69,200 @@
   ],
   "items": [
     {
+      "id": "69c0eda10e05eaceabc655d6f86f440c4f9c259c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "url": "https://cnevpost.com/2026/12/21/seres-aiva-pre-sales-me7",
+      "published_at": "2026-12-21T08:17:25Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "title_en": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "title_zh": "Seres支持的Aiva开始预售字节跳动人工智能驱动的ME7电动SUV",
+      "title_bilingual": "Seres支持的Aiva开始预售字节跳动人工智能驱动的ME7电动SUV / Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "topic_tags": [
+        "新能源",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "a5755d1bd7679501f9b4e5906d5a8d564a95ad6b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "url": "https://carnewschina.com/2026/12/21/byd-to-enter-f1-by-acquiring-racing-bulls-or-teaming-up-with-williams",
+      "published_at": "2026-12-21T07:03:50Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "title_en": "BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "title_zh": "比亚迪进军F1 收购Racing Bulls或联手威廉姆斯",
+      "title_bilingual": "比亚迪进军F1 收购Racing Bulls或联手威廉姆斯 / BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "329bb64def9589fafdaf848403899648957efb81",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "url": "https://cnevpost.com/2026/12/21/first-freelander-8-ships-middle-east-jan-2027-launch",
+      "published_at": "2026-12-21T06:56:23Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "title_en": "Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "title_zh": "奇瑞-捷豹路虎联合品牌首批神行者 8 SUV 将于 2027 年 1 月上市前运往中东",
+      "title_bilingual": "奇瑞-捷豹路虎联合品牌首批神行者 8 SUV 将于 2027 年 1 月上市前运往中东 / Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "0080e662d199d1022abf5dbabbb206357818121c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "url": "https://carnewschina.com/2026/12/21/pre-produced-geely-eva-cab-robotaxi-spotted-ahead-of-commercial-rollout",
+      "published_at": "2026-12-21T06:01:52Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "title_en": "Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "title_zh": "预生产的吉利 Eva Cab 机器人出租车在商业推出前被发现",
+      "title_bilingual": "预生产的吉利 Eva Cab 机器人出租车在商业推出前被发现 / Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "topic_tags": [
+        "新能源",
+        "智能驾驶",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "9d9cf364482b23e5765c8a932684b8b0a93acf5b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "url": "https://cnevpost.com/2026/12/21/byd-eyes-racing-bulls-takeover-2030-f1-entry",
+      "published_at": "2026-12-21T05:59:31Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "title_en": "BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "title_zh": "据报道，比亚迪有意收购公牛队，以进军2030年F1",
+      "title_bilingual": "据报道，比亚迪有意收购公牛队，以进军2030年F1 / BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "ec0a3291c529396af26630dd26ff150a57bd9f66",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "url": "https://carnewschina.com/2026/12/21/2027-zeekr-001-to-launch-on-january-8-to-oppose-the-next-gen-nio-et5-touring",
+      "published_at": "2026-12-21T05:01:39Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "title_en": "2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "title_zh": "2027款Zeekr 001将于1月8日推出，对抗下一代蔚来ET5 Touring",
+      "title_bilingual": "2027款Zeekr 001将于1月8日推出，对抗下一代蔚来ET5 Touring / 2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "963abeeab3356c06dc93d2fa82e8e0b9c3a9cfc3",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "url": "https://cnevpost.com/2026/12/21/xpeng-surges-hk-report-turing-chip-unit-spinoff",
+      "published_at": "2026-12-21T03:31:48Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "title_en": "Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "title_zh": "图灵芯片部门分拆消息传出，小鹏汽车在香港股价飙升 13%",
+      "title_bilingual": "图灵芯片部门分拆消息传出，小鹏汽车在香港股价飙升 13% / Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "22bba5f61a43812d6be3c947668e835f72703a32",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "url": "https://cnevpost.com/2026/12/21/jac-shares-fall-recall-maextro-vehicles",
+      "published_at": "2026-12-21T03:07:14Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "title_en": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "title_zh": "江淮汽车召回超过25,000辆Maextro汽车，开盘大幅下跌，股价下跌逾3%",
+      "title_bilingual": "江淮汽车召回超过25,000辆Maextro汽车，开盘大幅下跌，股价下跌逾3% / JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "topic_tags": [
+        "新能源",
+        "召回安全"
+      ]
+    },
+    {
+      "id": "52114a23572c720873ec53cc4d3a547f547e6c6e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "url": "https://cnevpost.com/2026/12/21/zeekr-sets-jan-8-launch-2027-001",
+      "published_at": "2026-12-21T02:26:51Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "title_en": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "title_zh": "继 Nio 推出新的 ET5T 之后，Zeekr 定于 1 月 8 日推出 2027 001",
+      "title_bilingual": "继 Nio 推出新的 ET5T 之后，Zeekr 定于 1 月 8 日推出 2027 001 / Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "d2a1a1330683f0695b44d71565f921ca01bc22cf",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "url": "https://carnewschina.com/2026/12/21/china-ev-battery-complaints-jump-60-percent-warranty-disputes-2026",
+      "published_at": "2026-12-21T02:16:25Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "title_en": "China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "title_zh": "随着保修纠纷增多，中国电动汽车电池投诉猛增近60%",
+      "title_bilingual": "随着保修纠纷增多，中国电动汽车电池投诉猛增近60% / China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "召回安全"
+      ]
+    },
+    {
       "id": "49042603e667f5c2d32f6b229d4af41e6b10f591",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -65,7 +271,7 @@
       "url": "https://cnevpost.com/2026/12/21/nio-jumps-hk-trading-new-et5t-launch",
       "published_at": "2026-12-21T01:44:23Z",
       "first_seen_at": "2026-12-21T01:48:14.150427Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "Nio jumps 7% in early Hong Kong trading after new ET5T launch draws optimism",
       "title_en": "Nio jumps 7% in early Hong Kong trading after new ET5T launch draws optimism",
       "title_zh": "新 ET5T 推出引发乐观情绪后，蔚来在香港早盘上涨 7%",
@@ -84,7 +290,7 @@
       "url": "https://cnevpost.com/2026/12/21/db-80000-annual-sales-nio-new-et5t",
       "published_at": "2026-12-21T01:16:39Z",
       "first_seen_at": "2026-12-21T01:48:14.150427Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "Deutsche Bank sees 80,000 annual sales for Nio's new ET5T as Maextro recall aids independent premium peers",
       "title_en": "Deutsche Bank sees 80,000 annual sales for Nio's new ET5T as Maextro recall aids independent premium peers",
       "title_zh": "Maextro 召回事件帮助独立高端同行，德意志银行预计蔚来新款 ET5T 年销量将达 8 万辆",
@@ -105,7 +311,7 @@
       "url": "http://vc.yiche.com/vplay/14889506.html",
       "published_at": null,
       "first_seen_at": "2026-12-20T22:40:14.887667Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "比亚迪宋ProDM-i要改款？清库优惠过万能不能干？",
       "title_en": null,
       "title_zh": "比亚迪宋ProDM-i要改款？清库优惠过万能不能干？",
@@ -124,7 +330,7 @@
       "url": "https://cnevpost.com/2026/12/20/byd-presses-ahead-feb-2027-australia-launch-ti-7-jlr-lawsuit",
       "published_at": "2026-12-20T13:14:09Z",
       "first_seen_at": "2026-12-20T15:01:11.976595Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "BYD presses ahead with mid-February 2027 Australia launch for Ti 7 despite JLR lawsuit",
       "title_en": "BYD presses ahead with mid-February 2027 Australia launch for Ti 7 despite JLR lawsuit",
       "title_zh": "尽管捷豹路虎提起诉讼，比亚迪仍继续推进 2027 年 2 月中旬在澳大利亚推出 Ti 7",
@@ -143,7 +349,7 @@
       "url": "https://cnevpost.com/2026/12/20/nio-new-et5t-pre-orders-record-high-for-main-brand",
       "published_at": "2026-12-20T12:10:53Z",
       "first_seen_at": "2026-12-20T15:01:11.976595Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "Nio CEO says new ET5T pre-orders hit record high for main brand, explains single-motor shift",
       "title_en": "Nio CEO says new ET5T pre-orders hit record high for main brand, explains single-motor shift",
       "title_zh": "蔚来首席执行官表示新ET5T预订量创主品牌历史新高，解释单电机变速",
@@ -163,7 +369,7 @@
       "url": "https://www.dongchedi.com/article/7720658225448927806",
       "published_at": null,
       "first_seen_at": "2026-12-20T08:33:49.024313Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "现在的问界M9还遥遥领先吗",
       "title_en": null,
       "title_zh": "现在的问界M9还遥遥领先吗",
@@ -181,38 +387,213 @@
       "url": "https://www.dongchedi.com/article/7720879167293981246",
       "published_at": null,
       "first_seen_at": "2026-12-20T08:33:49.024313Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "小鹏GX拆车：别管旗舰不旗舰，拼的还是性价比！",
       "title_en": null,
       "title_zh": "小鹏GX拆车：别管旗舰不旗舰，拼的还是性价比！",
       "title_bilingual": "小鹏GX拆车：别管旗舰不旗舰，拼的还是性价比！",
       "topic_tags": [
         "价格战",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "718e0b89b921f87a5acff31eec5de12aff2d1599",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "url": "https://carnewschina.com/2026/12/20/borgward-went-bust-65-years-ago-and-germans-still-love-it-what-can-chinese-automakers-learn",
-      "published_at": "2026-12-20T05:10:49Z",
-      "first_seen_at": "2026-12-20T08:33:49.024313Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
-      "title_original": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "title_en": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "title_zh": "宝沃65年前破产，德国人依然爱不释手：中国车企能学到什么？",
-      "title_bilingual": "宝沃65年前破产，德国人依然爱不释手：中国车企能学到什么？ / Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "topic_tags": [
-        "新能源",
         "车企竞争"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "69c0eda10e05eaceabc655d6f86f440c4f9c259c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "url": "https://cnevpost.com/2026/12/21/seres-aiva-pre-sales-me7",
+      "published_at": "2026-12-21T08:17:25Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "title_en": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "title_zh": "Seres支持的Aiva开始预售字节跳动人工智能驱动的ME7电动SUV",
+      "title_bilingual": "Seres支持的Aiva开始预售字节跳动人工智能驱动的ME7电动SUV / Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "topic_tags": [
+        "新能源",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "a5755d1bd7679501f9b4e5906d5a8d564a95ad6b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "url": "https://carnewschina.com/2026/12/21/byd-to-enter-f1-by-acquiring-racing-bulls-or-teaming-up-with-williams",
+      "published_at": "2026-12-21T07:03:50Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "title_en": "BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "title_zh": "比亚迪进军F1 收购Racing Bulls或联手威廉姆斯",
+      "title_bilingual": "比亚迪进军F1 收购Racing Bulls或联手威廉姆斯 / BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "329bb64def9589fafdaf848403899648957efb81",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "url": "https://cnevpost.com/2026/12/21/first-freelander-8-ships-middle-east-jan-2027-launch",
+      "published_at": "2026-12-21T06:56:23Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "title_en": "Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "title_zh": "奇瑞-捷豹路虎联合品牌首批神行者 8 SUV 将于 2027 年 1 月上市前运往中东",
+      "title_bilingual": "奇瑞-捷豹路虎联合品牌首批神行者 8 SUV 将于 2027 年 1 月上市前运往中东 / Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "0080e662d199d1022abf5dbabbb206357818121c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "url": "https://carnewschina.com/2026/12/21/pre-produced-geely-eva-cab-robotaxi-spotted-ahead-of-commercial-rollout",
+      "published_at": "2026-12-21T06:01:52Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "title_en": "Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "title_zh": "预生产的吉利 Eva Cab 机器人出租车在商业推出前被发现",
+      "title_bilingual": "预生产的吉利 Eva Cab 机器人出租车在商业推出前被发现 / Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "topic_tags": [
+        "新能源",
+        "智能驾驶",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "9d9cf364482b23e5765c8a932684b8b0a93acf5b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "url": "https://cnevpost.com/2026/12/21/byd-eyes-racing-bulls-takeover-2030-f1-entry",
+      "published_at": "2026-12-21T05:59:31Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "title_en": "BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "title_zh": "据报道，比亚迪有意收购公牛队，以进军2030年F1",
+      "title_bilingual": "据报道，比亚迪有意收购公牛队，以进军2030年F1 / BYD reportedly eyes Racing Bulls takeover for 2030 F1 entry",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "ec0a3291c529396af26630dd26ff150a57bd9f66",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "url": "https://carnewschina.com/2026/12/21/2027-zeekr-001-to-launch-on-january-8-to-oppose-the-next-gen-nio-et5-touring",
+      "published_at": "2026-12-21T05:01:39Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "title_en": "2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "title_zh": "2027款Zeekr 001将于1月8日推出，对抗下一代蔚来ET5 Touring",
+      "title_bilingual": "2027款Zeekr 001将于1月8日推出，对抗下一代蔚来ET5 Touring / 2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "963abeeab3356c06dc93d2fa82e8e0b9c3a9cfc3",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "url": "https://cnevpost.com/2026/12/21/xpeng-surges-hk-report-turing-chip-unit-spinoff",
+      "published_at": "2026-12-21T03:31:48Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "title_en": "Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "title_zh": "图灵芯片部门分拆消息传出，小鹏汽车在香港股价飙升 13%",
+      "title_bilingual": "图灵芯片部门分拆消息传出，小鹏汽车在香港股价飙升 13% / Xpeng surges 13% in Hong Kong amid report of Turing chip unit spinoff",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "22bba5f61a43812d6be3c947668e835f72703a32",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "url": "https://cnevpost.com/2026/12/21/jac-shares-fall-recall-maextro-vehicles",
+      "published_at": "2026-12-21T03:07:14Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "title_en": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "title_zh": "江淮汽车召回超过25,000辆Maextro汽车，开盘大幅下跌，股价下跌逾3%",
+      "title_bilingual": "江淮汽车召回超过25,000辆Maextro汽车，开盘大幅下跌，股价下跌逾3% / JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+      "topic_tags": [
+        "新能源",
+        "召回安全"
+      ]
+    },
+    {
+      "id": "52114a23572c720873ec53cc4d3a547f547e6c6e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "url": "https://cnevpost.com/2026/12/21/zeekr-sets-jan-8-launch-2027-001",
+      "published_at": "2026-12-21T02:26:51Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "title_en": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "title_zh": "继 Nio 推出新的 ET5T 之后，Zeekr 定于 1 月 8 日推出 2027 001",
+      "title_bilingual": "继 Nio 推出新的 ET5T 之后，Zeekr 定于 1 月 8 日推出 2027 001 / Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "d2a1a1330683f0695b44d71565f921ca01bc22cf",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "url": "https://carnewschina.com/2026/12/21/china-ev-battery-complaints-jump-60-percent-warranty-disputes-2026",
+      "published_at": "2026-12-21T02:16:25Z",
+      "first_seen_at": "2026-12-21T08:22:27.582968Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
+      "title_original": "China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "title_en": "China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "title_zh": "随着保修纠纷增多，中国电动汽车电池投诉猛增近60%",
+      "title_bilingual": "随着保修纠纷增多，中国电动汽车电池投诉猛增近60% / China EV battery complaints jump nearly 60% as warranty disputes mount",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "召回安全"
+      ]
+    },
+    {
       "id": "49042603e667f5c2d32f6b229d4af41e6b10f591",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -221,7 +602,7 @@
       "url": "https://cnevpost.com/2026/12/21/nio-jumps-hk-trading-new-et5t-launch",
       "published_at": "2026-12-21T01:44:23Z",
       "first_seen_at": "2026-12-21T01:48:14.150427Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "Nio jumps 7% in early Hong Kong trading after new ET5T launch draws optimism",
       "title_en": "Nio jumps 7% in early Hong Kong trading after new ET5T launch draws optimism",
       "title_zh": "新 ET5T 推出引发乐观情绪后，蔚来在香港早盘上涨 7%",
@@ -240,7 +621,7 @@
       "url": "https://cnevpost.com/2026/12/21/db-80000-annual-sales-nio-new-et5t",
       "published_at": "2026-12-21T01:16:39Z",
       "first_seen_at": "2026-12-21T01:48:14.150427Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "Deutsche Bank sees 80,000 annual sales for Nio's new ET5T as Maextro recall aids independent premium peers",
       "title_en": "Deutsche Bank sees 80,000 annual sales for Nio's new ET5T as Maextro recall aids independent premium peers",
       "title_zh": "Maextro 召回事件帮助独立高端同行，德意志银行预计蔚来新款 ET5T 年销量将达 8 万辆",
@@ -261,7 +642,7 @@
       "url": "http://vc.yiche.com/vplay/14889506.html",
       "published_at": null,
       "first_seen_at": "2026-12-20T22:40:14.887667Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "比亚迪宋ProDM-i要改款？清库优惠过万能不能干？",
       "title_en": null,
       "title_zh": "比亚迪宋ProDM-i要改款？清库优惠过万能不能干？",
@@ -280,7 +661,7 @@
       "url": "https://cnevpost.com/2026/12/20/byd-presses-ahead-feb-2027-australia-launch-ti-7-jlr-lawsuit",
       "published_at": "2026-12-20T13:14:09Z",
       "first_seen_at": "2026-12-20T15:01:11.976595Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "BYD presses ahead with mid-February 2027 Australia launch for Ti 7 despite JLR lawsuit",
       "title_en": "BYD presses ahead with mid-February 2027 Australia launch for Ti 7 despite JLR lawsuit",
       "title_zh": "尽管捷豹路虎提起诉讼，比亚迪仍继续推进 2027 年 2 月中旬在澳大利亚推出 Ti 7",
@@ -299,7 +680,7 @@
       "url": "https://cnevpost.com/2026/12/20/nio-new-et5t-pre-orders-record-high-for-main-brand",
       "published_at": "2026-12-20T12:10:53Z",
       "first_seen_at": "2026-12-20T15:01:11.976595Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "Nio CEO says new ET5T pre-orders hit record high for main brand, explains single-motor shift",
       "title_en": "Nio CEO says new ET5T pre-orders hit record high for main brand, explains single-motor shift",
       "title_zh": "蔚来首席执行官表示新ET5T预订量创主品牌历史新高，解释单电机变速",
@@ -319,7 +700,7 @@
       "url": "https://www.dongchedi.com/article/7720658225448927806",
       "published_at": null,
       "first_seen_at": "2026-12-20T08:33:49.024313Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "现在的问界M9还遥遥领先吗",
       "title_en": null,
       "title_zh": "现在的问界M9还遥遥领先吗",
@@ -337,32 +718,13 @@
       "url": "https://www.dongchedi.com/article/7720879167293981246",
       "published_at": null,
       "first_seen_at": "2026-12-20T08:33:49.024313Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
+      "last_seen_at": "2026-12-21T08:22:27.582968Z",
       "title_original": "小鹏GX拆车：别管旗舰不旗舰，拼的还是性价比！",
       "title_en": null,
       "title_zh": "小鹏GX拆车：别管旗舰不旗舰，拼的还是性价比！",
       "title_bilingual": "小鹏GX拆车：别管旗舰不旗舰，拼的还是性价比！",
       "topic_tags": [
         "价格战",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "718e0b89b921f87a5acff31eec5de12aff2d1599",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "url": "https://carnewschina.com/2026/12/20/borgward-went-bust-65-years-ago-and-germans-still-love-it-what-can-chinese-automakers-learn",
-      "published_at": "2026-12-20T05:10:49Z",
-      "first_seen_at": "2026-12-20T08:33:49.024313Z",
-      "last_seen_at": "2026-12-21T01:48:14.150427Z",
-      "title_original": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "title_en": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "title_zh": "宝沃65年前破产，德国人依然爱不释手：中国车企能学到什么？",
-      "title_bilingual": "宝沃65年前破产，德国人依然爱不释手：中国车企能学到什么？ / Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
-      "topic_tags": [
-        "新能源",
         "车企竞争"
       ]
     }
