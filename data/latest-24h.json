@@ -1,57 +1,49 @@
 {
-  "generated_at": "2026-12-23T07:36:52.061424Z",
+  "generated_at": "2026-12-23T15:29:15.737047Z",
   "window_hours": 24,
-  "total_items": 29,
-  "total_items_ai_raw": 34,
-  "total_items_raw": 2582,
-  "total_items_all_mode": 2292,
+  "total_items": 30,
+  "total_items_ai_raw": 33,
+  "total_items_raw": 2556,
+  "total_items_all_mode": 2267,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 45596,
+  "archive_total": 45203,
   "site_count": 3,
-  "source_count": 11,
+  "source_count": 9,
   "site_stats": [
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 26,
-      "raw_count": 31
+      "count": 27,
+      "raw_count": 30
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
-      "count": 3,
-      "raw_count": 2440
+      "count": 2,
+      "raw_count": 2419
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "count": 0,
-      "raw_count": 111
+      "count": 1,
+      "raw_count": 107
     }
   ],
   "topic_tag_stats": [
     {
       "tag": "新能源",
-      "count": 14
+      "count": 19
     },
     {
       "tag": "车企竞争",
-      "count": 14
+      "count": 16
     },
     {
       "tag": "新车上市",
-      "count": 8
-    },
-    {
-      "tag": "供应链",
       "count": 7
     },
     {
-      "tag": "销量市场",
-      "count": 4
-    },
-    {
-      "tag": "智能驾驶",
+      "tag": "供应链",
       "count": 3
     },
     {
@@ -59,19 +51,259 @@
       "count": 3
     },
     {
-      "tag": "价格战",
+      "tag": "召回安全",
       "count": 2
     },
     {
-      "tag": "召回安全",
+      "tag": "价格战",
+      "count": 1
+    },
+    {
+      "tag": "智能驾驶",
       "count": 1
     },
     {
       "tag": "购车决策",
       "count": 1
+    },
+    {
+      "tag": "销量市场",
+      "count": 1
     }
   ],
   "items": [
+    {
+      "id": "583a0383774ec85b1d877fad87c84a5d3bc22b7a",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "producthunt",
+      "title": "Tesla Dive",
+      "url": "https://www.producthunt.com/products/tesla-dive",
+      "published_at": "2026-12-23T15:29:26.534000Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Tesla Dive",
+      "title_en": "Tesla Dive",
+      "title_zh": "特斯拉潜水",
+      "title_bilingual": "特斯拉潜水 / Tesla Dive",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "b448267adbb98fee6037b934bfd54dad5316bc37",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "汽车之家 · 论坛精选日报",
+      "title": "纯电是终点 媳妇聊乐道L90用车",
+      "url": "https://club.autohome.com.cn/bbs/thread/fc10ed80886f68a4/116748166-1.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "纯电是终点 媳妇聊乐道L90用车",
+      "title_en": null,
+      "title_zh": "纯电是终点 媳妇聊乐道L90用车",
+      "title_bilingual": "纯电是终点 媳妇聊乐道L90用车",
+      "topic_tags": [
+        "新能源",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "020e65a9114633d239dd0d1c21c6e61d7089713d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "url": "https://carnewschina.com/2026/12/23/xpeng-xos-6-4-0-update-in-china-uses-driving-ai-to-slow-cars-in-manual-driving",
+      "published_at": "2026-12-23T13:56:26Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "title_en": "Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "title_zh": "小鹏XOS 6.4.0中国更新使用驾驶人工智能在手动驾驶中减慢汽车速度",
+      "title_bilingual": "小鹏XOS 6.4.0中国更新使用驾驶人工智能在手动驾驶中减慢汽车速度 / Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1a9adb9ee2c28a0276e35e71fdd750e147ddd18b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "url": "https://carnewschina.com/2026/12/23/xpeng-austria-production-bottleneck-magna-slovenia-plant",
+      "published_at": "2026-12-23T12:45:52Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "title_en": "Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "title_zh": "小鹏汽车奥地利生产瓶颈让闲置的斯洛文尼亚麦格纳工厂重新成为焦点",
+      "title_bilingual": "小鹏汽车奥地利生产瓶颈让闲置的斯洛文尼亚麦格纳工厂重新成为焦点 / Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "c41d9362b65c8a819404e7eff61cb3df45a0e11e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "url": "https://carnewschina.com/2026/12/23/sc01-chinese-electric-roadster-opens-presales-in-europe-at-75000-eur",
+      "published_at": "2026-12-23T12:06:38Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "title_en": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "title_zh": "SC01中国电动跑车在欧洲开启预售 售价75,000欧元",
+      "title_bilingual": "SC01中国电动跑车在欧洲开启预售 售价75,000欧元 / SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "13c797e87c02aa5122828e2c3375a670b2ba9b0b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "url": "https://carnewschina.com/2026/12/23/byd-1500kw-flash-charging-delay-germany-australia",
+      "published_at": "2026-12-23T11:37:41Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "title_en": "BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "title_zh": "比亚迪 1,500 kW 闪存充电器在澳大利亚的推出推迟，德国的推出未能实现 300 个充电桩的目标",
+      "title_bilingual": "比亚迪 1,500 kW 闪存充电器在澳大利亚的推出推迟，德国的推出未能实现 300 个充电桩的目标 / BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "10fdeac17ad08b1e2f5df39c72b0979126da4b81",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "url": "https://carnewschina.com/2026/12/23/geely-galaxy-tt-sedan-to-debut-at-the-brussels-motor-show-on-january-8",
+      "published_at": "2026-12-23T11:15:44Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "title_en": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "title_zh": "吉利Galaxy TT轿车将于1月8日在布鲁塞尔车展首次亮相",
+      "title_bilingual": "吉利Galaxy TT轿车将于1月8日在布鲁塞尔车展首次亮相 / Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "a9192d027df380039a93910b501e1fd4178db886",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "url": "https://carnewschina.com/2026/12/23/byd-ti-7-has-a-completely-different-face-from-land-rover-defender-dutch-judge-says-of-social-media-images",
+      "published_at": "2026-12-23T10:26:47Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "title_en": "BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "title_zh": "荷兰法官在谈到社交媒体图片时表示，比亚迪 Ti 7 与路虎卫士“有着完全不同的面孔”",
+      "title_bilingual": "荷兰法官在谈到社交媒体图片时表示，比亚迪 Ti 7 与路虎卫士“有着完全不同的面孔” / BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1a8754ae43b1ed12ff912edd41828bb104547719",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "url": "https://cnevpost.com/2026/12/23/dutch-court-dismisses-jlr-copyright-lawsuit-byd-ti7",
+      "published_at": "2026-12-23T10:20:33Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "title_en": "Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "title_zh": "荷兰法院驳回捷豹路虎针对比亚迪Ti7的版权诉讼",
+      "title_bilingual": "荷兰法院驳回捷豹路虎针对比亚迪Ti7的版权诉讼 / Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "cad373df93d6d92143ed72e96146a89fd81ebf69",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "url": "https://cnevpost.com/2026/12/23/china-nev-retail-dec-1-20-2026",
+      "published_at": "2026-12-23T09:56:12Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "title_en": "China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "title_zh": "12月1-20日中国新能源汽车零售量同比下降4% 渗透率68.8%",
+      "title_bilingual": "12月1-20日中国新能源汽车零售量同比下降4% 渗透率68.8% / China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "topic_tags": [
+        "新能源",
+        "销量市场"
+      ]
+    },
+    {
+      "id": "98bd349b36451a023954262a76322cdd85e96dc0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "url": "https://cnevpost.com/2026/12/23/byd-begins-assembling-yuan-up-uzbekistan-plans-capacity-expansion",
+      "published_at": "2026-12-23T09:11:37Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "title_en": "BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "title_zh": "比亚迪开始在乌兹别克斯坦组装Yuan Up并计划扩大产能",
+      "title_bilingual": "比亚迪开始在乌兹别克斯坦组装Yuan Up并计划扩大产能 / BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "b0fe49575d30b750e8c15130140d066418a24c3c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "url": "https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber",
+      "published_at": "2026-12-23T08:16:15Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "title_en": "Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "title_zh": "小马AI和凡尔纳进入德国，计划与Uber在柏林进行自动驾驶",
+      "title_bilingual": "小马AI和凡尔纳进入德国，计划与Uber在柏林进行自动驾驶 / Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "topic_tags": [
+        "新能源",
+        "智能驾驶"
+      ]
+    },
     {
       "id": "b88941e4bcf436c7cc81c0253c50d2593bfa20f0",
       "site_id": "official_auto",
@@ -81,7 +313,7 @@
       "url": "https://carnewschina.com/2026/12/23/chery-icar-03t-body-splits-near-c-pillar-in-apparent-front-end-crash-cause-unknown",
       "published_at": "2026-12-23T04:41:21Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Chery iCar 03T body splits near C-pillar in apparent front-end crash, cause unknown",
       "title_en": "Chery iCar 03T body splits near C-pillar in apparent front-end crash, cause unknown",
       "title_zh": "奇瑞iCar 03T车身在C柱附近发生明显前端碰撞裂痕，原因不明",
@@ -101,7 +333,7 @@
       "url": "https://cnevpost.com/2026/12/23/zeekr-teases-batman-edition-2027-001",
       "published_at": "2026-12-23T04:08:28Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Zeekr teases Batman edition of 2027 Zeekr 001 as pre-sales kick off December 24",
       "title_en": "Zeekr teases Batman edition of 2027 Zeekr 001 as pre-sales kick off December 24",
       "title_zh": "Zeekr 预告 2027 年 Zeekr 001 蝙蝠侠版将于 12 月 24 日开始预售",
@@ -121,7 +353,7 @@
       "url": "https://carnewschina.com/2026/12/23/updated-zeekr-001-will-get-the-batman-edition-in-collaboration-with-dc",
       "published_at": "2026-12-23T04:06:07Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Updated Zeekr 001 will get the Batman Edition in collaboration with DC",
       "title_en": "Updated Zeekr 001 will get the Batman Edition in collaboration with DC",
       "title_zh": "更新后的 Zeekr 001 将与 DC 合作推出蝙蝠侠版",
@@ -140,7 +372,7 @@
       "url": "https://carnewschina.com/2026/12/23/geely-to-land-over-1000-e5-electric-suvs-in-canada-by-year-end",
       "published_at": "2026-12-23T02:41:47Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Geely to land over 1,000 E5 electric SUVs in Canada by year-end",
       "title_en": "Geely to land over 1,000 E5 electric SUVs in Canada by year-end",
       "title_zh": "吉利年底前将在加拿大投放超过1,000辆E5电动SUV",
@@ -160,7 +392,7 @@
       "url": "https://carnewschina.com/2026/12/23/nio-and-catl-deepen-alliance-with-large-cylindrical-batteries-as-the-next-focus",
       "published_at": "2026-12-23T02:18:37Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Nio and CATL deepen alliance, with large cylindrical batteries as the next focus",
       "title_en": "Nio and CATL deepen alliance, with large cylindrical batteries as the next focus",
       "title_zh": "蔚来与宁德时代深化联盟，大型圆柱电池成下一个重点",
@@ -180,7 +412,7 @@
       "url": "https://cnevpost.com/2026/12/23/geely-e5-arrive-port-of-vancouver-canada-2027-launch",
       "published_at": "2026-12-23T01:50:33Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Geely's first Canadian-spec E5 electric SUVs arrive at Port of Vancouver ahead of 2027 launch",
       "title_en": "Geely's first Canadian-spec E5 electric SUVs arrive at Port of Vancouver ahead of 2027 launch",
       "title_zh": "吉利首款加拿大规格 E5 电动 SUV 将于 2027 年上市前抵达温哥华港",
@@ -200,7 +432,7 @@
       "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus",
       "published_at": "2026-12-23T00:39:14Z",
       "first_seen_at": "2026-12-23T01:06:52.754831Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Nio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus",
       "title_en": "Nio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus",
       "title_zh": "蔚来与宁德时代深化战略合作，大型圆柱电池成为下一阶段重点",
@@ -212,6 +444,22 @@
       ]
     },
     {
+      "id": "ab99edc0d084bb8b51f4e69cd9ef79a8ee5890a5",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481901C601.shtml",
+      "published_at": "2026-12-22T21:54:20Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "title_en": null,
+      "title_zh": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "title_bilingual": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "topic_tags": []
+    },
+    {
       "id": "48effb19fae946783c64888e85d8b543362881fe",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -220,7 +468,7 @@
       "url": "http://vc.yiche.com/vplay/14955418.html",
       "published_at": null,
       "first_seen_at": "2026-12-22T20:57:03.618277Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "硬派SUV也买新不买旧？五大场景分高下",
       "title_en": null,
       "title_zh": "硬派SUV也买新不买旧？五大场景分高下",
@@ -230,399 +478,393 @@
       ]
     },
     {
-      "id": "3553fab0b6ab720c7c62db5f44279e8cb50c20ee",
+      "id": "5e21a04507386cb754cb60a99e520432a369d144",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "全球首次演示 日本NICT实现千兆比特级光无线通信",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481831C409.shtml",
-      "published_at": "2026-12-22T15:20:28Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "全球首次演示 日本NICT实现千兆比特级光无线通信",
+      "source": "盖世汽车-智能网联",
+      "title": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481893C601.shtml",
+      "published_at": "2026-12-22T19:12:18Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
       "title_en": null,
-      "title_zh": "全球首次演示 日本NICT实现千兆比特级光无线通信",
-      "title_bilingual": "全球首次演示 日本NICT实现千兆比特级光无线通信",
+      "title_zh": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
+      "title_bilingual": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "56ba29af40162012219b240fecb1725c407bac2d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "具身量产，很难单打独斗",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481887C601.shtml",
+      "published_at": "2026-12-22T18:58:00Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "具身量产，很难单打独斗",
+      "title_en": null,
+      "title_zh": "具身量产，很难单打独斗",
+      "title_bilingual": "具身量产，很难单打独斗",
       "topic_tags": []
     },
     {
-      "id": "c0c96ddd3ce07f1cbfac927d6a3b3bbd4762e405",
+      "id": "264efb0d400647ed7ddac43bba7cb35ac9ef946a",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481886C409.shtml",
+      "published_at": "2026-12-22T18:25:00Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "title_en": null,
+      "title_zh": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "title_bilingual": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "topic_tags": []
+    },
+    {
+      "id": "574cda9903543ec36c4c74666473c7dbcf7dc5c0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481885C101.shtml",
+      "published_at": "2026-12-22T18:22:44Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "title_en": null,
+      "title_zh": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "title_bilingual": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "topic_tags": []
+    },
+    {
+      "id": "35a67711d13ce47b749ab5e02b9dd8553ce8253f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481871C409.shtml",
+      "published_at": "2026-12-22T18:01:27Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "title_en": null,
+      "title_zh": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "title_bilingual": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "topic_tags": []
+    },
+    {
+      "id": "5c288b74b4bb6a9b6e8d6c733a56145057e9b419",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481870C409.shtml",
+      "published_at": "2026-12-22T17:55:31Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "title_en": null,
+      "title_zh": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "title_bilingual": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "topic_tags": [
+        "召回安全",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "22fb4e4632d009c5bb9fe59c7decc87c459862e4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-供应链",
+      "title": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481869C103.shtml",
+      "published_at": "2026-12-22T17:53:14Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "title_en": null,
+      "title_zh": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "title_bilingual": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "topic_tags": [
+        "供应链"
+      ]
+    },
+    {
+      "id": "058b36370522a4649c0ca5ef00640c4c7ae90bcf",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
       "source": "盖世汽车-行业",
-      "title": "大众集团新的一年，或以员工罢工开始",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481818C109.shtml",
-      "published_at": "2026-12-22T15:14:29Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "大众集团新的一年，或以员工罢工开始",
+      "title": "京东集团：决定向追觅科技注资",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481868C108.shtml",
+      "published_at": "2026-12-22T17:34:01Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "京东集团：决定向追觅科技注资",
       "title_en": null,
-      "title_zh": "大众集团新的一年，或以员工罢工开始",
-      "title_bilingual": "大众集团新的一年，或以员工罢工开始",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "c63458c85de0e905b9c2531096aebf65d2558671",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "url": "https://www.dongchedi.com/article/7721571332801970713",
-      "published_at": null,
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "title_en": null,
-      "title_zh": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "title_bilingual": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "topic_tags": [
-        "车企竞争",
-        "购车决策"
-      ]
-    },
-    {
-      "id": "087614fb78cd8044eff3b30f5d33787fb81ba037",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "url": "https://www.dongchedi.com/article/7721593451507368473",
-      "published_at": null,
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "title_en": null,
-      "title_zh": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "title_bilingual": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "topic_tags": [
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "6aa22b4db71389a08b0317f4f7384359bde5e6ea",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481830C409.shtml",
-      "published_at": "2026-12-22T14:53:32Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
-      "title_en": null,
-      "title_zh": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
-      "title_bilingual": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
+      "title_zh": "京东集团：决定向追觅科技注资",
+      "title_bilingual": "京东集团：决定向追觅科技注资",
       "topic_tags": []
     },
     {
-      "id": "49b835cffb02436c9f92027aef2f3819fcaf1e52",
+      "id": "3fac2281c5b406f376331c6f1a4f98cb6cbdc11c",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481829C409.shtml",
-      "published_at": "2026-12-22T14:51:50Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
+      "source": "盖世汽车-行业",
+      "title": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481833C501.shtml",
+      "published_at": "2026-12-22T16:03:05Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
       "title_en": null,
-      "title_zh": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
-      "title_bilingual": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
+      "title_zh": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
+      "title_bilingual": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
       "topic_tags": [
-        "供应链"
-      ]
-    },
-    {
-      "id": "dee8044e8350488a3c7a30b49213407090430920",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "url": "https://carnewschina.com/2026/12/22/yuanhang-y6-electric-sedan-from-dayun-requires-a-paid-subscription-for-a-heated-steering-wheel-in-china",
-      "published_at": "2026-12-22T14:10:00Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "title_en": "Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "title_zh": "大运远航Y6电动轿车在中国需要付费订购加热方向盘",
-      "title_bilingual": "大运远航Y6电动轿车在中国需要付费订购加热方向盘 / Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "93e1d61e51350ea9950ac69df66749181f40bae1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481825C601.shtml",
-      "published_at": "2026-12-22T14:02:21Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "title_en": null,
-      "title_zh": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "title_bilingual": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "topic_tags": [
-        "销量市场",
-        "供应链"
-      ]
-    },
-    {
-      "id": "f6ff7353b6c28abc8ad884ebc595da85a603c960",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481823C501.shtml",
-      "published_at": "2026-12-22T13:59:41Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "title_en": null,
-      "title_zh": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "title_bilingual": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "topic_tags": [
-        "新能源",
-        "销量市场"
-      ]
-    },
-    {
-      "id": "52d733518659e209afe03eb655cbc1d133a0a54b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "Stellantis退出2027年CES，CEO推进成本削减",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481822C109.shtml",
-      "published_at": "2026-12-22T13:58:08Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "Stellantis退出2027年CES，CEO推进成本削减",
-      "title_en": null,
-      "title_zh": "Stellantis退出2027年CES，CEO推进成本削减",
-      "title_bilingual": "Stellantis退出2027年CES，CEO推进成本削减",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "fe96bf75bcf20764996e890b27276d03eac3c397",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481820C501.shtml",
-      "published_at": "2026-12-22T13:55:06Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "title_en": null,
-      "title_zh": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "title_bilingual": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "topic_tags": [
-        "新能源",
-        "价格战",
-        "供应链"
-      ]
-    },
-    {
-      "id": "77634bbae6ab9c3f4a16194378c1c26cfdba7e60",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "“中国答案”，走不通全球智驾？",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481817C601.shtml",
-      "published_at": "2026-12-22T12:24:52Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "“中国答案”，走不通全球智驾？",
-      "title_en": null,
-      "title_zh": "“中国答案”，走不通全球智驾？",
-      "title_bilingual": "“中国答案”，走不通全球智驾？",
-      "topic_tags": [
-        "智能驾驶"
-      ]
-    },
-    {
-      "id": "95a838a42281155c7b4e5037d680bea416c74fc4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481811C111.shtml",
-      "published_at": "2026-12-22T10:43:03Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "title_en": null,
-      "title_zh": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "title_bilingual": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "topic_tags": [
-        "智能驾驶",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "0a9b6f19bb84d8e5562e51d9b9bcf9cd212db452",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "url": "https://cnevpost.com/2026/12/22/autoflight-breaks-ground-evtol-production-base",
-      "published_at": "2026-12-22T10:41:31Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "title_en": "CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "title_zh": "宁德时代支持的飞翔电动垂直起降生产基地破土动工，年产能2000架飞机",
-      "title_bilingual": "宁德时代支持的飞翔电动垂直起降生产基地破土动工，年产能2000架飞机 / CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "topic_tags": [
-        "新能源",
-        "补能电池",
-        "供应链"
-      ]
-    },
-    {
-      "id": "27a889895da8c737cffe5d1c6c8a4197a8afbf5d",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481810C109.shtml",
-      "published_at": "2026-12-22T10:29:38Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "title_en": null,
-      "title_zh": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "title_bilingual": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "b9d0c323da8aa6ead2f72c4261d392baabeeb2b4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新车",
-      "title": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481809C107.shtml",
-      "published_at": "2026-12-22T10:14:02Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "title_en": null,
-      "title_zh": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "title_bilingual": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "e0eb6611d342e32b8f59eb6e99cf6a74af470855",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "url": "https://cnevpost.com/2026/12/22/zeekr-2027-south-korea-product-plan",
-      "published_at": "2026-12-22T09:24:48Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "title_en": "Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "title_zh": "Zeekr公布2027年韩国产品计划 推出3款新车型",
-      "title_bilingual": "Zeekr公布2027年韩国产品计划 推出3款新车型 / Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "cbcb0e6ad1711ddab03519b2a0090ff01df47a31",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481805C103.shtml",
-      "published_at": "2026-12-22T09:23:15Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "title_en": null,
-      "title_zh": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "title_bilingual": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "topic_tags": [
-        "智能驾驶",
-        "销量市场",
-        "供应链"
-      ]
-    },
-    {
-      "id": "8b177245c44fda8193f831fd7c4ca23ed4068eca",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "url": "https://cnevpost.com/2026/12/22/cpca-cui-china-global-annual-auto-sales-above-50-million",
-      "published_at": "2026-12-22T08:29:05Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "title_en": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "title_zh": "CPCA秘书长预计中国全球汽车年销量长期稳定在5000万辆以上",
-      "title_bilingual": "CPCA秘书长预计中国全球汽车年销量长期稳定在5000万辆以上 / CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "topic_tags": [
-        "新能源",
-        "销量市场"
-      ]
-    },
-    {
-      "id": "16522f45a8d6d094bd9340605e3464890ad236f0",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481780C103.shtml",
-      "published_at": "2026-12-22T07:46:17Z",
-      "first_seen_at": "2026-12-23T01:06:52.754831Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "title_en": null,
-      "title_zh": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "title_bilingual": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "topic_tags": [
-        "供应链"
-      ]
-    },
-    {
-      "id": "cdab81ad99e36a2ecffa8b46c59dba3df67578d9",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "url": "https://auto.gasgoo.com/news/202612/21I70481779C103.shtml",
-      "published_at": "2026-12-22T07:40:46Z",
-      "first_seen_at": "2026-12-23T01:06:52.754831Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "title_en": null,
-      "title_zh": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "title_bilingual": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "topic_tags": [
-        "供应链"
+        "新能源"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "583a0383774ec85b1d877fad87c84a5d3bc22b7a",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "producthunt",
+      "title": "Tesla Dive",
+      "url": "https://www.producthunt.com/products/tesla-dive",
+      "published_at": "2026-12-23T15:29:26.534000Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Tesla Dive",
+      "title_en": "Tesla Dive",
+      "title_zh": "特斯拉潜水",
+      "title_bilingual": "特斯拉潜水 / Tesla Dive",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "b448267adbb98fee6037b934bfd54dad5316bc37",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "汽车之家 · 论坛精选日报",
+      "title": "纯电是终点 媳妇聊乐道L90用车",
+      "url": "https://club.autohome.com.cn/bbs/thread/fc10ed80886f68a4/116748166-1.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "纯电是终点 媳妇聊乐道L90用车",
+      "title_en": null,
+      "title_zh": "纯电是终点 媳妇聊乐道L90用车",
+      "title_bilingual": "纯电是终点 媳妇聊乐道L90用车",
+      "topic_tags": [
+        "新能源",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "020e65a9114633d239dd0d1c21c6e61d7089713d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "url": "https://carnewschina.com/2026/12/23/xpeng-xos-6-4-0-update-in-china-uses-driving-ai-to-slow-cars-in-manual-driving",
+      "published_at": "2026-12-23T13:56:26Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "title_en": "Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "title_zh": "小鹏XOS 6.4.0中国更新使用驾驶人工智能在手动驾驶中减慢汽车速度",
+      "title_bilingual": "小鹏XOS 6.4.0中国更新使用驾驶人工智能在手动驾驶中减慢汽车速度 / Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1a9adb9ee2c28a0276e35e71fdd750e147ddd18b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "url": "https://carnewschina.com/2026/12/23/xpeng-austria-production-bottleneck-magna-slovenia-plant",
+      "published_at": "2026-12-23T12:45:52Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "title_en": "Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "title_zh": "小鹏汽车奥地利生产瓶颈让闲置的斯洛文尼亚麦格纳工厂重新成为焦点",
+      "title_bilingual": "小鹏汽车奥地利生产瓶颈让闲置的斯洛文尼亚麦格纳工厂重新成为焦点 / Xpeng’s Austrian production bottleneck puts idle Slovenian Magna plant back in focus",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "c41d9362b65c8a819404e7eff61cb3df45a0e11e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "url": "https://carnewschina.com/2026/12/23/sc01-chinese-electric-roadster-opens-presales-in-europe-at-75000-eur",
+      "published_at": "2026-12-23T12:06:38Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "title_en": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "title_zh": "SC01中国电动跑车在欧洲开启预售 售价75,000欧元",
+      "title_bilingual": "SC01中国电动跑车在欧洲开启预售 售价75,000欧元 / SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "13c797e87c02aa5122828e2c3375a670b2ba9b0b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "url": "https://carnewschina.com/2026/12/23/byd-1500kw-flash-charging-delay-germany-australia",
+      "published_at": "2026-12-23T11:37:41Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "title_en": "BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "title_zh": "比亚迪 1,500 kW 闪存充电器在澳大利亚的推出推迟，德国的推出未能实现 300 个充电桩的目标",
+      "title_bilingual": "比亚迪 1,500 kW 闪存充电器在澳大利亚的推出推迟，德国的推出未能实现 300 个充电桩的目标 / BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "10fdeac17ad08b1e2f5df39c72b0979126da4b81",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "url": "https://carnewschina.com/2026/12/23/geely-galaxy-tt-sedan-to-debut-at-the-brussels-motor-show-on-january-8",
+      "published_at": "2026-12-23T11:15:44Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "title_en": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "title_zh": "吉利Galaxy TT轿车将于1月8日在布鲁塞尔车展首次亮相",
+      "title_bilingual": "吉利Galaxy TT轿车将于1月8日在布鲁塞尔车展首次亮相 / Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "a9192d027df380039a93910b501e1fd4178db886",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "url": "https://carnewschina.com/2026/12/23/byd-ti-7-has-a-completely-different-face-from-land-rover-defender-dutch-judge-says-of-social-media-images",
+      "published_at": "2026-12-23T10:26:47Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "title_en": "BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "title_zh": "荷兰法官在谈到社交媒体图片时表示，比亚迪 Ti 7 与路虎卫士“有着完全不同的面孔”",
+      "title_bilingual": "荷兰法官在谈到社交媒体图片时表示，比亚迪 Ti 7 与路虎卫士“有着完全不同的面孔” / BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "1a8754ae43b1ed12ff912edd41828bb104547719",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "url": "https://cnevpost.com/2026/12/23/dutch-court-dismisses-jlr-copyright-lawsuit-byd-ti7",
+      "published_at": "2026-12-23T10:20:33Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "title_en": "Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "title_zh": "荷兰法院驳回捷豹路虎针对比亚迪Ti7的版权诉讼",
+      "title_bilingual": "荷兰法院驳回捷豹路虎针对比亚迪Ti7的版权诉讼 / Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "cad373df93d6d92143ed72e96146a89fd81ebf69",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "url": "https://cnevpost.com/2026/12/23/china-nev-retail-dec-1-20-2026",
+      "published_at": "2026-12-23T09:56:12Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "title_en": "China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "title_zh": "12月1-20日中国新能源汽车零售量同比下降4% 渗透率68.8%",
+      "title_bilingual": "12月1-20日中国新能源汽车零售量同比下降4% 渗透率68.8% / China NEV retail sales fall 4% year on year in December 1-20, penetration at 68.8%",
+      "topic_tags": [
+        "新能源",
+        "销量市场"
+      ]
+    },
+    {
+      "id": "98bd349b36451a023954262a76322cdd85e96dc0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "url": "https://cnevpost.com/2026/12/23/byd-begins-assembling-yuan-up-uzbekistan-plans-capacity-expansion",
+      "published_at": "2026-12-23T09:11:37Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "title_en": "BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "title_zh": "比亚迪开始在乌兹别克斯坦组装Yuan Up并计划扩大产能",
+      "title_bilingual": "比亚迪开始在乌兹别克斯坦组装Yuan Up并计划扩大产能 / BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
+      "id": "b0fe49575d30b750e8c15130140d066418a24c3c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "url": "https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber",
+      "published_at": "2026-12-23T08:16:15Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "title_en": "Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "title_zh": "小马AI和凡尔纳进入德国，计划与Uber在柏林进行自动驾驶",
+      "title_bilingual": "小马AI和凡尔纳进入德国，计划与Uber在柏林进行自动驾驶 / Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+      "topic_tags": [
+        "新能源",
+        "智能驾驶"
+      ]
+    },
+    {
       "id": "b88941e4bcf436c7cc81c0253c50d2593bfa20f0",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
@@ -631,7 +873,7 @@
       "url": "https://carnewschina.com/2026/12/23/chery-icar-03t-body-splits-near-c-pillar-in-apparent-front-end-crash-cause-unknown",
       "published_at": "2026-12-23T04:41:21Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Chery iCar 03T body splits near C-pillar in apparent front-end crash, cause unknown",
       "title_en": "Chery iCar 03T body splits near C-pillar in apparent front-end crash, cause unknown",
       "title_zh": "奇瑞iCar 03T车身在C柱附近发生明显前端碰撞裂痕，原因不明",
@@ -651,7 +893,7 @@
       "url": "https://cnevpost.com/2026/12/23/zeekr-teases-batman-edition-2027-001",
       "published_at": "2026-12-23T04:08:28Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Zeekr teases Batman edition of 2027 Zeekr 001 as pre-sales kick off December 24",
       "title_en": "Zeekr teases Batman edition of 2027 Zeekr 001 as pre-sales kick off December 24",
       "title_zh": "Zeekr 预告 2027 年 Zeekr 001 蝙蝠侠版将于 12 月 24 日开始预售",
@@ -671,7 +913,7 @@
       "url": "https://carnewschina.com/2026/12/23/updated-zeekr-001-will-get-the-batman-edition-in-collaboration-with-dc",
       "published_at": "2026-12-23T04:06:07Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Updated Zeekr 001 will get the Batman Edition in collaboration with DC",
       "title_en": "Updated Zeekr 001 will get the Batman Edition in collaboration with DC",
       "title_zh": "更新后的 Zeekr 001 将与 DC 合作推出蝙蝠侠版",
@@ -690,7 +932,7 @@
       "url": "https://carnewschina.com/2026/12/23/geely-to-land-over-1000-e5-electric-suvs-in-canada-by-year-end",
       "published_at": "2026-12-23T02:41:47Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Geely to land over 1,000 E5 electric SUVs in Canada by year-end",
       "title_en": "Geely to land over 1,000 E5 electric SUVs in Canada by year-end",
       "title_zh": "吉利年底前将在加拿大投放超过1,000辆E5电动SUV",
@@ -710,7 +952,7 @@
       "url": "https://carnewschina.com/2026/12/23/nio-and-catl-deepen-alliance-with-large-cylindrical-batteries-as-the-next-focus",
       "published_at": "2026-12-23T02:18:37Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Nio and CATL deepen alliance, with large cylindrical batteries as the next focus",
       "title_en": "Nio and CATL deepen alliance, with large cylindrical batteries as the next focus",
       "title_zh": "蔚来与宁德时代深化联盟，大型圆柱电池成下一个重点",
@@ -730,7 +972,7 @@
       "url": "https://cnevpost.com/2026/12/23/geely-e5-arrive-port-of-vancouver-canada-2027-launch",
       "published_at": "2026-12-23T01:50:33Z",
       "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Geely's first Canadian-spec E5 electric SUVs arrive at Port of Vancouver ahead of 2027 launch",
       "title_en": "Geely's first Canadian-spec E5 electric SUVs arrive at Port of Vancouver ahead of 2027 launch",
       "title_zh": "吉利首款加拿大规格 E5 电动 SUV 将于 2027 年上市前抵达温哥华港",
@@ -750,7 +992,7 @@
       "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus",
       "published_at": "2026-12-23T00:39:14Z",
       "first_seen_at": "2026-12-23T01:06:52.754831Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "Nio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus",
       "title_en": "Nio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus",
       "title_zh": "蔚来与宁德时代深化战略合作，大型圆柱电池成为下一阶段重点",
@@ -762,6 +1004,22 @@
       ]
     },
     {
+      "id": "ab99edc0d084bb8b51f4e69cd9ef79a8ee5890a5",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481901C601.shtml",
+      "published_at": "2026-12-22T21:54:20Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "title_en": null,
+      "title_zh": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "title_bilingual": "【全球汽车新技术观察】 11月上期〡英飞凌携手高通开发中央车载计算机；提雅智行开源多款端到端模型；欧盟Forest项目验证轻量化生物复合材料，减重高达35%",
+      "topic_tags": []
+    },
+    {
       "id": "48effb19fae946783c64888e85d8b543362881fe",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -770,7 +1028,7 @@
       "url": "http://vc.yiche.com/vplay/14955418.html",
       "published_at": null,
       "first_seen_at": "2026-12-22T20:57:03.618277Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
       "title_original": "硬派SUV也买新不买旧？五大场景分高下",
       "title_en": null,
       "title_zh": "硬派SUV也买新不买旧？五大场景分高下",
@@ -780,394 +1038,156 @@
       ]
     },
     {
-      "id": "3553fab0b6ab720c7c62db5f44279e8cb50c20ee",
+      "id": "5e21a04507386cb754cb60a99e520432a369d144",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "全球首次演示 日本NICT实现千兆比特级光无线通信",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481831C409.shtml",
-      "published_at": "2026-12-22T15:20:28Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "全球首次演示 日本NICT实现千兆比特级光无线通信",
+      "source": "盖世汽车-智能网联",
+      "title": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481893C601.shtml",
+      "published_at": "2026-12-22T19:12:18Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
       "title_en": null,
-      "title_zh": "全球首次演示 日本NICT实现千兆比特级光无线通信",
-      "title_bilingual": "全球首次演示 日本NICT实现千兆比特级光无线通信",
+      "title_zh": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
+      "title_bilingual": "车企把AI练成了金牌导购，却没人把它练成贷款顾问",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "56ba29af40162012219b240fecb1725c407bac2d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-智能网联",
+      "title": "具身量产，很难单打独斗",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481887C601.shtml",
+      "published_at": "2026-12-22T18:58:00Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "具身量产，很难单打独斗",
+      "title_en": null,
+      "title_zh": "具身量产，很难单打独斗",
+      "title_bilingual": "具身量产，很难单打独斗",
       "topic_tags": []
     },
     {
-      "id": "c0c96ddd3ce07f1cbfac927d6a3b3bbd4762e405",
+      "id": "264efb0d400647ed7ddac43bba7cb35ac9ef946a",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481886C409.shtml",
+      "published_at": "2026-12-22T18:25:00Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "title_en": null,
+      "title_zh": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "title_bilingual": "赛轮思推出搭载英伟达Thor的车载AI盒 可融合语音视觉打造多模态AI座舱",
+      "topic_tags": []
+    },
+    {
+      "id": "574cda9903543ec36c4c74666473c7dbcf7dc5c0",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481885C101.shtml",
+      "published_at": "2026-12-22T18:22:44Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "title_en": null,
+      "title_zh": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "title_bilingual": "法雷奥推出全球首创Agentics智能体汽车 可实时分析情境并自主采取行动",
+      "topic_tags": []
+    },
+    {
+      "id": "35a67711d13ce47b749ab5e02b9dd8553ce8253f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481871C409.shtml",
+      "published_at": "2026-12-22T18:01:27Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "title_en": null,
+      "title_zh": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "title_bilingual": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+      "topic_tags": []
+    },
+    {
+      "id": "5c288b74b4bb6a9b6e8d6c733a56145057e9b419",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新技术",
+      "title": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481870C409.shtml",
+      "published_at": "2026-12-22T17:55:31Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "title_en": null,
+      "title_zh": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "title_bilingual": "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估",
+      "topic_tags": [
+        "召回安全",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "22fb4e4632d009c5bb9fe59c7decc87c459862e4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-供应链",
+      "title": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481869C103.shtml",
+      "published_at": "2026-12-22T17:53:14Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "title_en": null,
+      "title_zh": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "title_bilingual": "斯凯孚与卧龙电驱签署战略合作协议，聚焦算力中心与具身智能等领域",
+      "topic_tags": [
+        "供应链"
+      ]
+    },
+    {
+      "id": "058b36370522a4649c0ca5ef00640c4c7ae90bcf",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
       "source": "盖世汽车-行业",
-      "title": "大众集团新的一年，或以员工罢工开始",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481818C109.shtml",
-      "published_at": "2026-12-22T15:14:29Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "大众集团新的一年，或以员工罢工开始",
+      "title": "京东集团：决定向追觅科技注资",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481868C108.shtml",
+      "published_at": "2026-12-22T17:34:01Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "京东集团：决定向追觅科技注资",
       "title_en": null,
-      "title_zh": "大众集团新的一年，或以员工罢工开始",
-      "title_bilingual": "大众集团新的一年，或以员工罢工开始",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "c63458c85de0e905b9c2531096aebf65d2558671",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "url": "https://www.dongchedi.com/article/7721571332801970713",
-      "published_at": null,
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "title_en": null,
-      "title_zh": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "title_bilingual": "舒适与豪华的极致融合 试驾理想L8 Livis",
-      "topic_tags": [
-        "车企竞争",
-        "购车决策"
-      ]
-    },
-    {
-      "id": "087614fb78cd8044eff3b30f5d33787fb81ba037",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "url": "https://www.dongchedi.com/article/7721593451507368473",
-      "published_at": null,
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "title_en": null,
-      "title_zh": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "title_bilingual": "驾乘更舒心 吉利缤越超能版新老款车型对比",
-      "topic_tags": [
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "6aa22b4db71389a08b0317f4f7384359bde5e6ea",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481830C409.shtml",
-      "published_at": "2026-12-22T14:53:32Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
-      "title_en": null,
-      "title_zh": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
-      "title_bilingual": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
+      "title_zh": "京东集团：决定向追觅科技注资",
+      "title_bilingual": "京东集团：决定向追觅科技注资",
       "topic_tags": []
     },
     {
-      "id": "49b835cffb02436c9f92027aef2f3819fcaf1e52",
+      "id": "3fac2281c5b406f376331c6f1a4f98cb6cbdc11c",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481829C409.shtml",
-      "published_at": "2026-12-22T14:51:50Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
+      "source": "盖世汽车-行业",
+      "title": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481833C501.shtml",
+      "published_at": "2026-12-22T16:03:05Z",
+      "first_seen_at": "2026-12-23T15:29:15.737047Z",
+      "last_seen_at": "2026-12-23T15:29:15.737047Z",
+      "title_original": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
       "title_en": null,
-      "title_zh": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
-      "title_bilingual": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
+      "title_zh": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
+      "title_bilingual": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
       "topic_tags": [
-        "供应链"
-      ]
-    },
-    {
-      "id": "dee8044e8350488a3c7a30b49213407090430920",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "url": "https://carnewschina.com/2026/12/22/yuanhang-y6-electric-sedan-from-dayun-requires-a-paid-subscription-for-a-heated-steering-wheel-in-china",
-      "published_at": "2026-12-22T14:10:00Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "title_en": "Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "title_zh": "大运远航Y6电动轿车在中国需要付费订购加热方向盘",
-      "title_bilingual": "大运远航Y6电动轿车在中国需要付费订购加热方向盘 / Yuanhang Y6 electric sedan from Dayun requires a paid subscription for a heated steering wheel in China",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "93e1d61e51350ea9950ac69df66749181f40bae1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481825C601.shtml",
-      "published_at": "2026-12-22T14:02:21Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "title_en": null,
-      "title_zh": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "title_bilingual": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
-      "topic_tags": [
-        "销量市场",
-        "供应链"
-      ]
-    },
-    {
-      "id": "f6ff7353b6c28abc8ad884ebc595da85a603c960",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481823C501.shtml",
-      "published_at": "2026-12-22T13:59:41Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "title_en": null,
-      "title_zh": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "title_bilingual": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
-      "topic_tags": [
-        "新能源",
-        "销量市场"
-      ]
-    },
-    {
-      "id": "52d733518659e209afe03eb655cbc1d133a0a54b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "Stellantis退出2027年CES，CEO推进成本削减",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481822C109.shtml",
-      "published_at": "2026-12-22T13:58:08Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "Stellantis退出2027年CES，CEO推进成本削减",
-      "title_en": null,
-      "title_zh": "Stellantis退出2027年CES，CEO推进成本削减",
-      "title_bilingual": "Stellantis退出2027年CES，CEO推进成本削减",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "fe96bf75bcf20764996e890b27276d03eac3c397",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481820C501.shtml",
-      "published_at": "2026-12-22T13:55:06Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "title_en": null,
-      "title_zh": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "title_bilingual": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
-      "topic_tags": [
-        "新能源",
-        "价格战",
-        "供应链"
-      ]
-    },
-    {
-      "id": "77634bbae6ab9c3f4a16194378c1c26cfdba7e60",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "“中国答案”，走不通全球智驾？",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481817C601.shtml",
-      "published_at": "2026-12-22T12:24:52Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "“中国答案”，走不通全球智驾？",
-      "title_en": null,
-      "title_zh": "“中国答案”，走不通全球智驾？",
-      "title_bilingual": "“中国答案”，走不通全球智驾？",
-      "topic_tags": [
-        "智能驾驶"
-      ]
-    },
-    {
-      "id": "95a838a42281155c7b4e5037d680bea416c74fc4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481811C111.shtml",
-      "published_at": "2026-12-22T10:43:03Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "title_en": null,
-      "title_zh": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "title_bilingual": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
-      "topic_tags": [
-        "智能驾驶",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "0a9b6f19bb84d8e5562e51d9b9bcf9cd212db452",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "url": "https://cnevpost.com/2026/12/22/autoflight-breaks-ground-evtol-production-base",
-      "published_at": "2026-12-22T10:41:31Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "title_en": "CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "title_zh": "宁德时代支持的飞翔电动垂直起降生产基地破土动工，年产能2000架飞机",
-      "title_bilingual": "宁德时代支持的飞翔电动垂直起降生产基地破土动工，年产能2000架飞机 / CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
-      "topic_tags": [
-        "新能源",
-        "补能电池",
-        "供应链"
-      ]
-    },
-    {
-      "id": "27a889895da8c737cffe5d1c6c8a4197a8afbf5d",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481810C109.shtml",
-      "published_at": "2026-12-22T10:29:38Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "title_en": null,
-      "title_zh": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "title_bilingual": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "b9d0c323da8aa6ead2f72c4261d392baabeeb2b4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新车",
-      "title": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481809C107.shtml",
-      "published_at": "2026-12-22T10:14:02Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "title_en": null,
-      "title_zh": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "title_bilingual": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "e0eb6611d342e32b8f59eb6e99cf6a74af470855",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "url": "https://cnevpost.com/2026/12/22/zeekr-2027-south-korea-product-plan",
-      "published_at": "2026-12-22T09:24:48Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "title_en": "Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "title_zh": "Zeekr公布2027年韩国产品计划 推出3款新车型",
-      "title_bilingual": "Zeekr公布2027年韩国产品计划 推出3款新车型 / Zeekr unveils 2027 South Korea product plan with 3 new models",
-      "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "cbcb0e6ad1711ddab03519b2a0090ff01df47a31",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481805C103.shtml",
-      "published_at": "2026-12-22T09:23:15Z",
-      "first_seen_at": "2026-12-23T07:36:52.061424Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "title_en": null,
-      "title_zh": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "title_bilingual": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
-      "topic_tags": [
-        "智能驾驶",
-        "销量市场",
-        "供应链"
-      ]
-    },
-    {
-      "id": "8b177245c44fda8193f831fd7c4ca23ed4068eca",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "url": "https://cnevpost.com/2026/12/22/cpca-cui-china-global-annual-auto-sales-above-50-million",
-      "published_at": "2026-12-22T08:29:05Z",
-      "first_seen_at": "2026-12-22T15:12:15.546797Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "title_en": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "title_zh": "CPCA秘书长预计中国全球汽车年销量长期稳定在5000万辆以上",
-      "title_bilingual": "CPCA秘书长预计中国全球汽车年销量长期稳定在5000万辆以上 / CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
-      "topic_tags": [
-        "新能源",
-        "销量市场"
-      ]
-    },
-    {
-      "id": "16522f45a8d6d094bd9340605e3464890ad236f0",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "url": "https://auto.gasgoo.com/news/202612/22I70481780C103.shtml",
-      "published_at": "2026-12-22T07:46:17Z",
-      "first_seen_at": "2026-12-23T01:06:52.754831Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "title_en": null,
-      "title_zh": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "title_bilingual": "萝卜快跑迪拜新增三大片区，运营时间延至23点",
-      "topic_tags": [
-        "供应链"
-      ]
-    },
-    {
-      "id": "cdab81ad99e36a2ecffa8b46c59dba3df67578d9",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "url": "https://auto.gasgoo.com/news/202612/21I70481779C103.shtml",
-      "published_at": "2026-12-22T07:40:46Z",
-      "first_seen_at": "2026-12-23T01:06:52.754831Z",
-      "last_seen_at": "2026-12-23T07:36:52.061424Z",
-      "title_original": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "title_en": null,
-      "title_zh": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "title_bilingual": "峰飞eVTOL智造基地动工，具备年产2000架航空器能力",
-      "topic_tags": [
-        "供应链"
+        "新能源"
       ]
     }
   ],
