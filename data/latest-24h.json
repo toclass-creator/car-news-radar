@@ -1,77 +1,165 @@
 {
-  "generated_at": "2026-12-28T07:42:14.164162Z",
+  "generated_at": "2026-12-28T18:31:29.891047Z",
   "window_hours": 24,
-  "total_items": 35,
-  "total_items_ai_raw": 35,
-  "total_items_raw": 3255,
-  "total_items_all_mode": 2996,
+  "total_items": 18,
+  "total_items_ai_raw": 21,
+  "total_items_raw": 2502,
+  "total_items_all_mode": 2313,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 48861,
+  "archive_total": 48820,
   "site_count": 3,
-  "source_count": 7,
+  "source_count": 9,
   "site_stats": [
-    {
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "count": 23,
-      "raw_count": 3102
-    },
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 11,
-      "raw_count": 11
+      "count": 10,
+      "raw_count": 13
+    },
+    {
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "count": 7,
+      "raw_count": 2379
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 1,
-      "raw_count": 142
+      "raw_count": 110
     }
   ],
   "topic_tag_stats": [
     {
       "tag": "车企竞争",
-      "count": 23
+      "count": 13
     },
     {
       "tag": "新能源",
-      "count": 14
+      "count": 9
     },
     {
       "tag": "新车上市",
-      "count": 14
+      "count": 5
     },
     {
-      "tag": "购车决策",
-      "count": 6
-    },
-    {
-      "tag": "价格战",
-      "count": 4
-    },
-    {
-      "tag": "补能电池",
-      "count": 3
-    },
-    {
-      "tag": "销量市场",
+      "tag": "供应链",
       "count": 3
     },
     {
       "tag": "智能驾驶",
+      "count": 3
+    },
+    {
+      "tag": "补能电池",
       "count": 2
     },
     {
-      "tag": "供应链",
-      "count": 1
+      "tag": "购车决策",
+      "count": 2
     },
     {
-      "tag": "召回安全",
-      "count": 1
+      "tag": "销量市场",
+      "count": 2
     }
   ],
   "items": [
+    {
+      "id": "8c64977e8859680f520219751ccd62ca0ab5feea",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "url": "https://auto.sina.cn/newcar/2026-12-28/detail-inkfcpni6694574.d.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "title_en": null,
+      "title_zh": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "title_bilingual": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "topic_tags": [
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "33c5f005ff560ac7fa34246334a5aa4d84276d6c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Maextro SUV from JAC and Huawei revealed in patent images",
+      "url": "https://carnewschina.com/2026/12/28/maextro-suv-from-jac-and-huawei-revealed-in-patent-images",
+      "published_at": "2026-12-28T16:14:34Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "Maextro SUV from JAC and Huawei revealed in patent images",
+      "title_en": "Maextro SUV from JAC and Huawei revealed in patent images",
+      "title_zh": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相",
+      "title_bilingual": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相 / Maextro SUV from JAC and Huawei revealed in patent images",
+      "topic_tags": [
+        "新能源",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "7057cd2eb27ac046ef1e0123d8a1810108d40065",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "url": "https://cnevpost.com/2026/12/28/catl-partners-with-france-entech-sodium-ion-energy-storage",
+      "published_at": "2026-12-28T10:12:25Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "title_en": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "title_zh": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能",
+      "title_bilingual": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能 / CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "85ba82b6ea51d011c9a5e1d3975f4498728aff41",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "url": "https://carnewschina.com/2026/12/28/leapmotor-hits-1-million-annual-sales-targets-1-4-million-in-2027",
+      "published_at": "2026-12-28T08:52:54Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "title_en": "Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "title_zh": "零跑汽车年销量突破100万辆 2027年目标140万辆",
+      "title_bilingual": "零跑汽车年销量突破100万辆 2027年目标140万辆 / Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "be547460864579e47384223a6ac222e07d01e55b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-Self Driving",
+      "title": "Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "url": "https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix",
+      "published_at": "2026-12-28T08:34:04Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "title_en": "Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "title_zh": "前理想汽车智能驾驶负责人加入自动驾驶货车制造商新石器成为技术合作伙伴",
+      "title_bilingual": "前理想汽车智能驾驶负责人加入自动驾驶货车制造商新石器成为技术合作伙伴 / Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "topic_tags": [
+        "智能驾驶",
+        "车企竞争",
+        "供应链"
+      ]
+    },
     {
       "id": "ee1c4b3890f7b8f8f7ecd150653d177b4ce6f821",
       "site_id": "tophub",
@@ -81,7 +169,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/41150ffd9e9fcb4d/117086733-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "智驾是王道 小鹏MONA L03提车分享",
       "title_en": null,
       "title_zh": "智驾是王道 小鹏MONA L03提车分享",
@@ -101,7 +189,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/41acdf971b7140a0/117075591-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "通过性很好 iCAR 超级V23提车分享",
       "title_en": null,
       "title_zh": "通过性很好 iCAR 超级V23提车分享",
@@ -119,7 +207,7 @@
       "url": "https://www.dongchedi.com/article/7723424472187257368",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "2026款理想L8 Livis新车商品性评价",
       "title_en": null,
       "title_zh": "2026款理想L8 Livis新车商品性评价",
@@ -138,7 +226,7 @@
       "url": "https://auto.sina.cn/news/2026-12-28/detail-inkfrzyp0309528.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "零跑高层人事调整 实行轮值CEO制度",
       "title_en": null,
       "title_zh": "零跑高层人事调整 实行轮值CEO制度",
@@ -156,7 +244,7 @@
       "url": "https://cnevpost.com/2026/12/28/mirattery-issues-2-abs-tranches",
       "published_at": "2026-12-28T06:48:28Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Nio's battery asset operator Mirattery issues 2 ABS tranches totaling $204 million",
       "title_en": "Nio's battery asset operator Mirattery issues 2 ABS tranches totaling $204 million",
       "title_zh": "蔚来电池资产运营商Mittery发行两笔ABS，总额达2.04亿美元",
@@ -176,7 +264,7 @@
       "url": "https://carnewschina.com/2026/12/28/geely-seeks-nuclear-specialist-in-china-bringing-atomic-tech-to-evs",
       "published_at": "2026-12-28T05:24:23Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Geely seeks nuclear specialist in China, bringing atomic tech to EVs",
       "title_en": "Geely seeks nuclear specialist in China, bringing atomic tech to EVs",
       "title_zh": "吉利在中国寻找核专家，将原子技术引入电动汽车",
@@ -195,7 +283,7 @@
       "url": "https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0",
       "published_at": "2026-12-28T03:49:56Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users",
       "title_en": "Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users",
       "title_zh": "蔚来推出最新车辆系统更新，为超过80万用户带来NWM 3.0",
@@ -215,7 +303,7 @@
       "url": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027",
       "published_at": "2026-12-28T02:09:38Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Leapmotor hits 1 million annual sales target ahead of schedule, eyes 1.4 million in 2027",
       "title_en": "Leapmotor hits 1 million annual sales target ahead of schedule, eyes 1.4 million in 2027",
       "title_zh": "零跑汽车提前实现年销量100万辆目标 2027年销量目标140万辆",
@@ -235,7 +323,7 @@
       "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit",
       "published_at": "2026-12-28T01:40:14Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Xpeng announces new external supply partnership for chip unit following spin-off report",
       "title_en": "Xpeng announces new external supply partnership for chip unit following spin-off report",
       "title_zh": "小鹏汽车在分拆报告后宣布建立新的芯片部门外部供应合作伙伴关系",
@@ -255,7 +343,7 @@
       "url": "https://news.ycombinator.com/item?id=51080048",
       "published_at": "2026-12-28T00:56:44Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "M4 Max on Linux: up to 2.8× the battery life",
       "title_en": "M4 Max on Linux: up to 2.8× the battery life",
       "title_zh": "Linux 上的 M4 Max：电池寿命延长至 2.8 倍",
@@ -273,7 +361,7 @@
       "url": "http://vc.yiche.com/vplay/15001793.html",
       "published_at": null,
       "first_seen_at": "2026-12-27T20:53:59.186408Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "当家庭SUV，开始懂得人的情绪",
       "title_en": null,
       "title_zh": "当家庭SUV，开始懂得人的情绪",
@@ -291,7 +379,7 @@
       "url": "http://vc.yiche.com/vplay/14989592.html",
       "published_at": null,
       "first_seen_at": "2026-12-27T20:53:59.186408Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "20万级纯电猎装轿跑！极氪007GT到底有哪些亮点？",
       "title_en": null,
       "title_zh": "20万级纯电猎装轿跑！极氪007GT到底有哪些亮点？",
@@ -302,444 +390,124 @@
       ]
     },
     {
-      "id": "0e973e6c92f07e5405929e7bbd7f996e92f4cf5e",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "url": "https://auto.sina.cn/newcar/2026-12-24/detail-inkffnei6963442.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "title_en": null,
-      "title_zh": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "title_bilingual": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "topic_tags": [
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "c34879fd936c373b75b45832f8c7aa1920304789",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "url": "https://auto.sina.cn/news/2026-12-26/detail-inkfnkxz5779645.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "title_en": null,
-      "title_zh": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "title_bilingual": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "topic_tags": [
-        "补能电池",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "e9f5185c60469c4551d18e4c28b14d87c4f0b283",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "url": "https://auto.sina.cn/newcar/2026-12-21/detail-inkexfqq2954797.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "title_en": null,
-      "title_zh": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "title_bilingual": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "topic_tags": []
-    },
-    {
-      "id": "fada1087d839d099c5003b38fdd6ed1cf37d8600",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "方程豹70万销量达成 年度销量破40万",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfirca7112274.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "方程豹70万销量达成 年度销量破40万",
-      "title_en": null,
-      "title_zh": "方程豹70万销量达成 年度销量破40万",
-      "title_bilingual": "方程豹70万销量达成 年度销量破40万",
-      "topic_tags": [
-        "销量市场"
-      ]
-    },
-    {
-      "id": "86b70a60ede75251b7265578679f1ed675fe7490",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "新一代奔驰S级轿车上市 售价101.6万起",
-      "url": "https://auto.sina.cn/newcar/j/2026-12-18/detail-inkeqkac1235785.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "新一代奔驰S级轿车上市 售价101.6万起",
-      "title_en": null,
-      "title_zh": "新一代奔驰S级轿车上市 售价101.6万起",
-      "title_bilingual": "新一代奔驰S级轿车上市 售价101.6万起",
-      "topic_tags": [
-        "价格战",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "2fee1ac70b1e044ce2f85898ebce18f64d5f5205",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "url": "https://auto.sina.cn/news/2026-12-21/detail-inkewzhq8567249.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "title_en": null,
-      "title_zh": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "title_bilingual": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "topic_tags": [
-        "新车上市"
-      ]
-    },
-    {
-      "id": "114175a5ebfe1dddeb804fab127dab99c27e41d4",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "埃安N60 510 Pro上市焕新价9.98万元",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfizsq0855163.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "埃安N60 510 Pro上市焕新价9.98万元",
-      "title_en": null,
-      "title_zh": "埃安N60 510 Pro上市焕新价9.98万元",
-      "title_bilingual": "埃安N60 510 Pro上市焕新价9.98万元",
-      "topic_tags": [
-        "新车上市"
-      ]
-    },
-    {
-      "id": "289bd09b2559cf5777d4e9f10fe645fea29e0128",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfirca7077085.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "title_en": null,
-      "title_zh": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "title_bilingual": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "68c972b26f993ff56a6ed6914594f533b57ed330",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "出厂就是超级英雄 静态体验2027款极氪001",
-      "url": "https://auto.sina.cn/review/2026-12-24/detail-inkffncu1200667.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "出厂就是超级英雄 静态体验2027款极氪001",
-      "title_en": null,
-      "title_zh": "出厂就是超级英雄 静态体验2027款极氪001",
-      "title_bilingual": "出厂就是超级英雄 静态体验2027款极氪001",
-      "topic_tags": [
-        "车企竞争",
-        "购车决策"
-      ]
-    },
-    {
-      "id": "d1119ad1c17f2c88355c52584b2e6091eb9a0fc2",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "url": "https://auto.sina.cn/newcar/x/2026-12-18/detail-inkeqcvf6004072.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "title_en": null,
-      "title_zh": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "title_bilingual": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "656a700775e30919cf459586a45f048332f02bed",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "冰上一天 —— AUDI 冰雪试驾手记",
-      "url": "https://auto.sina.cn/review/2026-12-21/detail-inkewqsy1280564.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "冰上一天 —— AUDI 冰雪试驾手记",
-      "title_en": null,
-      "title_zh": "冰上一天 —— AUDI 冰雪试驾手记",
-      "title_bilingual": "冰上一天 —— AUDI 冰雪试驾手记",
-      "topic_tags": [
-        "购车决策"
-      ]
-    },
-    {
-      "id": "506aa69195a325488e1f3c7064635b952d02c401",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "超级置换价17.68万元起 华境S五座版正式上市",
-      "url": "https://auto.sina.cn/newcar/2026-12-19/detail-inkerrvp0852962.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "超级置换价17.68万元起 华境S五座版正式上市",
-      "title_en": null,
-      "title_zh": "超级置换价17.68万元起 华境S五座版正式上市",
-      "title_bilingual": "超级置换价17.68万元起 华境S五座版正式上市",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "cb6fd143230166a204f4c1523e6b1bdaf3d465ae",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "对生活用心 试驾新一代林肯航海家",
-      "url": "https://auto.sina.cn/review/2026-12-23/detail-inkfcawp6788985.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "对生活用心 试驾新一代林肯航海家",
-      "title_en": null,
-      "title_zh": "对生活用心 试驾新一代林肯航海家",
-      "title_bilingual": "对生活用心 试驾新一代林肯航海家",
-      "topic_tags": [
-        "购车决策"
-      ]
-    },
-    {
-      "id": "ed72b501dab52eae7edf7f11ad34acfeb4d7de9c",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfikvm6602518.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "title_en": null,
-      "title_zh": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "title_bilingual": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "727c828032e2e9ad3053c47bfcf4eea99269ee8a",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "url": "https://auto.sina.cn/jishu/2026-12-23/detail-inkfcieu1531875.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T00:33:54.889980Z",
-      "title_original": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "title_en": null,
-      "title_zh": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "title_bilingual": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "topic_tags": [
-        "召回安全",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "1adb5834bb86c4f94b00dd305f48096b4da7d914",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "url": "https://auto.sina.cn/newcar/2026-12-19/detail-inkesxsn9422466.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T00:33:54.889980Z",
-      "title_original": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "title_en": null,
-      "title_zh": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "title_bilingual": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "topic_tags": [
-        "价格战",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "f0b3e181d9238d648f6d6bed897072e2fdc41ca7",
+      "id": "78b4ef8e2177ea246a5f4ab8be438ced58dbd073",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
-      "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models",
-      "published_at": "2026-12-27T12:35:33Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
-      "title_en": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
-      "title_zh": "比亚迪将类似特斯拉FSD的城市导航引入海鸥等经济型车型，覆盖中国300万用户",
-      "title_bilingual": "比亚迪将类似特斯拉FSD的城市导航引入海鸥等经济型车型，覆盖中国300万用户 / BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+      "source": "盖世汽车-车企",
+      "title": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
+      "url": "https://auto.gasgoo.com/news/202612/27I70482271C109.shtml",
+      "published_at": "2026-12-27T20:10:16Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
+      "title_en": null,
+      "title_zh": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
+      "title_bilingual": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
       "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "79893dcf73a3c2b8d668422c13a67ca6a51f2e7c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life",
-      "published_at": "2026-12-27T12:31:50Z",
-      "first_seen_at": "2026-12-27T20:53:59.186408Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "title_en": "BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "title_zh": "比亚迪推出特斯拉 FSD 竞争对手，可在中国城市驾驶 300 万辆汽车 - 无需订阅，终身免费",
-      "title_bilingual": "比亚迪推出特斯拉 FSD 竞争对手，可在中国城市驾驶 300 万辆汽车 - 无需订阅，终身免费 / BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "15f640a915e21600574b2b415308f0ecee7b8f7c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life",
-      "published_at": "2026-12-27T12:31:50Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-27T16:27:51.477139Z",
-      "title_original": "BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "title_en": "BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "title_zh": "比亚迪为 300 万辆没有 LiDAR 的汽车提供城市导航，终身免费",
-      "title_bilingual": "比亚迪为 300 万辆没有 LiDAR 的汽车提供城市导航，终身免费 / BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "f1c46384d1595e813e199d4c8f9054e2c1252573",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties",
-      "published_at": "2026-12-27T11:28:20Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "title_en": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "title_zh": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系",
-      "title_bilingual": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系 / BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "topic_tags": [
-        "新能源",
         "智能驾驶",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "2986918070948ae0d968b84c3dabe2756b03402c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "url": "https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries",
-      "published_at": "2026-12-27T10:25:00Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "title_en": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "title_zh": "蔚来旗舰SUV ES9累计交付5万辆，最新1万辆耗时46天",
-      "title_bilingual": "蔚来旗舰SUV ES9累计交付5万辆，最新1万辆耗时46天 / Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
         "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "2a4fbbfdeeaed813fe09aae53df44bbe40b76123",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "url": "https://www.dongchedi.com/article/7723544010698031641",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T09:11:18.810064Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "title_en": null,
-      "title_zh": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "title_bilingual": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "购车决策",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "174ebbde522c863f28274c9961654ff95f5d33cc",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet",
-      "published_at": "2026-12-27T08:50:26Z",
-      "first_seen_at": "2026-12-27T09:11:18.810064Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "title_en": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "title_zh": "吉利完成了自己的“星链”第一阶段的72颗卫星，但尚未用于宽带",
-      "title_bilingual": "吉利完成了自己的“星链”第一阶段的72颗卫星，但尚未用于宽带 / Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
+        "供应链"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "8c64977e8859680f520219751ccd62ca0ab5feea",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "url": "https://auto.sina.cn/newcar/2026-12-28/detail-inkfcpni6694574.d.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "title_en": null,
+      "title_zh": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "title_bilingual": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
+      "topic_tags": [
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "33c5f005ff560ac7fa34246334a5aa4d84276d6c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Maextro SUV from JAC and Huawei revealed in patent images",
+      "url": "https://carnewschina.com/2026/12/28/maextro-suv-from-jac-and-huawei-revealed-in-patent-images",
+      "published_at": "2026-12-28T16:14:34Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "Maextro SUV from JAC and Huawei revealed in patent images",
+      "title_en": "Maextro SUV from JAC and Huawei revealed in patent images",
+      "title_zh": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相",
+      "title_bilingual": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相 / Maextro SUV from JAC and Huawei revealed in patent images",
+      "topic_tags": [
+        "新能源",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "7057cd2eb27ac046ef1e0123d8a1810108d40065",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "url": "https://cnevpost.com/2026/12/28/catl-partners-with-france-entech-sodium-ion-energy-storage",
+      "published_at": "2026-12-28T10:12:25Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "title_en": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "title_zh": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能",
+      "title_bilingual": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能 / CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "85ba82b6ea51d011c9a5e1d3975f4498728aff41",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "url": "https://carnewschina.com/2026/12/28/leapmotor-hits-1-million-annual-sales-targets-1-4-million-in-2027",
+      "published_at": "2026-12-28T08:52:54Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "title_en": "Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "title_zh": "零跑汽车年销量突破100万辆 2027年目标140万辆",
+      "title_bilingual": "零跑汽车年销量突破100万辆 2027年目标140万辆 / Leapmotor hits 1 million annual sales, targets 1.4 million in 2027",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "be547460864579e47384223a6ac222e07d01e55b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-Self Driving",
+      "title": "Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "url": "https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix",
+      "published_at": "2026-12-28T08:34:04Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "title_en": "Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "title_zh": "前理想汽车智能驾驶负责人加入自动驾驶货车制造商新石器成为技术合作伙伴",
+      "title_bilingual": "前理想汽车智能驾驶负责人加入自动驾驶货车制造商新石器成为技术合作伙伴 / Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
+      "topic_tags": [
+        "智能驾驶",
+        "车企竞争",
+        "供应链"
+      ]
+    },
+    {
       "id": "ee1c4b3890f7b8f8f7ecd150653d177b4ce6f821",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -748,7 +516,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/41150ffd9e9fcb4d/117086733-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "智驾是王道 小鹏MONA L03提车分享",
       "title_en": null,
       "title_zh": "智驾是王道 小鹏MONA L03提车分享",
@@ -768,7 +536,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/41acdf971b7140a0/117075591-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "通过性很好 iCAR 超级V23提车分享",
       "title_en": null,
       "title_zh": "通过性很好 iCAR 超级V23提车分享",
@@ -786,7 +554,7 @@
       "url": "https://www.dongchedi.com/article/7723424472187257368",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "2026款理想L8 Livis新车商品性评价",
       "title_en": null,
       "title_zh": "2026款理想L8 Livis新车商品性评价",
@@ -805,7 +573,7 @@
       "url": "https://auto.sina.cn/news/2026-12-28/detail-inkfrzyp0309528.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "零跑高层人事调整 实行轮值CEO制度",
       "title_en": null,
       "title_zh": "零跑高层人事调整 实行轮值CEO制度",
@@ -823,7 +591,7 @@
       "url": "https://cnevpost.com/2026/12/28/mirattery-issues-2-abs-tranches",
       "published_at": "2026-12-28T06:48:28Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Nio's battery asset operator Mirattery issues 2 ABS tranches totaling $204 million",
       "title_en": "Nio's battery asset operator Mirattery issues 2 ABS tranches totaling $204 million",
       "title_zh": "蔚来电池资产运营商Mittery发行两笔ABS，总额达2.04亿美元",
@@ -843,7 +611,7 @@
       "url": "https://carnewschina.com/2026/12/28/geely-seeks-nuclear-specialist-in-china-bringing-atomic-tech-to-evs",
       "published_at": "2026-12-28T05:24:23Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Geely seeks nuclear specialist in China, bringing atomic tech to EVs",
       "title_en": "Geely seeks nuclear specialist in China, bringing atomic tech to EVs",
       "title_zh": "吉利在中国寻找核专家，将原子技术引入电动汽车",
@@ -862,7 +630,7 @@
       "url": "https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0",
       "published_at": "2026-12-28T03:49:56Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users",
       "title_en": "Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users",
       "title_zh": "蔚来推出最新车辆系统更新，为超过80万用户带来NWM 3.0",
@@ -882,7 +650,7 @@
       "url": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027",
       "published_at": "2026-12-28T02:09:38Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Leapmotor hits 1 million annual sales target ahead of schedule, eyes 1.4 million in 2027",
       "title_en": "Leapmotor hits 1 million annual sales target ahead of schedule, eyes 1.4 million in 2027",
       "title_zh": "零跑汽车提前实现年销量100万辆目标 2027年销量目标140万辆",
@@ -902,7 +670,7 @@
       "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit",
       "published_at": "2026-12-28T01:40:14Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "Xpeng announces new external supply partnership for chip unit following spin-off report",
       "title_en": "Xpeng announces new external supply partnership for chip unit following spin-off report",
       "title_zh": "小鹏汽车在分拆报告后宣布建立新的芯片部门外部供应合作伙伴关系",
@@ -922,7 +690,7 @@
       "url": "https://news.ycombinator.com/item?id=51080048",
       "published_at": "2026-12-28T00:56:44Z",
       "first_seen_at": "2026-12-28T07:42:14.164162Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "M4 Max on Linux: up to 2.8× the battery life",
       "title_en": "M4 Max on Linux: up to 2.8× the battery life",
       "title_zh": "Linux 上的 M4 Max：电池寿命延长至 2.8 倍",
@@ -940,7 +708,7 @@
       "url": "http://vc.yiche.com/vplay/15001793.html",
       "published_at": null,
       "first_seen_at": "2026-12-27T20:53:59.186408Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "当家庭SUV，开始懂得人的情绪",
       "title_en": null,
       "title_zh": "当家庭SUV，开始懂得人的情绪",
@@ -958,7 +726,7 @@
       "url": "http://vc.yiche.com/vplay/14989592.html",
       "published_at": null,
       "first_seen_at": "2026-12-27T20:53:59.186408Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
       "title_original": "20万级纯电猎装轿跑！极氪007GT到底有哪些亮点？",
       "title_en": null,
       "title_zh": "20万级纯电猎装轿跑！极氪007GT到底有哪些亮点？",
@@ -969,439 +737,23 @@
       ]
     },
     {
-      "id": "0e973e6c92f07e5405929e7bbd7f996e92f4cf5e",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "url": "https://auto.sina.cn/newcar/2026-12-24/detail-inkffnei6963442.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "title_en": null,
-      "title_zh": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "title_bilingual": "标配900V兆瓦智充 2027款极氪001开启预售",
-      "topic_tags": [
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "c34879fd936c373b75b45832f8c7aa1920304789",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "url": "https://auto.sina.cn/news/2026-12-26/detail-inkfnkxz5779645.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "title_en": null,
-      "title_zh": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "title_bilingual": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
-      "topic_tags": [
-        "补能电池",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "e9f5185c60469c4551d18e4c28b14d87c4f0b283",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "url": "https://auto.sina.cn/newcar/2026-12-21/detail-inkexfqq2954797.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "title_en": null,
-      "title_zh": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "title_bilingual": "AI定义汽车，先有AI，再有车 AIVA ME7预订价25万起",
-      "topic_tags": []
-    },
-    {
-      "id": "fada1087d839d099c5003b38fdd6ed1cf37d8600",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "方程豹70万销量达成 年度销量破40万",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfirca7112274.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "方程豹70万销量达成 年度销量破40万",
-      "title_en": null,
-      "title_zh": "方程豹70万销量达成 年度销量破40万",
-      "title_bilingual": "方程豹70万销量达成 年度销量破40万",
-      "topic_tags": [
-        "销量市场"
-      ]
-    },
-    {
-      "id": "86b70a60ede75251b7265578679f1ed675fe7490",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "新一代奔驰S级轿车上市 售价101.6万起",
-      "url": "https://auto.sina.cn/newcar/j/2026-12-18/detail-inkeqkac1235785.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "新一代奔驰S级轿车上市 售价101.6万起",
-      "title_en": null,
-      "title_zh": "新一代奔驰S级轿车上市 售价101.6万起",
-      "title_bilingual": "新一代奔驰S级轿车上市 售价101.6万起",
-      "topic_tags": [
-        "价格战",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "2fee1ac70b1e044ce2f85898ebce18f64d5f5205",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "url": "https://auto.sina.cn/news/2026-12-21/detail-inkewzhq8567249.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "title_en": null,
-      "title_zh": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "title_bilingual": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
-      "topic_tags": [
-        "新车上市"
-      ]
-    },
-    {
-      "id": "114175a5ebfe1dddeb804fab127dab99c27e41d4",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "埃安N60 510 Pro上市焕新价9.98万元",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfizsq0855163.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "埃安N60 510 Pro上市焕新价9.98万元",
-      "title_en": null,
-      "title_zh": "埃安N60 510 Pro上市焕新价9.98万元",
-      "title_bilingual": "埃安N60 510 Pro上市焕新价9.98万元",
-      "topic_tags": [
-        "新车上市"
-      ]
-    },
-    {
-      "id": "289bd09b2559cf5777d4e9f10fe645fea29e0128",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfirca7077085.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "title_en": null,
-      "title_zh": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "title_bilingual": "奇瑞全新QQ5量产版官图首次曝光 高度还原概念车设计",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "68c972b26f993ff56a6ed6914594f533b57ed330",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "出厂就是超级英雄 静态体验2027款极氪001",
-      "url": "https://auto.sina.cn/review/2026-12-24/detail-inkffncu1200667.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "出厂就是超级英雄 静态体验2027款极氪001",
-      "title_en": null,
-      "title_zh": "出厂就是超级英雄 静态体验2027款极氪001",
-      "title_bilingual": "出厂就是超级英雄 静态体验2027款极氪001",
-      "topic_tags": [
-        "车企竞争",
-        "购车决策"
-      ]
-    },
-    {
-      "id": "d1119ad1c17f2c88355c52584b2e6091eb9a0fc2",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "url": "https://auto.sina.cn/newcar/x/2026-12-18/detail-inkeqcvf6004072.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "title_en": null,
-      "title_zh": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "title_bilingual": "限时权益价26.98/34.98万元 魏牌V8X EV/V9X EV...",
-      "topic_tags": [
-        "新能源"
-      ]
-    },
-    {
-      "id": "656a700775e30919cf459586a45f048332f02bed",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "冰上一天 —— AUDI 冰雪试驾手记",
-      "url": "https://auto.sina.cn/review/2026-12-21/detail-inkewqsy1280564.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "冰上一天 —— AUDI 冰雪试驾手记",
-      "title_en": null,
-      "title_zh": "冰上一天 —— AUDI 冰雪试驾手记",
-      "title_bilingual": "冰上一天 —— AUDI 冰雪试驾手记",
-      "topic_tags": [
-        "购车决策"
-      ]
-    },
-    {
-      "id": "506aa69195a325488e1f3c7064635b952d02c401",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "超级置换价17.68万元起 华境S五座版正式上市",
-      "url": "https://auto.sina.cn/newcar/2026-12-19/detail-inkerrvp0852962.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "超级置换价17.68万元起 华境S五座版正式上市",
-      "title_en": null,
-      "title_zh": "超级置换价17.68万元起 华境S五座版正式上市",
-      "title_bilingual": "超级置换价17.68万元起 华境S五座版正式上市",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "cb6fd143230166a204f4c1523e6b1bdaf3d465ae",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "对生活用心 试驾新一代林肯航海家",
-      "url": "https://auto.sina.cn/review/2026-12-23/detail-inkfcawp6788985.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "对生活用心 试驾新一代林肯航海家",
-      "title_en": null,
-      "title_zh": "对生活用心 试驾新一代林肯航海家",
-      "title_bilingual": "对生活用心 试驾新一代林肯航海家",
-      "topic_tags": [
-        "购车决策"
-      ]
-    },
-    {
-      "id": "ed72b501dab52eae7edf7f11ad34acfeb4d7de9c",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "url": "https://auto.sina.cn/newcar/2026-12-25/detail-inkfikvm6602518.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "title_en": null,
-      "title_zh": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "title_bilingual": "北汽星钽5X燃油版正式上市 限时焕新价10.69万元起",
-      "topic_tags": [
-        "价格战",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "727c828032e2e9ad3053c47bfcf4eea99269ee8a",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "url": "https://auto.sina.cn/jishu/2026-12-23/detail-inkfcieu1531875.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T00:33:54.889980Z",
-      "title_original": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "title_en": null,
-      "title_zh": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "title_bilingual": "吉利全品牌车型成功挑战极限场景智能安全测试",
-      "topic_tags": [
-        "召回安全",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "1adb5834bb86c4f94b00dd305f48096b4da7d914",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "新浪汽车 · 资讯榜",
-      "title": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "url": "https://auto.sina.cn/newcar/2026-12-19/detail-inkesxsn9422466.d.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T00:33:54.889980Z",
-      "title_original": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "title_en": null,
-      "title_zh": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "title_bilingual": "全新蔚来ET5T发布 整车购买价27.88万元起",
-      "topic_tags": [
-        "价格战",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "f0b3e181d9238d648f6d6bed897072e2fdc41ca7",
+      "id": "78b4ef8e2177ea246a5f4ab8be438ced58dbd073",
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
-      "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models",
-      "published_at": "2026-12-27T12:35:33Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
-      "title_en": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
-      "title_zh": "比亚迪将类似特斯拉FSD的城市导航引入海鸥等经济型车型，覆盖中国300万用户",
-      "title_bilingual": "比亚迪将类似特斯拉FSD的城市导航引入海鸥等经济型车型，覆盖中国300万用户 / BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+      "source": "盖世汽车-车企",
+      "title": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
+      "url": "https://auto.gasgoo.com/news/202612/27I70482271C109.shtml",
+      "published_at": "2026-12-27T20:10:16Z",
+      "first_seen_at": "2026-12-28T18:31:29.891047Z",
+      "last_seen_at": "2026-12-28T18:31:29.891047Z",
+      "title_original": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
+      "title_en": null,
+      "title_zh": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
+      "title_bilingual": "比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面",
       "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "79893dcf73a3c2b8d668422c13a67ca6a51f2e7c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life",
-      "published_at": "2026-12-27T12:31:50Z",
-      "first_seen_at": "2026-12-27T20:53:59.186408Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "title_en": "BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "title_zh": "比亚迪推出特斯拉 FSD 竞争对手，可在中国城市驾驶 300 万辆汽车 - 无需订阅，终身免费",
-      "title_bilingual": "比亚迪推出特斯拉 FSD 竞争对手，可在中国城市驾驶 300 万辆汽车 - 无需订阅，终身免费 / BYD rolls out Tesla FSD rival for city driving to 3 million cars in China – no subscription, free for life",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "15f640a915e21600574b2b415308f0ecee7b8f7c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life",
-      "published_at": "2026-12-27T12:31:50Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-27T16:27:51.477139Z",
-      "title_original": "BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "title_en": "BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "title_zh": "比亚迪为 300 万辆没有 LiDAR 的汽车提供城市导航，终身免费",
-      "title_bilingual": "比亚迪为 300 万辆没有 LiDAR 的汽车提供城市导航，终身免费 / BYD brings city navigation to 3 million cars without LiDAR, free for life",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "f1c46384d1595e813e199d4c8f9054e2c1252573",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties",
-      "published_at": "2026-12-27T11:28:20Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "title_en": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "title_zh": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系",
-      "title_bilingual": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系 / BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-      "topic_tags": [
-        "新能源",
         "智能驾驶",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "2986918070948ae0d968b84c3dabe2756b03402c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "url": "https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries",
-      "published_at": "2026-12-27T10:25:00Z",
-      "first_seen_at": "2026-12-27T16:27:51.477139Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "title_en": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "title_zh": "蔚来旗舰SUV ES9累计交付5万辆，最新1万辆耗时46天",
-      "title_bilingual": "蔚来旗舰SUV ES9累计交付5万辆，最新1万辆耗时46天 / Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
-      "topic_tags": [
-        "新能源",
-        "销量市场",
         "车企竞争",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "2a4fbbfdeeaed813fe09aae53df44bbe40b76123",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "懂车帝 · 文章排行榜",
-      "title": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "url": "https://www.dongchedi.com/article/7723544010698031641",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T09:11:18.810064Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "title_en": null,
-      "title_zh": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "title_bilingual": "家用20万级纯电SUV二选一 比亚迪唐和奕派M8谁更强？",
-      "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "购车决策",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "174ebbde522c863f28274c9961654ff95f5d33cc",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet",
-      "published_at": "2026-12-27T08:50:26Z",
-      "first_seen_at": "2026-12-27T09:11:18.810064Z",
-      "last_seen_at": "2026-12-28T07:42:14.164162Z",
-      "title_original": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "title_en": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "title_zh": "吉利完成了自己的“星链”第一阶段的72颗卫星，但尚未用于宽带",
-      "title_bilingual": "吉利完成了自己的“星链”第一阶段的72颗卫星，但尚未用于宽带 / Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
+        "供应链"
       ]
     }
   ],
