@@ -1,57 +1,61 @@
 {
-  "generated_at": "2026-12-29T09:51:21.722118Z",
+  "generated_at": "2026-12-29T17:42:00.339918Z",
   "window_hours": 24,
-  "total_items": 26,
-  "total_items_ai_raw": 31,
-  "total_items_raw": 2364,
-  "total_items_all_mode": 2146,
+  "total_items": 27,
+  "total_items_ai_raw": 29,
+  "total_items_raw": 3060,
+  "total_items_all_mode": 2778,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 49415,
+  "archive_total": 49380,
   "site_count": 3,
-  "source_count": 13,
+  "source_count": 8,
   "site_stats": [
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 18,
-      "raw_count": 23
+      "count": 16,
+      "raw_count": 18
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
-      "count": 8,
-      "raw_count": 2225
+      "count": 11,
+      "raw_count": 2899
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 116
+      "raw_count": 143
     }
   ],
   "topic_tag_stats": [
     {
-      "tag": "车企竞争",
-      "count": 16
+      "tag": "新能源",
+      "count": 15
     },
     {
-      "tag": "新能源",
-      "count": 11
+      "tag": "车企竞争",
+      "count": 15
     },
     {
       "tag": "新车上市",
-      "count": 4
+      "count": 6
     },
     {
       "tag": "购车决策",
-      "count": 4
+      "count": 6
     },
     {
-      "tag": "智能驾驶",
-      "count": 3
+      "tag": "价格战",
+      "count": 5
     },
     {
       "tag": "补能电池",
+      "count": 5
+    },
+    {
+      "tag": "智能驾驶",
       "count": 3
     },
     {
@@ -63,16 +67,225 @@
       "count": 2
     },
     {
-      "tag": "价格战",
-      "count": 1
-    },
-    {
       "tag": "召回安全",
       "count": 1
     }
   ],
   "items": [
     {
+      "id": "877035da997af9083940283173bee81bb2353bcc",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "汽车之家 · 论坛精选日报",
+      "title": "车辆气场很强 问界M9提车作业分享",
+      "url": "https://club.autohome.com.cn/bbs/thread/ef4e3e71365bc603/117070113-1.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "车辆气场很强 问界M9提车作业分享",
+      "title_en": null,
+      "title_zh": "车辆气场很强 问界M9提车作业分享",
+      "title_bilingual": "车辆气场很强 问界M9提车作业分享",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "07e50d27c5a9792cd0b384dd7466239d10bd03bc",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "售价53.99万元起 腾势Z正式上市",
+      "url": "https://auto.sina.cn/newcar/2026-12-29/detail-inkfvnsy5537792.d.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "售价53.99万元起 腾势Z正式上市",
+      "title_en": null,
+      "title_zh": "售价53.99万元起 腾势Z正式上市",
+      "title_bilingual": "售价53.99万元起 腾势Z正式上市",
+      "topic_tags": [
+        "价格战",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "266f0c6b1e0747757f456353df68800fdda27be8",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "url": "https://auto.sina.cn/news/2026-12-22/detail-inkeypit7220135.d.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "title_en": null,
+      "title_zh": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "title_bilingual": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "topic_tags": [
+        "智能驾驶",
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "b77d1f14f92c77a10fb630ca5882e8d7a9183d03",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "url": "https://cnevpost.com/2026/12/29/cpca-cui-china-2027-auto-subsidy-policy-beats-expectations-raises-forecasts",
+      "published_at": "2026-12-29T14:29:50Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "title_en": "CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "title_zh": "CPCA的崔表示中国2027年汽车补贴政策超出预期，上调零售和新能源汽车渗透率预测",
+      "title_bilingual": "CPCA的崔表示中国2027年汽车补贴政策超出预期，上调零售和新能源汽车渗透率预测 / CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "价格战"
+      ]
+    },
+    {
+      "id": "6d25ce93dfd81e2c5f6c94b3752d2548f33a4abe",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "url": "https://carnewschina.com/2026/12/29/avatr-t09-opens-for-reservations-in-china-with-catls-third-gen-qilin-battery",
+      "published_at": "2026-12-29T14:18:19Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "title_en": "Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "title_zh": "Avatr T09在中国开放预订，搭载宁德时代第三代麒麟电池",
+      "title_bilingual": "Avatr T09在中国开放预订，搭载宁德时代第三代麒麟电池 / Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "topic_tags": [
+        "新能源",
+        "补能电池"
+      ]
+    },
+    {
+      "id": "9f162e3d08a281772bd75fdb0a37716f42ecdeb7",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "url": "https://carnewschina.com/2026/12/29/byds-denza-z-launches-in-china-from-80580-usd-racing-capped-at-65-units",
+      "published_at": "2026-12-29T14:04:59Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "title_en": "BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "title_zh": "比亚迪 Denza Z 售价 80,580 美元，创下纽伯格林赛道纪录，每年限量 65 辆",
+      "title_bilingual": "比亚迪 Denza Z 售价 80,580 美元，创下纽伯格林赛道纪录，每年限量 65 辆 / BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "4ac459609e310cab2cab103aa967f2b93eb582a9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market",
+      "published_at": "2026-12-29T13:51:40Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "title_en": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "title_zh": "比亚迪腾势Z刷新纽博格林量产电动汽车单圈纪录，进军中国市场",
+      "title_bilingual": "比亚迪腾势Z刷新纽博格林量产电动汽车单圈纪录，进军中国市场 / BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "47a56dc8dd05258d7f0d4d9cce30532edb6f800c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "url": "https://cnevpost.com/2026/12/29/avatr-opens-pre-orders-t09-suv",
+      "published_at": "2026-12-29T13:02:22Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "title_en": "Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "title_zh": "Avatr旗舰SUV T09开启预订，纯电动车型首发宁德时代第三代麒麟电池",
+      "title_bilingual": "Avatr旗舰SUV T09开启预订，纯电动车型首发宁德时代第三代麒麟电池 / Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "5f44a1b75c1253377280078017a0013fca92522d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "url": "https://carnewschina.com/2026/12/29/luxeed-stormax-blocks-marathon-start-in-china-ceo-blames-key-card-misuse",
+      "published_at": "2026-12-29T12:44:26Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "title_en": "Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "title_zh": "Luxeed Stormax 阻止中国马拉松起跑，首席执行官指责滥用钥匙卡",
+      "title_bilingual": "Luxeed Stormax 阻止中国马拉松起跑，首席执行官指责滥用钥匙卡 / Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "e26de0749c4475a28253ce4d7633e131c004938b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027",
+      "published_at": "2026-12-29T11:15:50Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "title_en": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "title_zh": "中国2027年加大新能源汽车购置补贴力度，增加直购，取消汽油车",
+      "title_bilingual": "中国2027年加大新能源汽车购置补贴力度，增加直购，取消汽油车 / China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "topic_tags": [
+        "新能源",
+        "价格战"
+      ]
+    },
+    {
+      "id": "2f7d259437c21a4933f8b36c6849aa846465144f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "url": "https://cnevpost.com/2026/12/29/dongfeng-honda-adopts-voyah-playbook-under-new-leadership",
+      "published_at": "2026-12-29T10:15:41Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "title_en": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "title_zh": "东风本田在新领导层的领导下采用 Voyah 策略和本地供应链，打破了合资企业缓慢的步伐",
+      "title_bilingual": "东风本田在新领导层的领导下采用 Voyah 策略和本地供应链，打破了合资企业缓慢的步伐 / Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "topic_tags": [
+        "新能源",
+        "供应链"
+      ]
+    },
+    {
       "id": "070e5a6f3dd62e0f665dfe2d15968b03c23451db",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -81,7 +294,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/3caca3987bbd5687/117094622-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "奥迪Q6L e-tron到店试驾订车体验",
       "title_en": null,
       "title_zh": "奥迪Q6L e-tron到店试驾订车体验",
@@ -100,7 +313,7 @@
       "url": "https://www.dongchedi.com/article/7724157487385215513",
       "published_at": null,
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "商家两用奢华座驾 试驾极氪009齐家版",
       "title_en": null,
       "title_zh": "商家两用奢华座驾 试驾极氪009齐家版",
@@ -138,7 +351,7 @@
       "url": "https://carnewschina.com/2026/12/29/byd-free-update-sparks-china-adas-war-tesla-xpeng-huawei",
       "published_at": "2026-12-29T06:05:03Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "BYD brings China’s price war to smart driving with free DiPilot 100 update, hitting Tesla and Xpeng",
       "title_en": "BYD brings China’s price war to smart driving with free DiPilot 100 update, hitting Tesla and Xpeng",
       "title_zh": "比亚迪免费更新DiPilot 100，将中国价格战带入智能驾驶，直击特斯拉和小鹏汽车",
@@ -159,7 +372,7 @@
       "url": "https://carnewschina.com/2026/12/29/xcmg-300-cabless-electric-mining-trucks-inner-mongolia",
       "published_at": "2026-12-29T04:25:01Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "300 cabless electric mining trucks with 6-minute battery swaps enter service in China",
       "title_en": "300 cabless electric mining trucks with 6-minute battery swaps enter service in China",
       "title_zh": "300辆6分钟换电的无电缆电动矿车在中国投入使用",
@@ -178,7 +391,7 @@
       "url": "https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature",
       "published_at": "2026-12-29T04:14:14Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "BYD offers to build cars in America as ban to 2042 awaits Trump’s signature",
       "title_en": "BYD offers to build cars in America as ban to 2042 awaits Trump’s signature",
       "title_zh": "比亚迪提出在美国生产汽车 2042 年禁令等待特朗普签署",
@@ -197,7 +410,7 @@
       "url": "https://carnewschina.com/2026/12/29/leapmotor-in-talks-to-join-catls-battery-swap-network-report-says",
       "published_at": "2026-12-29T02:23:18Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "Leapmotor in talks to join CATL’s battery-swap network, report says",
       "title_en": "Leapmotor in talks to join CATL’s battery-swap network, report says",
       "title_zh": "报道称零跑汽车正在洽谈加入宁德时代电池更换网络",
@@ -217,7 +430,7 @@
       "url": "http://vc.yiche.com/vplay/15027406.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "增程卖爆！纯电版能接棒吗？13万级配800V+豆包+激光雷达",
       "title_en": null,
       "title_zh": "增程卖爆！纯电版能接棒吗？13万级配800V+豆包+激光雷达",
@@ -236,7 +449,7 @@
       "url": "http://vc.yiche.com/vplay/15004887.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "别人30多万才给到的大六座，奇瑞风云T11 20万内就做到了",
       "title_en": null,
       "title_zh": "别人30多万才给到的大六座，奇瑞风云T11 20万内就做到了",
@@ -254,7 +467,7 @@
       "url": "http://vc.yiche.com/vplay/15057933.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "抢先试驾奥迪Q9！德系最大尺寸SUV，六座+3.0T+后轮转向仪式感拉满！",
       "title_en": null,
       "title_zh": "抢先试驾奥迪Q9！德系最大尺寸SUV，六座+3.0T+后轮转向仪式感拉满！",
@@ -274,7 +487,7 @@
       "url": "http://vc.yiche.com/vplay/15005727.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "座座平权  方程豹钛9试驾",
       "title_en": null,
       "title_zh": "座座平权  方程豹钛9试驾",
@@ -292,7 +505,7 @@
       "url": "https://cnevpost.com/2026/12/29/leapmotor-talks-catl-battery-swap-premium-models",
       "published_at": "2026-12-29T01:30:43Z",
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "Leapmotor reportedly in talks with CATL on battery swap for premium models",
       "title_en": "Leapmotor reportedly in talks with CATL on battery swap for premium models",
       "title_zh": "零跑汽车正与宁德时代就高端车型换电事宜进行洽谈",
@@ -300,6 +513,25 @@
       "topic_tags": [
         "新能源",
         "补能电池",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "52446fe8a4fb59bb887fba66c3f6c6a2313c11b4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新车",
+      "title": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "url": "https://auto.gasgoo.com/news/202612/29I70482344C107.shtml",
+      "published_at": "2026-12-29T01:14:42Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "title_en": null,
+      "title_zh": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "title_bilingual": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "topic_tags": [
         "车企竞争",
         "新车上市"
       ]
@@ -313,7 +545,7 @@
       "url": "https://cnevpost.com/2026/12/29/li-auto-proposes-granting-share-options-to-ceo",
       "published_at": "2026-12-29T01:04:47Z",
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "Li Auto proposes granting 103 million share options to CEO tied to HK$1 trillion market cap goal",
       "title_en": "Li Auto proposes granting 103 million share options to CEO tied to HK$1 trillion market cap goal",
       "title_zh": "理想汽车拟向首席执行官授予1.03亿股股票期权，与1万亿港元市值目标挂钩",
@@ -321,6 +553,24 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "be677cf09bf15a87682d1bb80765780e2b239dd5",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-供应链",
+      "title": "大模型上车，该换一本账了",
+      "url": "https://auto.gasgoo.com/news/202612/28I70482291C601.shtml",
+      "published_at": "2026-12-28T19:35:39Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "大模型上车，该换一本账了",
+      "title_en": null,
+      "title_zh": "大模型上车，该换一本账了",
+      "title_bilingual": "大模型上车，该换一本账了",
+      "topic_tags": [
+        "供应链"
       ]
     },
     {
@@ -332,7 +582,7 @@
       "url": "https://auto.sina.cn/newcar/2026-12-28/detail-inkfcpni6694574.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T18:31:29.891047Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
       "title_en": null,
       "title_zh": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
@@ -340,229 +590,224 @@
       "topic_tags": [
         "车企竞争",
         "新车上市"
-      ]
-    },
-    {
-      "id": "33c5f005ff560ac7fa34246334a5aa4d84276d6c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Maextro SUV from JAC and Huawei revealed in patent images",
-      "url": "https://carnewschina.com/2026/12/28/maextro-suv-from-jac-and-huawei-revealed-in-patent-images",
-      "published_at": "2026-12-28T16:14:34Z",
-      "first_seen_at": "2026-12-28T18:31:29.891047Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "Maextro SUV from JAC and Huawei revealed in patent images",
-      "title_en": "Maextro SUV from JAC and Huawei revealed in patent images",
-      "title_zh": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相",
-      "title_bilingual": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相 / Maextro SUV from JAC and Huawei revealed in patent images",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "e7d74412acd2719c96f59c0e1f8ac0eb0e3671c4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482311C109.shtml",
-      "published_at": "2026-12-28T14:33:44Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "title_en": null,
-      "title_zh": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "title_bilingual": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "6603482b3d0b371ddae86a90a489f8528d5570e0",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482309C103.shtml",
-      "published_at": "2026-12-28T14:11:43Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "title_en": null,
-      "title_zh": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "title_bilingual": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "topic_tags": [
-        "车企竞争",
-        "供应链"
-      ]
-    },
-    {
-      "id": "3c48e9c40380c34db922e763a5820acc696eeff8",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482307C601.shtml",
-      "published_at": "2026-12-28T13:02:06Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "title_en": null,
-      "title_zh": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "title_bilingual": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "topic_tags": [
-        "智能驾驶",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "5159496131b18848965b3af54cafe1c459e4a996",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "年销破百万后，朱江明给零跑定了四步",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482306C501.shtml",
-      "published_at": "2026-12-28T12:49:58Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "年销破百万后，朱江明给零跑定了四步",
-      "title_en": null,
-      "title_zh": "年销破百万后，朱江明给零跑定了四步",
-      "title_bilingual": "年销破百万后，朱江明给零跑定了四步",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "5282be90a2c23c393602ade2318b73c62841e4e1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482302C601.shtml",
-      "published_at": "2026-12-28T12:02:22Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "title_en": null,
-      "title_zh": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "title_bilingual": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "topic_tags": [
-        "销量市场",
-        "供应链"
-      ]
-    },
-    {
-      "id": "9d7a6738846826526043c4e40d438dffe99c3b56",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-销量",
-      "title": "firefly萤火虫第11万台交付达成",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482304C110.shtml",
-      "published_at": "2026-12-28T11:52:02Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "firefly萤火虫第11万台交付达成",
-      "title_en": null,
-      "title_zh": "firefly萤火虫第11万台交付达成",
-      "title_bilingual": "firefly萤火虫第11万台交付达成",
-      "topic_tags": [
-        "销量市场"
-      ]
-    },
-    {
-      "id": "47499b0bb124f6d47481e3d19cff834b94dc3fca",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "蔚来世界模型NWM 3.0开启全量推送",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482303C501.shtml",
-      "published_at": "2026-12-28T11:48:21Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "蔚来世界模型NWM 3.0开启全量推送",
-      "title_en": null,
-      "title_zh": "蔚来世界模型NWM 3.0开启全量推送",
-      "title_bilingual": "蔚来世界模型NWM 3.0开启全量推送",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "d041d0366c64d3bccacd9de4dfed7acbd684efa1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "比亚迪腾势N8第1万辆下线",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482301C109.shtml",
-      "published_at": "2026-12-28T11:24:05Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "比亚迪腾势N8第1万辆下线",
-      "title_en": null,
-      "title_zh": "比亚迪腾势N8第1万辆下线",
-      "title_bilingual": "比亚迪腾势N8第1万辆下线",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "2116f18f697fa0d20549208fadebd9732628809f",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482299C409.shtml",
-      "published_at": "2026-12-28T11:21:08Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "title_en": null,
-      "title_zh": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "title_bilingual": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "topic_tags": []
-    },
-    {
-      "id": "1e903ff7fac59ef8e93cefb9a1e6a13bf6484257",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482298C409.shtml",
-      "published_at": "2026-12-28T11:13:15Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "title_en": null,
-      "title_zh": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "title_bilingual": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "topic_tags": []
-    },
-    {
-      "id": "7057cd2eb27ac046ef1e0123d8a1810108d40065",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "url": "https://cnevpost.com/2026/12/28/catl-partners-with-france-entech-sodium-ion-energy-storage",
-      "published_at": "2026-12-28T10:12:25Z",
-      "first_seen_at": "2026-12-28T18:31:29.891047Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "title_en": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "title_zh": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能",
-      "title_bilingual": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能 / CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "topic_tags": [
-        "新能源"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "877035da997af9083940283173bee81bb2353bcc",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "汽车之家 · 论坛精选日报",
+      "title": "车辆气场很强 问界M9提车作业分享",
+      "url": "https://club.autohome.com.cn/bbs/thread/ef4e3e71365bc603/117070113-1.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "车辆气场很强 问界M9提车作业分享",
+      "title_en": null,
+      "title_zh": "车辆气场很强 问界M9提车作业分享",
+      "title_bilingual": "车辆气场很强 问界M9提车作业分享",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "07e50d27c5a9792cd0b384dd7466239d10bd03bc",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "售价53.99万元起 腾势Z正式上市",
+      "url": "https://auto.sina.cn/newcar/2026-12-29/detail-inkfvnsy5537792.d.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "售价53.99万元起 腾势Z正式上市",
+      "title_en": null,
+      "title_zh": "售价53.99万元起 腾势Z正式上市",
+      "title_bilingual": "售价53.99万元起 腾势Z正式上市",
+      "topic_tags": [
+        "价格战",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "266f0c6b1e0747757f456353df68800fdda27be8",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "url": "https://auto.sina.cn/news/2026-12-22/detail-inkeypit7220135.d.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "title_en": null,
+      "title_zh": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "title_bilingual": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "topic_tags": [
+        "智能驾驶",
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "b77d1f14f92c77a10fb630ca5882e8d7a9183d03",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "url": "https://cnevpost.com/2026/12/29/cpca-cui-china-2027-auto-subsidy-policy-beats-expectations-raises-forecasts",
+      "published_at": "2026-12-29T14:29:50Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "title_en": "CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "title_zh": "CPCA的崔表示中国2027年汽车补贴政策超出预期，上调零售和新能源汽车渗透率预测",
+      "title_bilingual": "CPCA的崔表示中国2027年汽车补贴政策超出预期，上调零售和新能源汽车渗透率预测 / CPCA's Cui says China's 2027 auto subsidy policy beats expectations, raises retail and NEV penetration forecasts",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "价格战"
+      ]
+    },
+    {
+      "id": "6d25ce93dfd81e2c5f6c94b3752d2548f33a4abe",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "url": "https://carnewschina.com/2026/12/29/avatr-t09-opens-for-reservations-in-china-with-catls-third-gen-qilin-battery",
+      "published_at": "2026-12-29T14:18:19Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "title_en": "Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "title_zh": "Avatr T09在中国开放预订，搭载宁德时代第三代麒麟电池",
+      "title_bilingual": "Avatr T09在中国开放预订，搭载宁德时代第三代麒麟电池 / Avatr T09 opens for reservations in China with CATL’s third-gen Qilin battery",
+      "topic_tags": [
+        "新能源",
+        "补能电池"
+      ]
+    },
+    {
+      "id": "9f162e3d08a281772bd75fdb0a37716f42ecdeb7",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "url": "https://carnewschina.com/2026/12/29/byds-denza-z-launches-in-china-from-80580-usd-racing-capped-at-65-units",
+      "published_at": "2026-12-29T14:04:59Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "title_en": "BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "title_zh": "比亚迪 Denza Z 售价 80,580 美元，创下纽伯格林赛道纪录，每年限量 65 辆",
+      "title_bilingual": "比亚迪 Denza Z 售价 80,580 美元，创下纽伯格林赛道纪录，每年限量 65 辆 / BYD’s Denza Z launches at 80,580 USD, Nürburgring record-setting variant limited to 65 units a year",
+      "topic_tags": [
+        "新能源",
+        "价格战",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "4ac459609e310cab2cab103aa967f2b93eb582a9",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market",
+      "published_at": "2026-12-29T13:51:40Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "title_en": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "title_zh": "比亚迪腾势Z刷新纽博格林量产电动汽车单圈纪录，进军中国市场",
+      "title_bilingual": "比亚迪腾势Z刷新纽博格林量产电动汽车单圈纪录，进军中国市场 / BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "47a56dc8dd05258d7f0d4d9cce30532edb6f800c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "url": "https://cnevpost.com/2026/12/29/avatr-opens-pre-orders-t09-suv",
+      "published_at": "2026-12-29T13:02:22Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "title_en": "Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "title_zh": "Avatr旗舰SUV T09开启预订，纯电动车型首发宁德时代第三代麒麟电池",
+      "title_bilingual": "Avatr旗舰SUV T09开启预订，纯电动车型首发宁德时代第三代麒麟电池 / Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "5f44a1b75c1253377280078017a0013fca92522d",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "url": "https://carnewschina.com/2026/12/29/luxeed-stormax-blocks-marathon-start-in-china-ceo-blames-key-card-misuse",
+      "published_at": "2026-12-29T12:44:26Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "title_en": "Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "title_zh": "Luxeed Stormax 阻止中国马拉松起跑，首席执行官指责滥用钥匙卡",
+      "title_bilingual": "Luxeed Stormax 阻止中国马拉松起跑，首席执行官指责滥用钥匙卡 / Luxeed Stormax blocks marathon start in China, CEO blames key card misuse",
+      "topic_tags": [
+        "新能源"
+      ]
+    },
+    {
+      "id": "e26de0749c4475a28253ce4d7633e131c004938b",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027",
+      "published_at": "2026-12-29T11:15:50Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "title_en": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "title_zh": "中国2027年加大新能源汽车购置补贴力度，增加直购，取消汽油车",
+      "title_bilingual": "中国2027年加大新能源汽车购置补贴力度，增加直购，取消汽油车 / China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+      "topic_tags": [
+        "新能源",
+        "价格战"
+      ]
+    },
+    {
+      "id": "2f7d259437c21a4933f8b36c6849aa846465144f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "url": "https://cnevpost.com/2026/12/29/dongfeng-honda-adopts-voyah-playbook-under-new-leadership",
+      "published_at": "2026-12-29T10:15:41Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "title_en": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "title_zh": "东风本田在新领导层的领导下采用 Voyah 策略和本地供应链，打破了合资企业缓慢的步伐",
+      "title_bilingual": "东风本田在新领导层的领导下采用 Voyah 策略和本地供应链，打破了合资企业缓慢的步伐 / Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+      "topic_tags": [
+        "新能源",
+        "供应链"
+      ]
+    },
+    {
       "id": "070e5a6f3dd62e0f665dfe2d15968b03c23451db",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -571,7 +816,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/3caca3987bbd5687/117094622-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "奥迪Q6L e-tron到店试驾订车体验",
       "title_en": null,
       "title_zh": "奥迪Q6L e-tron到店试驾订车体验",
@@ -590,7 +835,7 @@
       "url": "https://www.dongchedi.com/article/7724157487385215513",
       "published_at": null,
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "商家两用奢华座驾 试驾极氪009齐家版",
       "title_en": null,
       "title_zh": "商家两用奢华座驾 试驾极氪009齐家版",
@@ -628,7 +873,7 @@
       "url": "https://carnewschina.com/2026/12/29/byd-free-update-sparks-china-adas-war-tesla-xpeng-huawei",
       "published_at": "2026-12-29T06:05:03Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "BYD brings China’s price war to smart driving with free DiPilot 100 update, hitting Tesla and Xpeng",
       "title_en": "BYD brings China’s price war to smart driving with free DiPilot 100 update, hitting Tesla and Xpeng",
       "title_zh": "比亚迪免费更新DiPilot 100，将中国价格战带入智能驾驶，直击特斯拉和小鹏汽车",
@@ -649,7 +894,7 @@
       "url": "https://carnewschina.com/2026/12/29/xcmg-300-cabless-electric-mining-trucks-inner-mongolia",
       "published_at": "2026-12-29T04:25:01Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "300 cabless electric mining trucks with 6-minute battery swaps enter service in China",
       "title_en": "300 cabless electric mining trucks with 6-minute battery swaps enter service in China",
       "title_zh": "300辆6分钟换电的无电缆电动矿车在中国投入使用",
@@ -668,7 +913,7 @@
       "url": "https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature",
       "published_at": "2026-12-29T04:14:14Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "BYD offers to build cars in America as ban to 2042 awaits Trump’s signature",
       "title_en": "BYD offers to build cars in America as ban to 2042 awaits Trump’s signature",
       "title_zh": "比亚迪提出在美国生产汽车 2042 年禁令等待特朗普签署",
@@ -687,7 +932,7 @@
       "url": "https://carnewschina.com/2026/12/29/leapmotor-in-talks-to-join-catls-battery-swap-network-report-says",
       "published_at": "2026-12-29T02:23:18Z",
       "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "Leapmotor in talks to join CATL’s battery-swap network, report says",
       "title_en": "Leapmotor in talks to join CATL’s battery-swap network, report says",
       "title_zh": "报道称零跑汽车正在洽谈加入宁德时代电池更换网络",
@@ -707,7 +952,7 @@
       "url": "http://vc.yiche.com/vplay/15027406.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "增程卖爆！纯电版能接棒吗？13万级配800V+豆包+激光雷达",
       "title_en": null,
       "title_zh": "增程卖爆！纯电版能接棒吗？13万级配800V+豆包+激光雷达",
@@ -726,7 +971,7 @@
       "url": "http://vc.yiche.com/vplay/15004887.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "别人30多万才给到的大六座，奇瑞风云T11 20万内就做到了",
       "title_en": null,
       "title_zh": "别人30多万才给到的大六座，奇瑞风云T11 20万内就做到了",
@@ -744,7 +989,7 @@
       "url": "http://vc.yiche.com/vplay/15057933.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "抢先试驾奥迪Q9！德系最大尺寸SUV，六座+3.0T+后轮转向仪式感拉满！",
       "title_en": null,
       "title_zh": "抢先试驾奥迪Q9！德系最大尺寸SUV，六座+3.0T+后轮转向仪式感拉满！",
@@ -764,7 +1009,7 @@
       "url": "http://vc.yiche.com/vplay/15005727.html",
       "published_at": null,
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "座座平权  方程豹钛9试驾",
       "title_en": null,
       "title_zh": "座座平权  方程豹钛9试驾",
@@ -782,7 +1027,7 @@
       "url": "https://cnevpost.com/2026/12/29/leapmotor-talks-catl-battery-swap-premium-models",
       "published_at": "2026-12-29T01:30:43Z",
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "Leapmotor reportedly in talks with CATL on battery swap for premium models",
       "title_en": "Leapmotor reportedly in talks with CATL on battery swap for premium models",
       "title_zh": "零跑汽车正与宁德时代就高端车型换电事宜进行洽谈",
@@ -790,6 +1035,25 @@
       "topic_tags": [
         "新能源",
         "补能电池",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "52446fe8a4fb59bb887fba66c3f6c6a2313c11b4",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新车",
+      "title": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "url": "https://auto.gasgoo.com/news/202612/29I70482344C107.shtml",
+      "published_at": "2026-12-29T01:14:42Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "title_en": null,
+      "title_zh": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "title_bilingual": "燃油大盘跌了，奇瑞却“复活”艾瑞泽7",
+      "topic_tags": [
         "车企竞争",
         "新车上市"
       ]
@@ -803,7 +1067,7 @@
       "url": "https://cnevpost.com/2026/12/29/li-auto-proposes-granting-share-options-to-ceo",
       "published_at": "2026-12-29T01:04:47Z",
       "first_seen_at": "2026-12-29T02:08:37.063058Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "Li Auto proposes granting 103 million share options to CEO tied to HK$1 trillion market cap goal",
       "title_en": "Li Auto proposes granting 103 million share options to CEO tied to HK$1 trillion market cap goal",
       "title_zh": "理想汽车拟向首席执行官授予1.03亿股股票期权，与1万亿港元市值目标挂钩",
@@ -811,6 +1075,24 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "be677cf09bf15a87682d1bb80765780e2b239dd5",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-供应链",
+      "title": "大模型上车，该换一本账了",
+      "url": "https://auto.gasgoo.com/news/202612/28I70482291C601.shtml",
+      "published_at": "2026-12-28T19:35:39Z",
+      "first_seen_at": "2026-12-29T17:42:00.339918Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
+      "title_original": "大模型上车，该换一本账了",
+      "title_en": null,
+      "title_zh": "大模型上车，该换一本账了",
+      "title_bilingual": "大模型上车，该换一本账了",
+      "topic_tags": [
+        "供应链"
       ]
     },
     {
@@ -822,7 +1104,7 @@
       "url": "https://auto.sina.cn/newcar/2026-12-28/detail-inkfcpni6694574.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-28T18:31:29.891047Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
+      "last_seen_at": "2026-12-29T17:42:00.339918Z",
       "title_original": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
       "title_en": null,
       "title_zh": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元",
@@ -830,224 +1112,6 @@
       "topic_tags": [
         "车企竞争",
         "新车上市"
-      ]
-    },
-    {
-      "id": "33c5f005ff560ac7fa34246334a5aa4d84276d6c",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CarNewsChina-EV",
-      "title": "Maextro SUV from JAC and Huawei revealed in patent images",
-      "url": "https://carnewschina.com/2026/12/28/maextro-suv-from-jac-and-huawei-revealed-in-patent-images",
-      "published_at": "2026-12-28T16:14:34Z",
-      "first_seen_at": "2026-12-28T18:31:29.891047Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "Maextro SUV from JAC and Huawei revealed in patent images",
-      "title_en": "Maextro SUV from JAC and Huawei revealed in patent images",
-      "title_zh": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相",
-      "title_bilingual": "江淮汽车和华为的 Maextro SUV 在专利图片中亮相 / Maextro SUV from JAC and Huawei revealed in patent images",
-      "topic_tags": [
-        "新能源",
-        "新车上市"
-      ]
-    },
-    {
-      "id": "e7d74412acd2719c96f59c0e1f8ac0eb0e3671c4",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482311C109.shtml",
-      "published_at": "2026-12-28T14:33:44Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "title_en": null,
-      "title_zh": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "title_bilingual": "何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "6603482b3d0b371ddae86a90a489f8528d5570e0",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-供应链",
-      "title": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482309C103.shtml",
-      "published_at": "2026-12-28T14:11:43Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "title_en": null,
-      "title_zh": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "title_bilingual": "博世SMI980在华获定点，对接全球车企Local-for-Global项目",
-      "topic_tags": [
-        "车企竞争",
-        "供应链"
-      ]
-    },
-    {
-      "id": "3c48e9c40380c34db922e763a5820acc696eeff8",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-智能网联",
-      "title": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482307C601.shtml",
-      "published_at": "2026-12-28T13:02:06Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "title_en": null,
-      "title_zh": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "title_bilingual": "前理想智驾“掌舵人”郎咸朋加盟新石器，挑战L4百万台量产",
-      "topic_tags": [
-        "智能驾驶",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "5159496131b18848965b3af54cafe1c459e4a996",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "年销破百万后，朱江明给零跑定了四步",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482306C501.shtml",
-      "published_at": "2026-12-28T12:49:58Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "年销破百万后，朱江明给零跑定了四步",
-      "title_en": null,
-      "title_zh": "年销破百万后，朱江明给零跑定了四步",
-      "title_bilingual": "年销破百万后，朱江明给零跑定了四步",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "5282be90a2c23c393602ade2318b73c62841e4e1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482302C601.shtml",
-      "published_at": "2026-12-28T12:02:22Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "title_en": null,
-      "title_zh": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "title_bilingual": "特朗普称不会签署芯片出口管制法案，但法案仍有望自动成为法律",
-      "topic_tags": [
-        "销量市场",
-        "供应链"
-      ]
-    },
-    {
-      "id": "9d7a6738846826526043c4e40d438dffe99c3b56",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-销量",
-      "title": "firefly萤火虫第11万台交付达成",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482304C110.shtml",
-      "published_at": "2026-12-28T11:52:02Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "firefly萤火虫第11万台交付达成",
-      "title_en": null,
-      "title_zh": "firefly萤火虫第11万台交付达成",
-      "title_bilingual": "firefly萤火虫第11万台交付达成",
-      "topic_tags": [
-        "销量市场"
-      ]
-    },
-    {
-      "id": "47499b0bb124f6d47481e3d19cff834b94dc3fca",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新能源",
-      "title": "蔚来世界模型NWM 3.0开启全量推送",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482303C501.shtml",
-      "published_at": "2026-12-28T11:48:21Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "蔚来世界模型NWM 3.0开启全量推送",
-      "title_en": null,
-      "title_zh": "蔚来世界模型NWM 3.0开启全量推送",
-      "title_bilingual": "蔚来世界模型NWM 3.0开启全量推送",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "d041d0366c64d3bccacd9de4dfed7acbd684efa1",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-车企",
-      "title": "比亚迪腾势N8第1万辆下线",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482301C109.shtml",
-      "published_at": "2026-12-28T11:24:05Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "比亚迪腾势N8第1万辆下线",
-      "title_en": null,
-      "title_zh": "比亚迪腾势N8第1万辆下线",
-      "title_bilingual": "比亚迪腾势N8第1万辆下线",
-      "topic_tags": [
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "2116f18f697fa0d20549208fadebd9732628809f",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482299C409.shtml",
-      "published_at": "2026-12-28T11:21:08Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "title_en": null,
-      "title_zh": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "title_bilingual": "麻省理工学院工程师开发出无需GPS的导航系统",
-      "topic_tags": []
-    },
-    {
-      "id": "1e903ff7fac59ef8e93cefb9a1e6a13bf6484257",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-新技术",
-      "title": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "url": "https://auto.gasgoo.com/news/202612/28I70482298C409.shtml",
-      "published_at": "2026-12-28T11:13:15Z",
-      "first_seen_at": "2026-12-29T09:51:21.722118Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "title_en": null,
-      "title_zh": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "title_bilingual": "密歇根大学发现：凝固速率决定铝合金的微观组织",
-      "topic_tags": []
-    },
-    {
-      "id": "7057cd2eb27ac046ef1e0123d8a1810108d40065",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "url": "https://cnevpost.com/2026/12/28/catl-partners-with-france-entech-sodium-ion-energy-storage",
-      "published_at": "2026-12-28T10:12:25Z",
-      "first_seen_at": "2026-12-28T18:31:29.891047Z",
-      "last_seen_at": "2026-12-29T09:51:21.722118Z",
-      "title_original": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "title_en": "CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "title_zh": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能",
-      "title_bilingual": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能 / CATL partners with France's Entech on sodium-ion energy storage as Tener system expands in Europe",
-      "topic_tags": [
-        "新能源"
       ]
     }
   ],
