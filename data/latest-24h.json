@@ -1,58 +1,66 @@
 {
-  "generated_at": "2026-12-31T21:45:24.592776Z",
+  "generated_at": "2027-01-01T02:25:34.809624Z",
   "window_hours": 24,
-  "total_items": 25,
-  "total_items_ai_raw": 25,
-  "total_items_raw": 2497,
-  "total_items_all_mode": 2271,
+  "total_items": 36,
+  "total_items_ai_raw": 37,
+  "total_items_raw": 2611,
+  "total_items_all_mode": 2347,
   "topic_filter": "auto_ev_smart_driving",
-  "archive_total": 50398,
+  "archive_total": 50968,
   "site_count": 3,
-  "source_count": 7,
+  "source_count": 9,
   "site_stats": [
     {
       "site_id": "official_auto",
       "site_name": "车圈垂类 RSS",
-      "count": 16,
-      "raw_count": 16
+      "count": 23,
+      "raw_count": 24
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
-      "count": 9,
-      "raw_count": 2378
+      "count": 13,
+      "raw_count": 2478
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 103
+      "raw_count": 109
     }
   ],
   "topic_tag_stats": [
     {
-      "tag": "新能源",
-      "count": 17
-    },
-    {
       "tag": "车企竞争",
-      "count": 15
+      "count": 22
     },
     {
-      "tag": "补能电池",
-      "count": 6
+      "tag": "新能源",
+      "count": 21
+    },
+    {
+      "tag": "销量市场",
+      "count": 7
     },
     {
       "tag": "新车上市",
+      "count": 6
+    },
+    {
+      "tag": "补能电池",
       "count": 5
     },
     {
       "tag": "购车决策",
-      "count": 4
+      "count": 5
     },
     {
       "tag": "智能驾驶",
       "count": 2
+    },
+    {
+      "tag": "价格战",
+      "count": 1
     },
     {
       "tag": "供应链",
@@ -61,13 +69,182 @@
     {
       "tag": "召回安全",
       "count": 1
-    },
-    {
-      "tag": "销量市场",
-      "count": 1
     }
   ],
   "items": [
+    {
+      "id": "e2a3a88bc9ba8cb5b4ad38e839b4a2ea634116a5",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "上汽MG公布2026年销量 累计销量超111万辆",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakh8463506.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "上汽MG公布2026年销量 累计销量超111万辆",
+      "title_en": null,
+      "title_zh": "上汽MG公布2026年销量 累计销量超111万辆",
+      "title_bilingual": "上汽MG公布2026年销量 累计销量超111万辆",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
+      "id": "5a7c5fb3940921876d41393a83f774cd6c4b5a28",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "零跑汽车公布2026年销量 累计销量超100万台",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakq0512017.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "零跑汽车公布2026年销量 累计销量超100万台",
+      "title_en": null,
+      "title_zh": "零跑汽车公布2026年销量 累计销量超100万台",
+      "title_bilingual": "零跑汽车公布2026年销量 累计销量超100万台",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "fdfbf4b9ef68a5c1f2cfab9445b5e912b1e74799",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "小米汽车公布2026年销量 累计销量超43万辆",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakm9925909.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "小米汽车公布2026年销量 累计销量超43万辆",
+      "title_en": null,
+      "title_zh": "小米汽车公布2026年销量 累计销量超43万辆",
+      "title_bilingual": "小米汽车公布2026年销量 累计销量超43万辆",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "4b8ab71a7b6801f938e016724ff2acf9a0b206ed",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "广汽丰田公布2026销量 累计销量超66万辆",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakq0527839.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "广汽丰田公布2026销量 累计销量超66万辆",
+      "title_en": null,
+      "title_zh": "广汽丰田公布2026销量 累计销量超66万辆",
+      "title_bilingual": "广汽丰田公布2026销量 累计销量超66万辆",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
+      "id": "527625ef0aadc0090304d288c555aefc274a095f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026",
+      "published_at": "2027-01-01T02:04:20Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "title_en": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "title_zh": "零跑汽车12月销量达118,848辆，连续六个月突破10万辆",
+      "title_bilingual": "零跑汽车12月销量达118,848辆，连续六个月突破10万辆 / Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "61dddc7cce44f89fdbca8231231f22a875dcf170",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026",
+      "published_at": "2027-01-01T01:35:31Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "title_en": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "title_zh": "小米汽车2026年交付量超43万辆，12月销量超4.2万辆",
+      "title_bilingual": "小米汽车2026年交付量超43万辆，12月销量超4.2万辆 / Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "a0e6d59e40bfb07f020c9d36c60f2a29e27b14e7",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody",
+      "published_at": "2027-01-01T01:02:54Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "title_en": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "title_zh": "比亚迪电子称执行董事已被刑事拘留 此事与运营无关",
+      "title_bilingual": "比亚迪电子称执行董事已被刑事拘留 此事与运营无关 / BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "8392f771428bf53000b57d3f08609b299df36b9e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard",
+      "published_at": "2027-01-01T00:18:45Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "title_en": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "title_zh": "Nio Onvo 放弃了 L60 SUV 的 60 kWh 选装件，使 85 kWh 电池成为整个产品线的标准配置",
+      "title_bilingual": "Nio Onvo 放弃了 L60 SUV 的 60 kWh 选装件，使 85 kWh 电池成为整个产品线的标准配置 / Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "a17b3c2033fcfcbdc4a9a8d3b6631a2847539c3f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD Electronic executive director held in criminal custody, duties suspended",
+      "url": "https://carnewschina.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody-duties-suspended",
+      "published_at": "2027-01-01T00:09:23Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "BYD Electronic executive director held in criminal custody, duties suspended",
+      "title_en": "BYD Electronic executive director held in criminal custody, duties suspended",
+      "title_zh": "比亚迪电子执行董事被刑事拘留、停职",
+      "title_bilingual": "比亚迪电子执行董事被刑事拘留、停职 / BYD Electronic executive director held in criminal custody, duties suspended",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
     {
       "id": "4caeeea11a531d6e4c4ef2a5985012a7e1ce9fa2",
       "site_id": "tophub",
@@ -77,7 +254,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/142b1f8aead4bb22/117087676-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "智驾体验很好 海狮06提车作业分享",
       "title_en": null,
       "title_zh": "智驾体验很好 海狮06提车作业分享",
@@ -96,7 +273,7 @@
       "url": "http://vc.yiche.com/vplay/15105092.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "五菱史上最贵MPV！星光M即将发布",
       "title_en": null,
       "title_zh": "五菱史上最贵MPV！星光M即将发布",
@@ -114,7 +291,7 @@
       "url": "http://vc.yiche.com/vplay/15101977.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "换电+智驾 7万级新卷王",
       "title_en": null,
       "title_zh": "换电+智驾 7万级新卷王",
@@ -133,7 +310,7 @@
       "url": "http://vc.yiche.com/vplay/15092849.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "美系豪华SUV也开始省油了？试驾新一代林肯航海家",
       "title_en": null,
       "title_zh": "美系豪华SUV也开始省油了？试驾新一代林肯航海家",
@@ -152,7 +329,7 @@
       "url": "http://vc.yiche.com/vplay/15072227.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "比亚迪大唐看个电耗真的太难了！",
       "title_en": null,
       "title_zh": "比亚迪大唐看个电耗真的太难了！",
@@ -170,7 +347,7 @@
       "url": "https://auto.sina.cn/newcar/2026-12-31/detail-inkfzuqy4650805.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "冰雪路面也能从容驾驭 试驾捷途环游者EV",
       "title_en": null,
       "title_zh": "冰雪路面也能从容驾驭 试驾捷途环游者EV",
@@ -189,7 +366,7 @@
       "url": "https://auto.sina.cn/news/2026-12-31/detail-inkfziza8927422.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "中国品牌守护中国净土 践行两山理论 奇瑞纵横“守护黄河绿洲公益行动”...",
       "title_en": null,
       "title_zh": "中国品牌守护中国净土 践行两山理论 奇瑞纵横“守护黄河绿洲公益行动”...",
@@ -207,7 +384,7 @@
       "url": "https://carnewschina.com/2026/12/31/xpengs-evtol-subsidiary-reportedly-plans-deep-job-cuts-as-its-flying-car-ends-2026-without-certification",
       "published_at": "2026-12-31T12:10:46Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Xpeng’s eVTOL subsidiary reportedly plans deep job cuts as its flying car ends 2026 without certification",
       "title_en": "Xpeng’s eVTOL subsidiary reportedly plans deep job cuts as its flying car ends 2026 without certification",
       "title_zh": "据报道，小鹏汽车的 eVTOL 子公司计划大幅裁员，因为其飞行汽车在没有获得认证的情况下将于 2026 年结束",
@@ -226,7 +403,7 @@
       "url": "https://carnewschina.com/2026/12/31/catl-backed-autoflights-2-ton-hybrid-evtol-flies-905-6-km-claims-world-range-record-video",
       "published_at": "2026-12-31T11:45:19Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "CATL-backed AutoFlight’s 2-ton hybrid eVTOL flies 905.6 km, claims world range record [video]",
       "title_en": "CATL-backed AutoFlight’s 2-ton hybrid eVTOL flies 905.6 km, claims world range record [video]",
       "title_zh": "CATL 支持的 AutoFlight 的 2 吨混合动力电动垂直起降飞行距离达到 905.6 公里，创下世界航程记录 [视频]",
@@ -244,7 +421,7 @@
       "url": "https://cnevpost.com/2026/12/31/xpeng-aridge-cut-staff-missing-production-goal-report",
       "published_at": "2026-12-31T11:32:01Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal",
       "title_en": "Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal",
       "title_zh": "据报道，小鹏飞行汽车子公司Aridge因未能实现量产目标而裁员约60%",
@@ -263,13 +440,67 @@
       "url": "https://cnevpost.com/2026/12/31/autoflights-2-ton-hybrid-evtol-sets-record-single-flight",
       "published_at": "2026-12-31T10:21:12Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
       "title_en": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
       "title_zh": "CATL支持的AutoFlight 2吨混合动力电动垂直起降飞机单次飞行905.6公里创下世界纪录",
       "title_bilingual": "CATL支持的AutoFlight 2吨混合动力电动垂直起降飞机单次飞行905.6公里创下世界纪录 / CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
       "topic_tags": [
         "新能源"
+      ]
+    },
+    {
+      "id": "998b85dc2396d90c25bf7e1ae4e09662fee739eb",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482541C109.shtml",
+      "published_at": "2026-12-31T10:20:25Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "title_en": null,
+      "title_zh": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "title_bilingual": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "de4aa75b1388e7b2fa345c0debf34dcb795e6d5c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "晓莺说 | 车卖到海外，只是一个开始",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482373C108.shtml",
+      "published_at": "2026-12-31T09:53:21Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "晓莺说 | 车卖到海外，只是一个开始",
+      "title_en": null,
+      "title_zh": "晓莺说 | 车卖到海外，只是一个开始",
+      "title_bilingual": "晓莺说 | 车卖到海外，只是一个开始",
+      "topic_tags": []
+    },
+    {
+      "id": "ddbc80d08dd5d562c8b8643d80c2a44545f86098",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482536C501.shtml",
+      "published_at": "2026-12-31T09:39:22Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "title_en": null,
+      "title_zh": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "title_bilingual": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
       ]
     },
     {
@@ -281,7 +512,7 @@
       "url": "https://cnevpost.com/2026/12/31/shanghai-extends-free-ev-plate-2027-ends-corporate-buyers",
       "published_at": "2026-12-31T09:05:17Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Shanghai extends free EV license plate policy for 2027, ends eligibility for corporate buyers",
       "title_en": "Shanghai extends free EV license plate policy for 2027, ends eligibility for corporate buyers",
       "title_zh": "上海将免费电动车牌照政策延长至2027年，终止企业购买者资格",
@@ -299,7 +530,7 @@
       "url": "https://carnewschina.com/2026/12/31/chinese-auto-blogger-loses-appeal-over-xiaomi-su7-crash-test-video-20-month-sentence-stands",
       "published_at": "2026-12-31T09:04:46Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Chinese auto blogger loses appeal over Xiaomi SU7 crash test video, 20-month sentence stands",
       "title_en": "Chinese auto blogger loses appeal over Xiaomi SU7 crash test video, 20-month sentence stands",
       "title_zh": "中国汽车博主因小米SU7碰撞测试视频上诉失败，20个月刑期维持",
@@ -319,7 +550,7 @@
       "url": "https://www.dongchedi.com/article/7724968423915455038",
       "published_at": null,
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "试驾宝马新世代i3 40L：比iX3更稳重，宝马味更纯正",
       "title_en": null,
       "title_zh": "试驾宝马新世代i3 40L：比iX3更稳重，宝马味更纯正",
@@ -338,7 +569,7 @@
       "url": "http://video.sina.cn/auto/2026-12-31/detail-inkfyxmk4752470.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "驭雪从容 吉利中国星i-HEV智擎混动极寒试炼",
       "title_en": null,
       "title_zh": "驭雪从容 吉利中国星i-HEV智擎混动极寒试炼",
@@ -346,6 +577,24 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "bf6c2da53ff91b3f5591b8c24599debaea1f1446",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "日本政府恢复电动汽车补贴",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482511C108.shtml",
+      "published_at": "2026-12-31T07:39:21Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "日本政府恢复电动汽车补贴",
+      "title_en": null,
+      "title_zh": "日本政府恢复电动汽车补贴",
+      "title_bilingual": "日本政府恢复电动汽车补贴",
+      "topic_tags": [
+        "价格战"
       ]
     },
     {
@@ -357,7 +606,7 @@
       "url": "https://cnevpost.com/2026/12/31/leapmotor-dealer-recruitment-2nd-brand-channel-2027",
       "published_at": "2026-12-31T07:38:39Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Leapmotor to start dealer recruitment for second brand's independent channel next year, report says",
       "title_en": "Leapmotor to start dealer recruitment for second brand's independent channel next year, report says",
       "title_zh": "报道称零跑汽车明年将启动第二品牌独立渠道经销商招募",
@@ -365,6 +614,43 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "5e98544bfaad6865e9d6b9bb71ca7870f288246c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482531C109.shtml",
+      "published_at": "2026-12-31T07:38:11Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "title_en": null,
+      "title_zh": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "title_bilingual": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "d8975d1f324a51a5085cd969f14d9aab4cfa9c62",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "年销破百万第二天，朱江明去了国轩高科",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482533C501.shtml",
+      "published_at": "2026-12-31T07:36:23Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "年销破百万第二天，朱江明去了国轩高科",
+      "title_en": null,
+      "title_zh": "年销破百万第二天，朱江明去了国轩高科",
+      "title_bilingual": "年销破百万第二天，朱江明去了国轩高科",
+      "topic_tags": [
+        "新能源"
       ]
     },
     {
@@ -376,7 +662,7 @@
       "url": "https://carnewschina.com/2026/12/31/byds-ti-6-suv-spotted-in-china-with-possible-725-km-ev-trims-ahead-of-2027-h1-launch",
       "published_at": "2026-12-31T07:00:14Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "BYD’s Ti 6 SUV spotted in China with possible 725 km EV trims ahead of 2027 H1 launch",
       "title_en": "BYD’s Ti 6 SUV spotted in China with possible 725 km EV trims ahead of 2027 H1 launch",
       "title_zh": "比亚迪 Ti 6 SUV 在中国亮相，电动车续航里程可能达到 725 公里，预计 2027 年上半年推出",
@@ -397,7 +683,7 @@
       "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042",
       "published_at": "2026-12-31T06:42:48Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Trump signs bill banning Chinese cars from US market through 2042",
       "title_en": "Trump signs bill banning Chinese cars from US market through 2042",
       "title_zh": "特朗普签署法案 2042 年之前禁止中国汽车进入美国市场",
@@ -416,7 +702,7 @@
       "url": "https://carnewschina.com/2026/12/31/china-car-dealership-crisis-2026-bmw-porsche",
       "published_at": "2026-12-31T04:33:22Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Nearly 10 Chinese car dealers a day halted or exited in H1, with BMW and Porsche hit through 2026",
       "title_en": "Nearly 10 Chinese car dealers a day halted or exited in H1, with BMW and Porsche hit through 2026",
       "title_zh": "上半年，每天有近10家中国汽车经销商停业或退出，宝马和保时捷将持续到2026年",
@@ -435,7 +721,7 @@
       "url": "https://carnewschina.com/2026/12/31/geelys-lynk-co-to-launch-its-first-battery-swap-model-in-2027-report-says",
       "published_at": "2026-12-31T04:03:29Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Geely’s Lynk & Co to launch its first battery-swap model in 2027, report says",
       "title_en": "Geely’s Lynk & Co to launch its first battery-swap model in 2027, report says",
       "title_zh": "报告称，吉利旗下领克将于 2027 年推出首款电池更换车型",
@@ -456,7 +742,7 @@
       "url": "https://cnevpost.com/2026/12/31/geely-lynk-co-launch-first-battery-swap-model-2027",
       "published_at": "2026-12-31T03:13:54Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Geely's Lynk & Co to launch first battery-swap model in 2027 following Nio partnership",
       "title_en": "Geely's Lynk & Co to launch first battery-swap model in 2027 following Nio partnership",
       "title_zh": "与蔚来合作后，吉利旗下领克将于 2027 年推出首款换电车型",
@@ -466,88 +752,184 @@
         "补能电池",
         "车企竞争",
         "新车上市"
-      ]
-    },
-    {
-      "id": "d27ec6038686a7c2c55f3c13e08d68e0542f9b2b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "url": "https://cnevpost.com/2026/12/31/nio-ends-2026-with-4524-battery-swap-stations-china",
-      "published_at": "2026-12-31T02:18:03Z",
-      "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "title_en": "Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "title_zh": "截至 2026 年，蔚来在中国拥有 4,524 个电池更换站，目标是到 2027 年再增加 1,000 个",
-      "title_bilingual": "截至 2026 年，蔚来在中国拥有 4,524 个电池更换站，目标是到 2027 年再增加 1,000 个 / Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "topic_tags": [
-        "新能源",
-        "补能电池",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "4898d716001602274df8c92f1f1187d359d4af87",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "url": "https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027",
-      "published_at": "2026-12-31T01:30:57Z",
-      "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "title_en": "Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "title_zh": "报告称，吉利计划于 2027 年在特定场景中部署实体机器人 EvaBot",
-      "title_bilingual": "报告称，吉利计划于 2027 年在特定场景中部署实体机器人 EvaBot / Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "07d84b4910f689579bd5e78bc7dd116aeb203341",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "url": "https://cnevpost.com/2026/12/31/li-auto-chip-business-gets-follow-on-investment",
-      "published_at": "2026-12-31T00:15:45Z",
-      "first_seen_at": "2026-12-31T00:33:10.825012Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "title_en": "Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "title_zh": "理想汽车芯片业务获2985万美元后续投资，成为非全资子公司",
-      "title_bilingual": "理想汽车芯片业务获2985万美元后续投资，成为非全资子公司 / Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "供应链"
-      ]
-    },
-    {
-      "id": "da41be931b916c76c4491100c3857daaa5a31d3b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "url": "https://auto.gasgoo.com/news/202612/30I70482508C108.shtml",
-      "published_at": "2026-12-30T22:43:59Z",
-      "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "title_en": null,
-      "title_zh": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "title_bilingual": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "topic_tags": [
-        "补能电池"
       ]
     }
   ],
   "items_ai": [
     {
+      "id": "e2a3a88bc9ba8cb5b4ad38e839b4a2ea634116a5",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "上汽MG公布2026年销量 累计销量超111万辆",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakh8463506.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "上汽MG公布2026年销量 累计销量超111万辆",
+      "title_en": null,
+      "title_zh": "上汽MG公布2026年销量 累计销量超111万辆",
+      "title_bilingual": "上汽MG公布2026年销量 累计销量超111万辆",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
+      "id": "5a7c5fb3940921876d41393a83f774cd6c4b5a28",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "零跑汽车公布2026年销量 累计销量超100万台",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakq0512017.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "零跑汽车公布2026年销量 累计销量超100万台",
+      "title_en": null,
+      "title_zh": "零跑汽车公布2026年销量 累计销量超100万台",
+      "title_bilingual": "零跑汽车公布2026年销量 累计销量超100万台",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "fdfbf4b9ef68a5c1f2cfab9445b5e912b1e74799",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "小米汽车公布2026年销量 累计销量超43万辆",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakm9925909.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "小米汽车公布2026年销量 累计销量超43万辆",
+      "title_en": null,
+      "title_zh": "小米汽车公布2026年销量 累计销量超43万辆",
+      "title_bilingual": "小米汽车公布2026年销量 累计销量超43万辆",
+      "topic_tags": [
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "4b8ab71a7b6801f938e016724ff2acf9a0b206ed",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "新浪汽车 · 资讯榜",
+      "title": "广汽丰田公布2026销量 累计销量超66万辆",
+      "url": "https://auto.sina.cn/newcar/2027-01-01/detail-inkhcakq0527839.d.html",
+      "published_at": null,
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "广汽丰田公布2026销量 累计销量超66万辆",
+      "title_en": null,
+      "title_zh": "广汽丰田公布2026销量 累计销量超66万辆",
+      "title_bilingual": "广汽丰田公布2026销量 累计销量超66万辆",
+      "topic_tags": [
+        "销量市场"
+      ]
+    },
+    {
+      "id": "527625ef0aadc0090304d288c555aefc274a095f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026",
+      "published_at": "2027-01-01T02:04:20Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "title_en": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "title_zh": "零跑汽车12月销量达118,848辆，连续六个月突破10万辆",
+      "title_bilingual": "零跑汽车12月销量达118,848辆，连续六个月突破10万辆 / Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "61dddc7cce44f89fdbca8231231f22a875dcf170",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026",
+      "published_at": "2027-01-01T01:35:31Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "title_en": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "title_zh": "小米汽车2026年交付量超43万辆，12月销量超4.2万辆",
+      "title_bilingual": "小米汽车2026年交付量超43万辆，12月销量超4.2万辆 / Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+      "topic_tags": [
+        "新能源",
+        "销量市场",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "a0e6d59e40bfb07f020c9d36c60f2a29e27b14e7",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody",
+      "published_at": "2027-01-01T01:02:54Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "title_en": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "title_zh": "比亚迪电子称执行董事已被刑事拘留 此事与运营无关",
+      "title_bilingual": "比亚迪电子称执行董事已被刑事拘留 此事与运营无关 / BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "8392f771428bf53000b57d3f08609b299df36b9e",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CnEVPost-China EV",
+      "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard",
+      "published_at": "2027-01-01T00:18:45Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "title_en": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "title_zh": "Nio Onvo 放弃了 L60 SUV 的 60 kWh 选装件，使 85 kWh 电池成为整个产品线的标准配置",
+      "title_bilingual": "Nio Onvo 放弃了 L60 SUV 的 60 kWh 选装件，使 85 kWh 电池成为整个产品线的标准配置 / Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+      "topic_tags": [
+        "新能源",
+        "补能电池",
+        "车企竞争",
+        "新车上市"
+      ]
+    },
+    {
+      "id": "a17b3c2033fcfcbdc4a9a8d3b6631a2847539c3f",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "CarNewsChina-EV",
+      "title": "BYD Electronic executive director held in criminal custody, duties suspended",
+      "url": "https://carnewschina.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody-duties-suspended",
+      "published_at": "2027-01-01T00:09:23Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "BYD Electronic executive director held in criminal custody, duties suspended",
+      "title_en": "BYD Electronic executive director held in criminal custody, duties suspended",
+      "title_zh": "比亚迪电子执行董事被刑事拘留、停职",
+      "title_bilingual": "比亚迪电子执行董事被刑事拘留、停职 / BYD Electronic executive director held in criminal custody, duties suspended",
+      "topic_tags": [
+        "新能源",
+        "车企竞争"
+      ]
+    },
+    {
       "id": "4caeeea11a531d6e4c4ef2a5985012a7e1ce9fa2",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -556,7 +938,7 @@
       "url": "https://club.autohome.com.cn/bbs/thread/142b1f8aead4bb22/117087676-1.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "智驾体验很好 海狮06提车作业分享",
       "title_en": null,
       "title_zh": "智驾体验很好 海狮06提车作业分享",
@@ -575,7 +957,7 @@
       "url": "http://vc.yiche.com/vplay/15105092.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "五菱史上最贵MPV！星光M即将发布",
       "title_en": null,
       "title_zh": "五菱史上最贵MPV！星光M即将发布",
@@ -593,7 +975,7 @@
       "url": "http://vc.yiche.com/vplay/15101977.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "换电+智驾 7万级新卷王",
       "title_en": null,
       "title_zh": "换电+智驾 7万级新卷王",
@@ -612,7 +994,7 @@
       "url": "http://vc.yiche.com/vplay/15092849.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "美系豪华SUV也开始省油了？试驾新一代林肯航海家",
       "title_en": null,
       "title_zh": "美系豪华SUV也开始省油了？试驾新一代林肯航海家",
@@ -631,7 +1013,7 @@
       "url": "http://vc.yiche.com/vplay/15072227.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T21:45:24.592776Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "比亚迪大唐看个电耗真的太难了！",
       "title_en": null,
       "title_zh": "比亚迪大唐看个电耗真的太难了！",
@@ -649,7 +1031,7 @@
       "url": "https://auto.sina.cn/newcar/2026-12-31/detail-inkfzuqy4650805.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "冰雪路面也能从容驾驭 试驾捷途环游者EV",
       "title_en": null,
       "title_zh": "冰雪路面也能从容驾驭 试驾捷途环游者EV",
@@ -668,7 +1050,7 @@
       "url": "https://auto.sina.cn/news/2026-12-31/detail-inkfziza8927422.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "中国品牌守护中国净土 践行两山理论 奇瑞纵横“守护黄河绿洲公益行动”...",
       "title_en": null,
       "title_zh": "中国品牌守护中国净土 践行两山理论 奇瑞纵横“守护黄河绿洲公益行动”...",
@@ -686,7 +1068,7 @@
       "url": "https://carnewschina.com/2026/12/31/xpengs-evtol-subsidiary-reportedly-plans-deep-job-cuts-as-its-flying-car-ends-2026-without-certification",
       "published_at": "2026-12-31T12:10:46Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Xpeng’s eVTOL subsidiary reportedly plans deep job cuts as its flying car ends 2026 without certification",
       "title_en": "Xpeng’s eVTOL subsidiary reportedly plans deep job cuts as its flying car ends 2026 without certification",
       "title_zh": "据报道，小鹏汽车的 eVTOL 子公司计划大幅裁员，因为其飞行汽车在没有获得认证的情况下将于 2026 年结束",
@@ -705,7 +1087,7 @@
       "url": "https://carnewschina.com/2026/12/31/catl-backed-autoflights-2-ton-hybrid-evtol-flies-905-6-km-claims-world-range-record-video",
       "published_at": "2026-12-31T11:45:19Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "CATL-backed AutoFlight’s 2-ton hybrid eVTOL flies 905.6 km, claims world range record [video]",
       "title_en": "CATL-backed AutoFlight’s 2-ton hybrid eVTOL flies 905.6 km, claims world range record [video]",
       "title_zh": "CATL 支持的 AutoFlight 的 2 吨混合动力电动垂直起降飞行距离达到 905.6 公里，创下世界航程记录 [视频]",
@@ -723,7 +1105,7 @@
       "url": "https://cnevpost.com/2026/12/31/xpeng-aridge-cut-staff-missing-production-goal-report",
       "published_at": "2026-12-31T11:32:01Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal",
       "title_en": "Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal",
       "title_zh": "据报道，小鹏飞行汽车子公司Aridge因未能实现量产目标而裁员约60%",
@@ -742,13 +1124,67 @@
       "url": "https://cnevpost.com/2026/12/31/autoflights-2-ton-hybrid-evtol-sets-record-single-flight",
       "published_at": "2026-12-31T10:21:12Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
       "title_en": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
       "title_zh": "CATL支持的AutoFlight 2吨混合动力电动垂直起降飞机单次飞行905.6公里创下世界纪录",
       "title_bilingual": "CATL支持的AutoFlight 2吨混合动力电动垂直起降飞机单次飞行905.6公里创下世界纪录 / CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
       "topic_tags": [
         "新能源"
+      ]
+    },
+    {
+      "id": "998b85dc2396d90c25bf7e1ae4e09662fee739eb",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482541C109.shtml",
+      "published_at": "2026-12-31T10:20:25Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "title_en": null,
+      "title_zh": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "title_bilingual": "江铃汽车：熊春英卸任总裁，艾小明接任",
+      "topic_tags": [
+        "车企竞争"
+      ]
+    },
+    {
+      "id": "de4aa75b1388e7b2fa345c0debf34dcb795e6d5c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "晓莺说 | 车卖到海外，只是一个开始",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482373C108.shtml",
+      "published_at": "2026-12-31T09:53:21Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "晓莺说 | 车卖到海外，只是一个开始",
+      "title_en": null,
+      "title_zh": "晓莺说 | 车卖到海外，只是一个开始",
+      "title_bilingual": "晓莺说 | 车卖到海外，只是一个开始",
+      "topic_tags": []
+    },
+    {
+      "id": "ddbc80d08dd5d562c8b8643d80c2a44545f86098",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482536C501.shtml",
+      "published_at": "2026-12-31T09:39:22Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "title_en": null,
+      "title_zh": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "title_bilingual": "特斯拉上海超级工厂又刷新记录，364天达成百万辆",
+      "topic_tags": [
+        "新能源",
+        "车企竞争",
+        "供应链"
       ]
     },
     {
@@ -760,7 +1196,7 @@
       "url": "https://cnevpost.com/2026/12/31/shanghai-extends-free-ev-plate-2027-ends-corporate-buyers",
       "published_at": "2026-12-31T09:05:17Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Shanghai extends free EV license plate policy for 2027, ends eligibility for corporate buyers",
       "title_en": "Shanghai extends free EV license plate policy for 2027, ends eligibility for corporate buyers",
       "title_zh": "上海将免费电动车牌照政策延长至2027年，终止企业购买者资格",
@@ -778,7 +1214,7 @@
       "url": "https://carnewschina.com/2026/12/31/chinese-auto-blogger-loses-appeal-over-xiaomi-su7-crash-test-video-20-month-sentence-stands",
       "published_at": "2026-12-31T09:04:46Z",
       "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Chinese auto blogger loses appeal over Xiaomi SU7 crash test video, 20-month sentence stands",
       "title_en": "Chinese auto blogger loses appeal over Xiaomi SU7 crash test video, 20-month sentence stands",
       "title_zh": "中国汽车博主因小米SU7碰撞测试视频上诉失败，20个月刑期维持",
@@ -798,7 +1234,7 @@
       "url": "https://www.dongchedi.com/article/7724968423915455038",
       "published_at": null,
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "试驾宝马新世代i3 40L：比iX3更稳重，宝马味更纯正",
       "title_en": null,
       "title_zh": "试驾宝马新世代i3 40L：比iX3更稳重，宝马味更纯正",
@@ -817,7 +1253,7 @@
       "url": "http://video.sina.cn/auto/2026-12-31/detail-inkfyxmk4752470.d.html",
       "published_at": null,
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "驭雪从容 吉利中国星i-HEV智擎混动极寒试炼",
       "title_en": null,
       "title_zh": "驭雪从容 吉利中国星i-HEV智擎混动极寒试炼",
@@ -825,6 +1261,24 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "bf6c2da53ff91b3f5591b8c24599debaea1f1446",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-行业",
+      "title": "日本政府恢复电动汽车补贴",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482511C108.shtml",
+      "published_at": "2026-12-31T07:39:21Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "日本政府恢复电动汽车补贴",
+      "title_en": null,
+      "title_zh": "日本政府恢复电动汽车补贴",
+      "title_bilingual": "日本政府恢复电动汽车补贴",
+      "topic_tags": [
+        "价格战"
       ]
     },
     {
@@ -836,7 +1290,7 @@
       "url": "https://cnevpost.com/2026/12/31/leapmotor-dealer-recruitment-2nd-brand-channel-2027",
       "published_at": "2026-12-31T07:38:39Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Leapmotor to start dealer recruitment for second brand's independent channel next year, report says",
       "title_en": "Leapmotor to start dealer recruitment for second brand's independent channel next year, report says",
       "title_zh": "报道称零跑汽车明年将启动第二品牌独立渠道经销商招募",
@@ -844,6 +1298,43 @@
       "topic_tags": [
         "新能源",
         "车企竞争"
+      ]
+    },
+    {
+      "id": "5e98544bfaad6865e9d6b9bb71ca7870f288246c",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-车企",
+      "title": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482531C109.shtml",
+      "published_at": "2026-12-31T07:38:11Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "title_en": null,
+      "title_zh": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "title_bilingual": "特斯拉Cybercab购车协议限制二手交易并保留强制回购权",
+      "topic_tags": [
+        "车企竞争",
+        "购车决策"
+      ]
+    },
+    {
+      "id": "d8975d1f324a51a5085cd969f14d9aab4cfa9c62",
+      "site_id": "official_auto",
+      "site_name": "车圈垂类 RSS",
+      "source": "盖世汽车-新能源",
+      "title": "年销破百万第二天，朱江明去了国轩高科",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482533C501.shtml",
+      "published_at": "2026-12-31T07:36:23Z",
+      "first_seen_at": "2027-01-01T02:25:34.809624Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
+      "title_original": "年销破百万第二天，朱江明去了国轩高科",
+      "title_en": null,
+      "title_zh": "年销破百万第二天，朱江明去了国轩高科",
+      "title_bilingual": "年销破百万第二天，朱江明去了国轩高科",
+      "topic_tags": [
+        "新能源"
       ]
     },
     {
@@ -855,7 +1346,7 @@
       "url": "https://carnewschina.com/2026/12/31/byds-ti-6-suv-spotted-in-china-with-possible-725-km-ev-trims-ahead-of-2027-h1-launch",
       "published_at": "2026-12-31T07:00:14Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "BYD’s Ti 6 SUV spotted in China with possible 725 km EV trims ahead of 2027 H1 launch",
       "title_en": "BYD’s Ti 6 SUV spotted in China with possible 725 km EV trims ahead of 2027 H1 launch",
       "title_zh": "比亚迪 Ti 6 SUV 在中国亮相，电动车续航里程可能达到 725 公里，预计 2027 年上半年推出",
@@ -876,7 +1367,7 @@
       "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042",
       "published_at": "2026-12-31T06:42:48Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Trump signs bill banning Chinese cars from US market through 2042",
       "title_en": "Trump signs bill banning Chinese cars from US market through 2042",
       "title_zh": "特朗普签署法案 2042 年之前禁止中国汽车进入美国市场",
@@ -895,7 +1386,7 @@
       "url": "https://carnewschina.com/2026/12/31/china-car-dealership-crisis-2026-bmw-porsche",
       "published_at": "2026-12-31T04:33:22Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Nearly 10 Chinese car dealers a day halted or exited in H1, with BMW and Porsche hit through 2026",
       "title_en": "Nearly 10 Chinese car dealers a day halted or exited in H1, with BMW and Porsche hit through 2026",
       "title_zh": "上半年，每天有近10家中国汽车经销商停业或退出，宝马和保时捷将持续到2026年",
@@ -914,7 +1405,7 @@
       "url": "https://carnewschina.com/2026/12/31/geelys-lynk-co-to-launch-its-first-battery-swap-model-in-2027-report-says",
       "published_at": "2026-12-31T04:03:29Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Geely’s Lynk & Co to launch its first battery-swap model in 2027, report says",
       "title_en": "Geely’s Lynk & Co to launch its first battery-swap model in 2027, report says",
       "title_zh": "报告称，吉利旗下领克将于 2027 年推出首款电池更换车型",
@@ -935,7 +1426,7 @@
       "url": "https://cnevpost.com/2026/12/31/geely-lynk-co-launch-first-battery-swap-model-2027",
       "published_at": "2026-12-31T03:13:54Z",
       "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
+      "last_seen_at": "2027-01-01T02:25:34.809624Z",
       "title_original": "Geely's Lynk & Co to launch first battery-swap model in 2027 following Nio partnership",
       "title_en": "Geely's Lynk & Co to launch first battery-swap model in 2027 following Nio partnership",
       "title_zh": "与蔚来合作后，吉利旗下领克将于 2027 年推出首款换电车型",
@@ -945,83 +1436,6 @@
         "补能电池",
         "车企竞争",
         "新车上市"
-      ]
-    },
-    {
-      "id": "d27ec6038686a7c2c55f3c13e08d68e0542f9b2b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "url": "https://cnevpost.com/2026/12/31/nio-ends-2026-with-4524-battery-swap-stations-china",
-      "published_at": "2026-12-31T02:18:03Z",
-      "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "title_en": "Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "title_zh": "截至 2026 年，蔚来在中国拥有 4,524 个电池更换站，目标是到 2027 年再增加 1,000 个",
-      "title_bilingual": "截至 2026 年，蔚来在中国拥有 4,524 个电池更换站，目标是到 2027 年再增加 1,000 个 / Nio ends 2026 with 4,524 battery swap stations in China, targets 1,000 more in 2027",
-      "topic_tags": [
-        "新能源",
-        "补能电池",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "4898d716001602274df8c92f1f1187d359d4af87",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "url": "https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027",
-      "published_at": "2026-12-31T01:30:57Z",
-      "first_seen_at": "2026-12-31T07:40:27.028372Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "title_en": "Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "title_zh": "报告称，吉利计划于 2027 年在特定场景中部署实体机器人 EvaBot",
-      "title_bilingual": "报告称，吉利计划于 2027 年在特定场景中部署实体机器人 EvaBot / Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
-      "topic_tags": [
-        "新能源",
-        "车企竞争"
-      ]
-    },
-    {
-      "id": "07d84b4910f689579bd5e78bc7dd116aeb203341",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "CnEVPost-China EV",
-      "title": "Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "url": "https://cnevpost.com/2026/12/31/li-auto-chip-business-gets-follow-on-investment",
-      "published_at": "2026-12-31T00:15:45Z",
-      "first_seen_at": "2026-12-31T00:33:10.825012Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "title_en": "Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "title_zh": "理想汽车芯片业务获2985万美元后续投资，成为非全资子公司",
-      "title_bilingual": "理想汽车芯片业务获2985万美元后续投资，成为非全资子公司 / Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit",
-      "topic_tags": [
-        "新能源",
-        "车企竞争",
-        "供应链"
-      ]
-    },
-    {
-      "id": "da41be931b916c76c4491100c3857daaa5a31d3b",
-      "site_id": "official_auto",
-      "site_name": "车圈垂类 RSS",
-      "source": "盖世汽车-行业",
-      "title": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "url": "https://auto.gasgoo.com/news/202612/30I70482508C108.shtml",
-      "published_at": "2026-12-30T22:43:59Z",
-      "first_seen_at": "2026-12-31T15:57:50.629981Z",
-      "last_seen_at": "2026-12-31T21:45:24.592776Z",
-      "title_original": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "title_en": null,
-      "title_zh": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "title_bilingual": "工信部等赴企业现场核账，汽车、动力电池账期督查将常态化",
-      "topic_tags": [
-        "补能电池"
       ]
     }
   ],
